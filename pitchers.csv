@@ -1,0 +1,597 @@
+n,t,age,role,IPs,Ks,FIPs,IPr,Kr,FIPr,IP0,K0,ERA0,FIP0,b,x,bw,xw
+Mason Miller,Padres,28,RP,101,37.2,2.3,66,37.9,2.33,70,47.4,1.67,1.17,21,6,velo/whiff/BB%,whiff/xwOBA gap/age
+Cade Smith,Guardians,28,RP,104,30.8,2.61,69,31.3,2.64,74,36.3,1.95,2.18,14,8,velo/velo change/whiff,whiff/BB%/ERA-FIP
+Jacob Misiorowski,Brewers,25,SP,154,33.4,2.66,119,37.1,2.22,175,37.9,1.8,2.17,29,16,velo/starter/whiff,IP load/starter/BB%
+Chris Sale,Braves,38,SP,154,28.4,2.73,119,31.6,2.36,163,30.9,2.16,2.29,22,20,starter/velo change/velo,BB%/starter/IP load
+Jhoan Duran,Phillies,29,RP,97,27.4,2.77,62,27.9,2.79,59,35.6,1.82,1.41,15,11,velo/whiff/xwOBA gap,BB%/whiff/xwOBA gap
+Tarik Skubal,Dodgers,30,SP,159,28.2,2.88,124,31.4,2.5,159,30.0,2.72,2.51,17,25,starter/velo/whiff,BB%/starter/IP load
+Adrian Morejon,Padres,28,RP,110,25.4,2.86,75,25.8,2.89,86,30.4,2.83,2.37,20,7,velo/velo change/whiff,whiff/BB%/xwOBA gap
+Cam Schlittler,Yankees,26,SP,164,28.6,3.05,129,31.8,2.64,194,31.4,1.95,2.56,20,19,starter/velo/velo change,IP load/starter/BB%
+Grant Taylor,White Sox,25,RP,106,28.2,3.04,71,28.7,3.08,84,31.5,2.25,2.77,16,9,velo/velo change/whiff,whiff/ERA-FIP/xwOBA gap
+Paul Skenes,Pirates,25,SP,166,28.1,3.12,131,31.2,2.73,174,28.1,3.82,3.33,18,23,starter/velo/whiff,velo change/IP load/starter
+Cristopher Sánchez,Phillies,30,SP,184,24.1,3.17,149,26.8,2.81,207,27.0,2.91,2.8,16,27,starter/velo/whiff,IP load/BB%/starter
+Blake Snell,Dodgers,34,SP,88,26.9,3.2,52,29.9,2.81,43,31.8,1.9,1.72,34,11,starter/velo change/velo,starter/whiff/age
+Louis Varland,Blue Jays,29,RP,106,25.1,3.18,71,25.5,3.22,78,31.6,1.27,1.83,13,9,velo/velo change/whiff,BB%/ERA-FIP/whiff
+Andrés Muñoz,Mariners,28,RP,95,29.8,3.17,60,30.3,3.22,57,37.1,4.24,3.34,23,5,velo/velo change/whiff,whiff/age/xwOBA gap
+Aroldis Chapman,Red Sox,39,RP,92,29.4,3.18,57,29.9,3.23,52,33.3,1.92,2.5,10,10,velo/BB%/whiff,velo change/whiff/ERA-FIP
+Jesús Luzardo,Phillies,29,SP,168,27.0,3.25,133,30.0,2.84,180,30.3,2.86,2.78,22,20,starter/velo/whiff,IP load/starter/BB%
+Mason Montgomery,Pirates,27,RP,99,30.1,3.22,64,30.6,3.28,69,37.8,2.88,2.36,16,7,velo/whiff/xwOBA gap,whiff/velo change/xwOBA gap
+Trevor Megill,Brewers,33,RP,96,25.1,3.25,60,25.5,3.28,62,28.5,2.63,1.85,7,13,velo/whiff/IP load,velo change/BB%/whiff
+Garrett Whitlock,Red Sox,31,RP,93,25.6,3.29,58,26.1,3.32,52,29.8,1.72,2.11,6,16,velo/whiff/IP load,BB%/velo change/whiff
+Bradgley Rodriguez,Padres,23,RP,98,24.4,3.33,63,24.8,3.37,74,26.9,2.19,2.78,19,11,velo/velo change/xwOBA gap,BB%/whiff/ERA-FIP
+Dylan Cease,Blue Jays,31,SP,161,29.2,3.37,126,32.4,2.93,169,34.9,2.4,2.56,24,14,starter/velo/BB%,starter/IP load/whiff
+Parker Messick,Guardians,26,SP,157,24.3,3.37,122,27.0,3.0,186,25.8,2.56,3.07,21,20,starter/velo change/xwOBA gap,IP load/starter/BB%
+Garrett Crochet,Red Sox,28,SP,96,28.9,3.38,60,32.1,2.93,30,26.8,6.3,4.3,25,13,starter/velo/IP load,starter/whiff/velo change
+Abner Uribe,Brewers,27,RP,97,25.1,3.34,62,25.5,3.39,59,26.5,1.97,2.68,13,10,velo/whiff/IP load,ERA-FIP/whiff/BB%
+Yoshinobu Yamamoto,Dodgers,28,SP,170,25.8,3.41,135,28.7,3.03,185,25.7,2.53,3.33,16,24,starter/velo/velo change,IP load/BB%/starter
+Edgardo Henriquez,Dodgers,25,RP,92,25.0,3.35,57,25.4,3.42,60,29.3,2.85,2.5,19,7,velo/BB%/whiff,whiff/xwOBA gap/velo change
+Chase Burns,Reds,24,SP,142,28.4,3.42,106,31.5,2.98,154,29.4,2.86,3.24,24,20,velo/starter/whiff,velo change/starter/IP load
+Josh Hader,Astros,33,RP,88,28.7,3.4,53,29.2,3.44,45,32.9,1.01,1.94,11,11,whiff/velo/IP load,whiff/ERA-FIP/velo change
+Jacob deGrom,Rangers,39,SP,159,26.9,3.45,124,29.9,3.02,163,30.1,4.2,3.11,22,19,starter/velo/whiff,starter/IP load/BB%
+Aaron Ashby,Brewers,29,RP,111,26.2,3.39,76,26.6,3.46,89,30.3,3.12,3.11,17,8,velo/BB%/xwOBA gap,whiff/xwOBA gap/age
+Didier Fuentes,Braves,22,RP,98,25.6,3.43,63,26.1,3.47,73,31.0,2.45,2.6,16,8,velo/velo change/whiff,BB%/whiff/xwOBA gap
+Bryan Woo,Mariners,27,SP,165,24.2,3.47,130,26.9,3.08,173,24.6,4.01,3.24,19,21,starter/velo/velo change,BB%/IP load/starter
+Tanner Scott,Dodgers,32,RP,98,25.6,3.46,62,26.1,3.5,64,32.7,2.69,2.09,11,10,velo/whiff/velo change,BB%/whiff/age
+Braxton Ashcraft,Pirates,27,SP,150,24.3,3.5,115,27.0,3.1,165,25.9,3.65,3.5,23,21,starter/velo/velo change,BB%/starter/IP load
+Spencer Miles,Blue Jays,26,RP,108,22.5,3.47,73,22.9,3.51,96,24.0,2.73,2.65,9,13,velo/age/ERA-FIP,BB%/velo change/IP load
+Jared Jones,Pirates,25,SP,111,26.7,3.53,76,29.6,3.1,102,29.6,3.72,3.22,29,16,velo/starter/whiff,starter/whiff/BB%
+Drew Sommers,Tigers,26,RP,80,27.3,3.48,45,27.8,3.53,40,36.7,3.63,2.57,22,6,xwOBA gap/velo change/velo,xwOBA gap/whiff/BB%
+Ben Brown,Cubs,27,RP,105,23.8,3.49,70,24.2,3.54,68,24.5,1.85,2.5,15,13,velo/velo change/whiff,BB%/ERA-FIP/whiff
+David Bednar,Yankees,32,RP,101,25.0,3.5,66,25.4,3.54,69,27.1,2.47,2.61,8,14,velo/whiff/IP load,velo change/BB%/whiff
+Brent Headrick,Yankees,29,RP,102,26.3,3.5,66,26.7,3.54,78,30.1,2.18,2.46,10,11,xwOBA gap/whiff/velo,whiff/xwOBA gap/ERA-FIP
+Robert Suarez,Braves,36,RP,84,21.6,3.54,49,22.0,3.57,34,20.0,1.06,2.48,7,16,velo/IP load/K%,BB%/ERA-FIP/velo change
+Tyler Glasnow,Dodgers,33,SP,106,27.9,3.57,71,31.0,3.13,74,34.0,3.53,2.73,21,13,starter/velo/whiff,starter/whiff/velo change
+Tyron Guerrero,Red Sox,36,RP,80,22.0,3.54,45,22.4,3.58,41,24.7,3.1,2.46,14,11,velo/xwOBA gap/IP load,BB%/age/velo change
+Drew Rasmussen,Rays,31,SP,161,23.0,3.58,126,25.6,3.22,172,26.0,2.67,2.81,11,26,starter/velo/ERA-FIP,BB%/starter/IP load
+Edwin Díaz,Dodgers,33,RP,76,28.4,3.54,41,28.9,3.6,19,29.2,8.68,4.44,20,6,velo/whiff/BB%,whiff/velo change/xwOBA gap
+Samy Natera Jr.,Angels,27,RP,76,26.8,3.54,41,27.2,3.6,32,36.6,3.13,1.9,13,7,whiff/velo/BB%,whiff/xwOBA gap/velo change
+Dylan Lee,Braves,32,RP,100,25.6,3.58,65,26.0,3.6,67,29.4,3.09,2.14,7,14,whiff/xwOBA gap/ERA-FIP,BB%/velo change/whiff
+Hunter Greene,Reds,27,SP,85,27.0,3.61,50,30.0,3.18,28,27.3,6.83,3.57,27,13,velo/starter/ERA-FIP,velo change/starter/BB%
+Max Fried,Yankees,33,SP,136,22.0,3.61,101,24.4,3.28,113,24.0,2.8,2.65,13,22,starter/velo/ERA-FIP,velo change/starter/BB%
+Brandyn Garcia,Diamondbacks,27,RP,87,25.0,3.55,52,25.5,3.61,51,31.2,1.93,2.57,8,13,velo/IP load/xwOBA gap,BB%/velo change/ERA-FIP
+Zack Wheeler,Phillies,37,SP,156,27.4,3.61,121,30.5,3.18,162,29.9,3.0,3.35,15,25,starter/velo/xwOBA gap,starter/velo change/IP load
+Logan Webb,Giants,30,SP,161,21.3,3.62,126,23.6,3.29,161,20.1,4.31,3.45,11,27,starter/K%/ERA-FIP,starter/BB%/IP load
+Juan Morillo,Diamondbacks,28,RP,96,24.1,3.57,61,24.5,3.64,64,28.0,2.24,2.71,16,10,velo/xwOBA gap/whiff,velo change/ERA-FIP/whiff
+Jack Dreyer,Dodgers,28,RP,100,23.9,3.61,65,24.3,3.65,65,28.0,3.2,3.41,11,8,velo change/IP load/BB%,whiff/ERA-FIP/velo
+Gabe Speier,Mariners,32,RP,89,24.7,3.61,54,25.1,3.66,46,23.7,2.93,3.86,11,11,velo/velo change/IP load,ERA-FIP/BB%/whiff
+Jeff Hoffman,Twins,34,RP,100,27.9,3.61,65,28.3,3.66,66,34.9,3.55,2.48,14,8,velo/whiff/BB%,whiff/age/xwOBA gap
+Griffin Jax,Rays,32,SP,123,26.0,3.67,88,28.9,3.24,112,25.3,3.53,3.76,14,20,velo/starter/whiff,velo change/whiff/starter
+Jeremiah Estrada,Padres,28,RP,83,29.0,3.63,48,29.4,3.68,31,30.2,3.48,3.04,12,9,velo/BB%/whiff,velo change/whiff/xwOBA gap
+Reid Detmers,Angels,27,SP,159,27.0,3.68,124,30.0,3.25,185,28.5,3.36,3.01,11,29,starter/velo/whiff,velo change/IP load/starter
+Sean Newcomb,White Sox,34,RP,114,21.0,3.61,79,21.4,3.68,90,22.6,3.09,3.21,14,8,velo change/BB%/K%,K%/age/ERA-FIP
+Logan Henderson,Brewers,25,SP,112,27.2,3.68,77,30.3,3.25,98,29.6,2.47,3.32,11,23,starter/age/whiff,BB%/starter/ERA-FIP
+Nolan McLean,Mets,25,SP,155,25.4,3.69,120,28.2,3.29,180,26.0,3.16,3.59,20,16,starter/velo/velo change,IP load/starter/ERA-FIP
+Devin Williams,Mets,32,RP,86,26.9,3.62,52,27.4,3.69,41,28.3,4.43,3.05,14,8,whiff/BB%/xwOBA gap,whiff/velo change/xwOBA gap
+Payton Tolle,Red Sox,24,SP,136,26.4,3.69,101,29.3,3.27,149,28.4,3.03,3.04,16,25,starter/xwOBA gap/velo,velo change/starter/BB%
+Raisel Iglesias,Braves,37,RP,97,23.6,3.66,62,24.0,3.7,60,26.8,2.55,3.17,7,14,velo/whiff/IP load,BB%/velo change/whiff
+Cade Cavalli,Nationals,28,SP,150,25.0,3.7,115,27.8,3.3,170,28.3,3.02,3.25,19,21,starter/velo/xwOBA gap,starter/IP load/BB%
+Gavin Williams,Guardians,27,SP,169,27.8,3.7,134,30.9,3.23,184,33.2,3.76,3.47,27,13,starter/velo change/velo,IP load/starter/whiff
+Logan Gilbert,Mariners,30,SP,166,26.4,3.7,131,29.4,3.26,186,27.3,3.73,3.83,22,22,starter/velo/whiff,IP load/starter/BB%
+Kevin Ginkel,Diamondbacks,33,RP,96,23.0,3.67,61,23.4,3.72,68,26.2,4.12,3.5,13,11,velo/velo change/xwOBA gap,BB%/whiff/age
+Jonathan Bowlan,Phillies,30,RP,93,25.3,3.67,58,25.8,3.72,56,31.9,3.36,3.37,17,8,velo change/velo/whiff,BB%/whiff/xwOBA gap
+Hunter Brown,Astros,28,SP,132,25.8,3.73,97,28.7,3.31,107,27.5,3.19,3.77,26,13,starter/velo/BB%,starter/ERA-FIP/IP load
+Dedniel Núñez,Mets,31,RP,70,24.0,3.69,36,24.4,3.73,19,27.8,3.32,3.73,9,18,velo/whiff/IP load,BB%/whiff/ERA-FIP
+Ranger Suarez,Red Sox,31,SP,150,21.6,3.74,115,24.0,3.39,148,22.9,3.22,3.16,14,20,starter/velo change/xwOBA gap,starter/IP load/velo
+Matt Brash,Mariners,29,RP,73,23.5,3.68,38,23.9,3.75,17,23.4,.54,2.92,14,9,velo/velo change/IP load,ERA-FIP/whiff/K%
+Trevor Rogers,Orioles,29,SP,156,21.2,3.75,121,23.6,3.38,170,22.5,4.03,3.45,17,20,starter/velo change/ERA-FIP,BB%/starter/IP load
+Justin Slaten,Red Sox,29,RP,79,22.5,3.72,44,22.9,3.76,31,28.5,4.6,3.04,10,9,velo/velo change/IP load,BB%/whiff/xwOBA gap
+Erik Sabrowski,Guardians,29,RP,87,29.4,3.67,52,29.9,3.76,48,37.4,2.61,2.81,13,5,BB%/whiff/IP load,whiff/ERA-FIP/xwOBA gap
+Evan Phillips,Dodgers,32,RP,74,24.2,3.72,39,24.6,3.76,26,31.1,3.46,3.87,11,9,velo change/velo/IP load,BB%/ERA-FIP/whiff
+Grant Wolfram,Orioles,30,RP,89,23.1,3.71,54,23.5,3.77,52,27.0,4.3,2.66,13,10,xwOBA gap/velo/ERA-FIP,BB%/xwOBA gap/velo change
+Will Vest,Tigers,32,RP,80,22.0,3.72,45,22.4,3.78,27,23.3,6.07,3.4,11,9,velo/ERA-FIP/IP load,velo change/K%/age
+George Kirby,Mariners,29,SP,160,21.3,3.78,125,23.6,3.4,175,20.0,4.33,3.9,24,22,starter/velo/xwOBA gap,IP load/starter/BB%
+Nick Pivetta,Padres,34,SP,96,24.7,3.8,60,27.5,3.38,35,30.0,2.86,2.21,13,15,starter/IP load/velo change,BB%/starter/age
+Anthony Bender,Marlins,32,RP,82,22.5,3.73,47,22.9,3.8,34,29.3,2.62,2.4,8,8,velo/IP load/BB%,velo change/age/xwOBA gap
+Bryan Baker,Rays,32,RP,98,24.2,3.76,63,24.6,3.81,62,25.8,1.44,3.07,9,12,velo/IP load/BB%,ERA-FIP/velo change/whiff
+Luke Weaver,Pirates,33,RP,97,24.6,3.76,62,25.0,3.81,60,27.3,2.69,2.97,7,13,whiff/velo/IP load,BB%/whiff/velo change
+Daniel Espino,Guardians,26,RP,68,25.2,3.75,33,25.6,3.81,15,38.5,4.11,3.75,26,6,velo/xwOBA gap/whiff,whiff/xwOBA gap/velo change
+Michael Petersen,Marlins,33,RP,95,24.1,3.75,60,24.5,3.82,66,30.1,3.02,3.13,14,7,velo/BB%/velo change,whiff/age/ERA-FIP
+Daniel Palencia,Cubs,27,RP,80,23.7,3.76,45,24.0,3.82,30,24.4,3.64,4.04,16,9,velo/IP load/BB%,velo change/ERA-FIP/whiff
+Eury Pérez,Marlins,24,SP,149,25.2,3.82,114,28.0,3.4,159,25.8,3.91,4.07,30,14,velo/starter/BB%,starter/IP load/whiff
+Nate Lavender,Mets,27,RP,71,24.2,3.77,36,24.6,3.82,22,32.9,1.66,1.85,5,12,IP load/whiff/age,BB%/velo/velo change
+Kris Bubic,Dodgers,29,SP,99,23.4,3.83,64,26.0,3.46,55,24.8,3.76,3.54,14,12,BB%/starter/IP load,starter/velo change/velo
+Ben Joyce,Angels,26,RP,68,22.2,3.78,33,22.6,3.85,15,29.5,4.11,3.56,26,3,velo/BB%/velo change,whiff/age/xwOBA gap
+José A. Ferrer,Mariners,27,RP,100,19.6,3.79,65,20.0,3.85,65,18.3,4.18,4.09,13,13,velo/xwOBA gap/K%,BB%/K%/xwOBA gap
+Brandon Woodruff,Brewers,34,SP,89,25.5,3.86,54,28.3,3.45,45,27.0,2.98,3.19,11,22,starter/IP load/ERA-FIP,BB%/starter/velo change
+Jonathan Loáisiga,Diamondbacks,32,RP,96,18.6,3.82,62,18.9,3.86,67,18.4,2.42,2.88,15,13,velo/velo change/xwOBA gap,BB%/K%/ERA-FIP
+Will Klein,Dodgers,27,RP,82,23.5,3.77,47,23.9,3.86,42,25.9,3.67,3.41,22,6,velo/velo change/xwOBA gap,xwOBA gap/age/whiff
+Jacob Latz,Rangers,31,RP,105,23.3,3.8,70,23.7,3.86,72,30.6,2.12,2.84,8,9,velo change/velo/whiff,ERA-FIP/whiff/age
+Walbert Ureña,Angels,23,SP,134,22.3,3.86,99,24.7,3.49,148,22.7,2.97,3.62,29,15,velo/starter/BB%,starter/IP load/ERA-FIP
+Sonny Gray,Red Sox,37,SP,163,22.8,3.88,128,25.3,3.49,169,21.8,2.72,3.47,11,29,starter/K%/xwOBA gap,starter/IP load/BB%
+Gregory Soto,Pirates,32,RP,100,23.8,3.8,64,24.2,3.88,67,27.7,3.63,3.32,13,9,velo/BB%/xwOBA gap,velo change/whiff/xwOBA gap
+Hunter Gaddis,Guardians,29,RP,97,22.2,3.84,62,22.6,3.89,60,22.2,2.98,3.96,11,11,velo/velo change/whiff,ERA-FIP/whiff/K%
+Hagen Smith,White Sox,23,RP,74,26.6,3.82,39,27.1,3.89,28,37.3,1.29,2.35,9,6,BB%/whiff/IP load,whiff/ERA-FIP/velo
+Calvin Faucher,Marlins,31,RP,100,22.4,3.82,65,22.7,3.91,68,24.8,3.56,2.95,13,6,BB%/velo change/velo,age/whiff/xwOBA gap
+Joe Ryan,Twins,31,SP,149,24.8,3.91,114,27.5,3.49,145,25.9,3.79,3.7,15,25,starter/xwOBA gap/velo,BB%/starter/IP load
+Cole Ragans,Royals,29,SP,84,28.3,3.92,49,31.5,3.44,35,29.8,4.84,6.18,31,10,starter/BB%/whiff,starter/ERA-FIP/whiff
+Andrew Alvarez,Nationals,28,SP,119,22.6,3.92,84,25.1,3.54,113,24.1,3.43,3.32,16,11,velo change/starter/BB%,starter/IP load/velo
+Trent Harris,Giants,28,RP,72,23.3,3.86,37,23.6,3.92,23,28.7,2.31,2.24,11,10,xwOBA gap/IP load/velo,BB%/xwOBA gap/velo change
+Matt Festa,Guardians,34,RP,99,22.0,3.88,64,22.4,3.93,67,23.9,3.78,3.61,9,12,velo change/IP load/whiff,BB%/velo/whiff
+Tommy Nance,Twins,36,RP,93,22.8,3.87,58,23.1,3.93,60,26.4,3.92,3.82,8,9,velo/BB%/IP load,age/whiff/velo change
+Andrew Morris,Twins,25,RP,97,21.0,3.88,62,21.4,3.93,74,21.5,4.4,3.29,13,10,velo/xwOBA gap/ERA-FIP,K%/xwOBA gap/velo change
+Steven Okert,Astros,35,RP,101,23.7,3.89,66,24.1,3.93,68,26.1,2.13,3.23,4,20,whiff/IP load/age,BB%/velo change/ERA-FIP
+Alex McFarlane,Phillies,26,RP,70,22.2,3.87,34,22.5,3.94,19,25.3,2.84,3.47,14,9,velo/IP load/whiff,ERA-FIP/whiff/velo change
+Shane McClanahan,Rays,30,SP,119,21.1,3.94,84,23.4,3.57,118,21.8,3.36,3.5,17,19,starter/velo/K%,starter/IP load/K%
+Kyle Leahy,Cardinals,30,SP,139,20.9,3.95,104,23.2,3.58,140,22.1,3.66,3.59,12,25,starter/velo/K%,velo change/starter/BB%
+Gerrit Cole,Yankees,36,SP,124,23.1,3.96,88,25.7,3.54,127,25.2,3.61,3.93,17,22,starter/velo/xwOBA gap,BB%/starter/IP load
+Kyle Harrison,Brewers,25,SP,121,25.1,3.96,86,27.8,3.51,116,27.9,4.2,4.02,21,15,starter/velo change/xwOBA gap,starter/BB%/IP load
+Wilber Dotel,Pirates,24,RP,81,21.6,3.9,46,22.0,3.96,42,22.5,4.46,3.22,14,9,velo/IP load/ERA-FIP,K%/velo change/xwOBA gap
+Connor Prielipp,Twins,26,SP,123,22.9,3.97,88,25.5,3.57,126,23.9,4.87,3.73,21,16,starter/velo/xwOBA gap,starter/IP load/velo change
+Graham Ashcraft,Reds,29,RP,84,21.1,3.89,49,21.4,3.97,35,26.5,4.08,3.69,23,4,BB%/velo/velo change,whiff/xwOBA gap/age
+Yohan Ramírez,Pirates,32,RP,106,24.4,3.88,71,24.8,3.97,85,28.2,2.86,3.36,13,8,velo/BB%/velo change,ERA-FIP/whiff/age
+Anthony Nunez,Orioles,25,RP,90,23.4,3.9,55,23.8,3.97,60,25.9,4.07,3.49,12,9,velo/whiff/BB%,whiff/velo change/xwOBA gap
+Kyle Hurt,Dodgers,29,RP,83,24.2,3.9,48,24.6,3.97,46,29.3,4.14,3.56,16,7,velo/BB%/whiff,whiff/velo change/xwOBA gap
+Dylan Dodd,Braves,29,RP,88,23.0,3.92,53,23.4,3.97,50,27.3,2.54,3.82,9,10,velo change/whiff/IP load,ERA-FIP/BB%/velo
+Ryan Helsley,Orioles,32,RP,73,23.7,3.91,38,24.1,3.97,15,30.9,4.11,4.66,22,6,velo/BB%/xwOBA gap,whiff/velo change/ERA-FIP
+Kevin Gausman,Cubs,36,SP,168,22.1,3.98,133,24.5,3.58,178,24.5,4.51,3.74,13,25,starter/velo/ERA-FIP,IP load/starter/BB%
+Luis Medina,Athletics,28,RP,96,24.5,3.9,62,24.9,3.98,73,29.3,3.08,3.57,16,7,velo/BB%/whiff,whiff/ERA-FIP/velo change
+Jake Bennett,Red Sox,26,SP,117,20.2,3.98,82,22.5,3.62,113,20.0,3.65,3.51,13,25,starter/K%/xwOBA gap,BB%/starter/K%
+Alex Hoppe,Orioles,28,RP,81,22.3,3.91,46,22.7,3.98,43,24.5,4.43,3.43,17,7,velo/BB%/IP load,velo change/xwOBA gap/whiff
+Andrew Kittredge,Orioles,37,RP,90,21.2,3.95,54,21.6,3.98,48,18.7,3.54,3.74,8,17,velo/K%/IP load,BB%/K%/velo change
+Alex Vesia,Dodgers,31,RP,95,27.4,3.92,60,27.8,3.99,58,31.2,2.64,3.1,8,8,BB%/whiff/IP load,velo change/whiff/ERA-FIP
+Orion Kerkering,Phillies,26,RP,95,23.2,3.9,60,23.6,3.99,58,23.5,4.97,4.17,16,7,velo/BB%/xwOBA gap,velo change/xwOBA gap/K%
+Emmet Sheehan,Dodgers,27,SP,124,26.6,4.0,88,29.5,3.55,112,28.0,4.57,4.27,17,23,starter/velo/whiff,velo change/starter/BB%
+MacKenzie Gore,Rangers,28,SP,162,23.7,4.0,128,26.3,3.58,173,23.2,4.58,3.87,21,18,starter/velo/BB%,IP load/starter/velo change
+Kevin Kelly,Rays,29,RP,101,21.0,3.97,66,21.3,4.0,74,22.6,2.44,3.02,4,16,velo change/IP load/K%,BB%/velo/ERA-FIP
+Yennier Cano,Orioles,33,RP,91,20.8,3.93,56,21.2,4.0,50,22.1,2.9,2.78,9,13,velo/IP load/xwOBA gap,BB%/K%/velo change
+Nathan Eovaldi,Rangers,37,SP,146,22.3,4.02,111,24.8,3.63,146,23.5,4.2,4.19,12,25,starter/whiff/K%,BB%/starter/IP load
+Tim Mayza,Phillies,35,RP,95,20.4,3.98,60,20.7,4.03,67,23.6,3.48,3.4,10,12,velo change/xwOBA gap/velo,BB%/age/xwOBA gap
+Christian Scott,Mets,28,SP,115,25.1,4.03,80,27.9,3.6,110,28.3,3.85,3.61,21,14,starter/BB%/velo,starter/IP load/velo change
+Camilo Doval,Giants,29,RP,97,23.3,3.93,62,23.7,4.03,61,24.2,4.15,4.2,23,7,velo/BB%/velo change,whiff/xwOBA gap/age
+Taj Bradley,Twins,26,SP,163,24.5,4.03,128,27.3,3.59,178,27.4,3.73,3.82,21,15,starter/velo change/BB%,IP load/starter/whiff
+Luis Gastelum,Cardinals,25,RP,78,24.2,3.98,43,24.6,4.04,37,28.9,4.42,3.97,10,10,whiff/IP load/velo,whiff/BB%/velo change
+Shane Drohan,Brewers,28,SP,122,22.6,4.04,87,25.1,3.64,125,23.7,4.19,3.73,16,16,xwOBA gap/velo/starter,IP load/starter/xwOBA gap
+Tyler Wells,Rays,32,RP,98,22.6,4.0,63,23.0,4.04,72,26.0,2.38,3.38,5,16,whiff/IP load/age,BB%/ERA-FIP/velo change
+Erik Miller,Red Sox,29,RP,89,25.3,3.93,54,25.7,4.04,51,32.6,2.98,3.26,17,6,BB%/velo/whiff,whiff/velo change/ERA-FIP
+Bryan Hudson,White Sox,30,RP,95,21.2,3.98,60,21.5,4.04,67,20.9,3.74,3.29,11,12,velo change/xwOBA gap/K%,BB%/velo/K%
+Tayler Saucedo,Angels,34,RP,72,22.1,3.97,37,22.5,4.04,21,29.9,2.53,2.68,12,8,velo change/xwOBA gap/IP load,whiff/velo/BB%
+Chad Patrick,Brewers,28,RP,125,21.7,3.98,90,22.1,4.05,106,21.1,3.4,4.17,13,9,velo change/BB%/K%,ERA-FIP/K%/velo
+Ian Seymour,Rays,28,RP,132,25.6,4.02,97,26.1,4.05,133,28.7,4.21,4.09,8,16,velo change/xwOBA gap/whiff,BB%/IP load/velo
+Rico Garcia,Orioles,33,RP,97,23.1,4.0,62,23.5,4.05,67,25.7,3.09,3.89,11,12,velo/whiff/IP load,whiff/ERA-FIP/velo change
+José Soriano,Blue Jays,28,SP,166,21.3,4.06,131,23.6,3.68,177,22.7,3.91,3.9,21,20,starter/velo/BB%,IP load/starter/velo change
+Caleb Thielbar,Cubs,40,RP,91,24.0,4.01,56,24.4,4.06,50,28.3,4.86,4.7,9,9,velo change/IP load/whiff,age/whiff/velo
+Carlos Rodón,Yankees,34,SP,122,23.9,4.06,87,26.6,3.64,84,26.8,2.67,3.44,23,13,starter/BB%/velo change,starter/ERA-FIP/whiff
+Ryan Zeferjahn,Cubs,29,RP,100,26.2,3.96,66,26.7,4.06,70,30.9,3.88,3.82,27,4,velo change/velo/BB%,whiff/xwOBA gap/age
+Brad Keller,Phillies,31,RP,83,22.0,4.01,48,22.3,4.07,31,23.7,4.02,4.15,12,9,velo/IP load/BB%,velo change/age/ERA-FIP
+Robert Garcia,Rangers,31,RP,76,21.9,4.02,41,22.3,4.08,19,15.5,2.41,4.06,12,11,BB%/K%/IP load,K%/ERA-FIP/velo change
+Colin Holderman,Guardians,31,RP,89,20.2,3.98,54,20.6,4.08,53,22.5,2.73,3.16,16,7,velo change/velo/IP load,ERA-FIP/K%/whiff
+Matt Svanson,Cardinals,28,RP,88,22.2,4.01,53,22.6,4.09,43,19.8,7.27,4.3,9,8,velo/ERA-FIP/BB%,velo change/K%/age
+Kade Anderson,Mariners,22,SP,78,21.6,4.09,43,24.0,3.7,36,21.9,3.79,3.52,19,18,starter/IP load/K%,starter/BB%/K%
+Chase Silseth,Rangers,27,RP,91,24.4,4.01,56,24.8,4.09,60,27.3,3.6,3.93,19,7,BB%/velo/velo change,whiff/ERA-FIP/xwOBA gap
+Gordon Graceffo,Cardinals,27,RP,105,19.6,4.02,70,20.0,4.09,81,19.3,2.67,3.79,8,10,BB%/K%/velo change,K%/ERA-FIP/age
+Justin Wrobleski,Dodgers,26,SP,137,21.4,4.09,102,23.8,3.7,140,20.4,3.66,4.14,11,23,starter/velo/K%,BB%/IP load/starter
+Ryan Weathers,Yankees,27,SP,132,23.3,4.09,98,25.9,3.68,137,25.2,3.6,3.62,12,27,starter/velo/whiff,velo change/starter/BB%
+Andrew Nardi,Marlins,28,RP,71,24.6,4.04,36,25.0,4.1,23,27.3,5.16,4.6,14,8,BB%/xwOBA gap/IP load,whiff/xwOBA gap/velo change
+DL Hall,Brewers,28,RP,94,22.1,4.01,60,22.5,4.1,61,26.6,1.91,3.88,15,5,velo change/BB%/velo,ERA-FIP/age/whiff
+Janson Junk,Marlins,31,SP,133,17.2,4.1,98,19.1,3.76,124,17.0,4.22,4.13,16,20,starter/velo change/K%,starter/BB%/K%
+Framber Valdez,Tigers,33,SP,166,19.6,4.1,131,21.8,3.75,174,17.8,4.03,4.14,17,23,starter/K%/velo,IP load/starter/K%
+David Morgan,Padres,27,RP,81,22.9,4.02,46,23.2,4.1,33,24.1,3.78,3.88,21,6,velo/BB%/xwOBA gap,whiff/xwOBA gap/velo change
+Carmen Mlodzinski,Pirates,28,RP,131,19.0,4.03,96,19.3,4.1,123,18.1,3.95,3.75,7,19,velo/K%/ERA-FIP,velo change/K%/IP load
+Gage Jump,Athletics,24,SP,109,23.6,4.1,74,26.2,3.67,99,24.7,5.47,4.01,30,12,starter/velo/BB%,starter/xwOBA gap/velo change
+Cole Sulser,Rays,37,RP,90,21.7,4.05,55,22.0,4.1,56,23.7,4.31,3.63,6,13,IP load/velo change/ERA-FIP,BB%/velo/age
+Brock Stewart,Dodgers,35,RP,77,22.7,4.05,42,23.1,4.11,27,24.3,2.7,3.81,12,12,velo/xwOBA gap/IP load,velo change/ERA-FIP/whiff
+Garrett Cleavinger,Rays,33,RP,87,26.0,4.03,52,26.4,4.11,41,29.8,4.79,4.12,12,7,velo/BB%/whiff,velo change/whiff/age
+Daniel Duarte,Mets,30,RP,75,22.6,4.05,40,23.0,4.11,30,26.8,2.12,3.2,4,13,IP load/age/velo change,BB%/ERA-FIP/velo
+Tyler Mahle,Braves,32,SP,143,20.5,4.11,108,22.8,3.74,149,22.3,3.99,3.99,16,19,starter/velo change/K%,starter/IP load/BB%
+Dylan Smith,Giants,27,RP,81,21.6,4.02,46,22.0,4.11,40,25.4,3.86,3.63,15,5,velo change/BB%/velo,age/xwOBA gap/whiff
+Max Meyer,Marlins,28,SP,122,23.5,4.12,87,26.1,3.7,111,26.2,2.68,3.51,20,17,starter/velo/BB%,starter/ERA-FIP/IP load
+Dax Fulton,Marlins,25,RP,74,22.0,4.04,39,22.3,4.12,29,23.8,3.77,3.2,14,7,BB%/velo/IP load,velo change/whiff/xwOBA gap
+Bryan Abreu,Astros,30,RP,98,27.7,4.03,63,28.1,4.12,63,29.9,3.73,4.62,10,9,BB%/velo/whiff,velo change/whiff/ERA-FIP
+Fernando Cruz,Yankees,37,RP,92,27.1,4.03,57,27.5,4.12,55,28.6,3.13,4.18,13,10,whiff/BB%/xwOBA gap,whiff/ERA-FIP/velo change
+Brendon Little,Blue Jays,30,RP,81,25.5,4.03,46,25.9,4.12,28,33.3,6.35,4.93,34,3,BB%/velo change/whiff,whiff/xwOBA gap/age
+Mason Fluharty,Blue Jays,25,RP,97,23.5,4.06,62,23.8,4.13,63,24.7,3.3,3.66,10,10,velo change/BB%/xwOBA gap,velo/whiff/ERA-FIP
+Kyle Hart,Padres,34,RP,96,20.5,4.06,61,20.8,4.13,64,22.0,4.92,3.63,17,6,velo change/BB%/xwOBA gap,K%/age/xwOBA gap
+David Peterson,Cubs,31,SP,151,19.7,4.13,116,21.8,3.77,148,20.7,4.79,3.96,15,14,starter/velo change/BB%,IP load/starter/K%
+Miguel Ullola,Astros,25,RP,68,22.2,4.08,33,22.6,4.14,17,25.8,2.16,4.0,10,12,velo/IP load/whiff,ERA-FIP/BB%/whiff
+Dustin May,Brewers,29,SP,146,21.5,4.14,111,23.9,3.74,146,23.2,4.7,3.63,26,14,starter/velo change/velo,starter/IP load/BB%
+Hogan Harris,Athletics,30,RP,102,23.1,4.04,67,23.5,4.14,70,28.3,3.33,4.08,17,5,velo change/BB%/velo,ERA-FIP/xwOBA gap/age
+José Urquidy,Phillies,32,RP,78,19.5,4.08,43,19.8,4.14,36,18.3,4.95,3.62,14,13,xwOBA gap/velo change/IP load,BB%/K%/xwOBA gap
+Jordan Hicks,White Sox,30,RP,91,21.4,4.04,56,21.7,4.14,48,29.6,3.94,3.64,31,3,velo change/velo/BB%,xwOBA gap/age/whiff
+Erik Tolman,Nationals,28,RP,68,22.0,4.06,33,22.4,4.14,15,25.4,2.93,3.49,17,6,velo/BB%/IP load,ERA-FIP/whiff/velo change
+Mark Leiter Jr.,Athletics,36,RP,82,23.5,4.08,47,23.9,4.14,34,26.4,4.28,2.95,6,15,xwOBA gap/whiff/IP load,velo change/whiff/BB%
+Austin Warren,Mets,31,RP,86,22.5,4.07,51,22.8,4.15,50,25.5,4.11,4.07,14,6,velo change/BB%/IP load,age/whiff/xwOBA gap
+Michael Rucker,Mariners,33,RP,82,23.1,4.09,47,23.5,4.15,44,26.9,5.56,3.9,10,8,IP load/ERA-FIP/velo,velo change/age/xwOBA gap
+Huascar Brazobán,White Sox,37,RP,100,20.1,4.06,65,20.5,4.15,67,21.0,2.96,3.74,13,10,velo/BB%/velo change,K%/ERA-FIP/age
+Evan Sisk,Pirates,30,RP,84,23.3,4.05,49,23.7,4.15,45,25.4,3.02,3.73,16,6,velo change/BB%/xwOBA gap,velo/ERA-FIP/xwOBA gap
+Juan Mejia,Rockies,26,RP,101,21.6,4.06,66,21.9,4.15,70,20.4,5.27,4.17,20,7,velo/BB%/xwOBA gap,K%/xwOBA gap/whiff
+Taylor Clarke,Diamondbacks,34,RP,102,17.8,4.11,67,18.1,4.15,73,15.6,2.96,3.85,6,18,velo/K%/IP load,BB%/K%/ERA-FIP
+Caleb Kilian,Phillies,30,RP,84,22.9,4.08,49,23.3,4.15,48,26.8,4.91,3.83,14,8,velo/BB%/xwOBA gap,whiff/velo change/xwOBA gap
+Bubba Chandler,Pirates,24,SP,140,21.2,4.15,105,23.5,3.77,154,20.8,4.5,4.24,27,15,velo/starter/BB%,starter/IP load/velo change
+Greg Weissert,Red Sox,32,RP,97,20.8,4.11,62,21.1,4.16,61,23.5,3.26,3.97,8,12,xwOBA gap/velo/IP load,ERA-FIP/BB%/xwOBA gap
+Elvis Alvarado,Athletics,28,RP,92,24.7,4.09,57,25.2,4.16,55,28.4,3.9,4.56,17,8,velo/BB%/whiff,whiff/ERA-FIP/velo change
+Jakob Junis,Rangers,34,RP,94,18.1,4.1,59,18.4,4.16,54,16.2,3.64,3.93,8,11,velo change/K%/IP load,K%/BB%/velo
+Ty Madden,Tigers,27,RP,84,21.8,4.11,48,22.2,4.16,47,24.3,3.26,3.55,7,13,IP load/age/xwOBA gap,BB%/velo/ERA-FIP
+Michael Soroka,Diamondbacks,29,SP,127,23.1,4.16,92,25.6,3.77,116,24.1,3.41,3.19,10,24,starter/ERA-FIP/age,velo change/BB%/starter
+Wyatt Olds,Red Sox,27,RP,68,23.1,4.09,33,23.4,4.16,16,29.4,1.15,4.12,13,9,BB%/velo/whiff,ERA-FIP/whiff/velo change
+Jack Flaherty,Tigers,31,SP,120,25.1,4.16,85,27.9,3.71,88,26.0,4.48,4.05,20,14,starter/BB%/whiff,starter/velo change/whiff
+AJ Blubaugh,Astros,26,RP,111,22.8,4.09,76,23.2,4.16,96,23.4,3.66,4.31,13,9,velo change/velo/BB%,ERA-FIP/whiff/K%
+Connelly Early,Nationals,25,SP,109,23.8,4.16,74,26.4,3.75,95,23.5,3.33,4.54,17,19,starter/BB%/age,starter/ERA-FIP/velo change
+Kirby Yates,Pirates,40,RP,85,25.7,4.1,50,26.1,4.16,42,27.5,3.19,3.19,5,15,whiff/xwOBA gap/IP load,velo change/whiff/velo
+Sam Hentges,Giants,30,RP,78,22.2,4.08,43,22.5,4.17,37,23.7,3.19,3.24,15,6,BB%/velo/xwOBA gap,whiff/xwOBA gap/velo change
+Anthony Molina,Giants,25,SP,80,19.5,4.17,46,21.7,3.78,34,22.8,3.97,3.04,18,12,velo change/velo/IP load,BB%/starter/K%
+Josh Walker,Orioles,32,RP,76,21.6,4.1,41,22.0,4.17,30,23.0,2.08,3.33,9,11,xwOBA gap/IP load/BB%,ERA-FIP/velo change/xwOBA gap
+Jaden Hill,Rockies,27,RP,83,21.3,4.08,48,21.7,4.17,40,22.1,5.22,4.03,21,6,velo/BB%/xwOBA gap,K%/whiff/xwOBA gap
+Jacob Webb,Cubs,33,RP,100,22.0,4.11,65,22.4,4.17,67,25.7,3.36,4.03,10,10,velo change/whiff/velo,whiff/ERA-FIP/age
+Will Warren,Yankees,28,SP,154,22.8,4.18,119,25.3,3.74,156,23.3,3.92,3.94,17,19,starter/velo change/xwOBA gap,starter/IP load/BB%
+Landen Roupp,Giants,28,SP,148,21.1,4.18,113,23.4,3.81,155,21.8,4.01,3.73,19,16,starter/BB%/K%,starter/IP load/K%
+Eduard Bazardo,Mariners,31,RP,102,22.7,4.12,66,23.1,4.18,67,23.6,4.01,4.73,10,10,velo/velo change/IP load,ERA-FIP/K%/age
+Trevor Williams,Rangers,35,RP,83,19.9,4.13,48,20.2,4.18,29,28.3,3.14,3.8,8,8,velo change/IP load/xwOBA gap,velo/ERA-FIP/age
+Alec Gamboa,Red Sox,30,RP,76,19.4,4.11,42,19.7,4.18,33,17.4,1.91,3.19,11,12,velo/xwOBA gap/K%,K%/ERA-FIP/xwOBA gap
+Victor Vodnik,Marlins,27,RP,94,19.2,4.09,59,19.5,4.19,59,16.5,4.91,4.11,21,7,velo/BB%/K%,K%/xwOBA gap/age
+Enmanuel De Jesus,Tigers,30,RP,81,21.0,4.12,46,21.3,4.19,42,21.9,3.83,3.38,7,11,IP load/K%/ERA-FIP,K%/velo/velo change
+Brant Hurter,Tigers,28,RP,84,20.6,4.12,49,21.0,4.19,35,16.8,3.06,3.47,7,11,BB%/K%/IP load,K%/velo change/velo
+Ryan Fernandez,Cardinals,29,RP,74,23.1,4.11,40,23.4,4.19,23,28.0,3.52,3.23,15,8,xwOBA gap/BB%/whiff,whiff/xwOBA gap/velo change
+Brandon Pfaadt,Diamondbacks,28,SP,146,19.0,4.19,111,21.1,3.83,136,16.7,3.77,3.89,11,24,starter/K%/age,BB%/K%/IP load
+Emilio Pagán,Reds,36,RP,88,24.0,4.14,53,24.4,4.19,43,25.9,3.38,4.18,6,16,IP load/whiff/xwOBA gap,BB%/velo change/ERA-FIP
+Blake Treinen,Dodgers,39,RP,78,23.3,4.12,42,23.7,4.19,30,23.8,3.64,3.74,11,10,xwOBA gap/velo/BB%,velo change/age/xwOBA gap
+JoJo Romero,Brewers,30,RP,94,20.7,4.13,59,21.1,4.19,56,22.7,3.36,3.97,7,12,IP load/velo/K%,BB%/ERA-FIP/K%
+Jason Adam,Padres,35,RP,84,20.9,4.13,49,21.3,4.19,34,15.5,2.62,4.85,8,21,whiff/K%/velo,ERA-FIP/K%/velo change
+Cam Sanders,Orioles,30,RP,75,23.4,4.11,40,23.8,4.2,29,30.5,4.6,3.27,20,4,BB%/velo/whiff,whiff/age/xwOBA gap
+Jonah Tong,Mets,24,SP,77,23.4,4.2,42,26.0,3.78,31,25.4,3.82,3.3,14,13,BB%/IP load/xwOBA gap,velo change/starter/whiff
+Isaac Mattson,Pirates,31,RP,84,20.5,4.12,49,20.8,4.2,39,20.5,5.35,3.72,10,7,BB%/velo change/IP load,K%/age/velo
+Paul Blackburn,Yankees,33,RP,106,19.2,4.13,71,19.5,4.2,85,20.5,1.59,3.75,11,10,velo change/BB%/K%,ERA-FIP/K%/velo
+Riley O'Brien,Cardinals,32,RP,97,21.4,4.1,62,21.7,4.2,64,23.2,4.08,3.94,12,9,velo/BB%/IP load,velo change/K%/age
+Noah Cameron,Royals,27,SP,162,20.6,4.2,128,22.9,3.82,177,21.2,4.11,3.92,15,21,starter/velo change/K%,IP load/starter/velo
+Shawn Armstrong,Guardians,36,RP,85,21.4,4.14,50,21.8,4.21,35,22.1,4.58,4.43,8,8,BB%/IP load/K%,velo change/K%/age
+Luis Mey,Reds,26,RP,79,24.3,4.11,44,24.7,4.21,35,30.3,6.23,3.59,16,5,velo/BB%/ERA-FIP,velo change/whiff/xwOBA gap
+Yusei Kikuchi,Angels,36,SP,112,21.6,4.21,77,24.0,3.79,68,22.0,4.92,3.93,26,14,starter/velo/BB%,starter/K%/age
+Sean Burke,White Sox,27,SP,160,23.7,4.21,125,26.4,3.78,172,25.8,3.34,3.62,14,20,starter/velo/BB%,IP load/starter/velo change
+Bennett Sousa,Astros,32,RP,80,22.9,4.14,45,23.3,4.21,30,22.7,6.0,4.93,15,9,BB%/xwOBA gap/whiff,velo change/whiff/xwOBA gap
+Ray Kerr,Braves,32,RP,69,20.3,4.17,34,20.7,4.22,18,16.7,1.47,3.97,7,22,velo/IP load/K%,BB%/ERA-FIP/K%
+Tyler Alexander,Rangers,32,RP,106,18.6,4.16,71,18.9,4.22,73,19.2,3.7,3.1,7,12,velo change/K%/xwOBA gap,velo/K%/BB%
+Victor Mederos,Braves,26,RP,79,20.9,4.13,44,21.3,4.22,34,23.0,3.41,3.07,17,7,velo change/xwOBA gap/IP load,whiff/K%/xwOBA gap
+Tejay Antone,Reds,33,RP,88,22.0,4.15,52,22.4,4.22,55,24.4,3.11,3.75,7,14,IP load/whiff/K%,BB%/ERA-FIP/velo
+Andre Pallante,Cardinals,28,SP,157,16.5,4.22,122,18.4,3.89,162,16.2,3.83,3.74,23,20,starter/velo change/velo,starter/K%/IP load
+David Sandlin,White Sox,26,SP,80,22.5,4.22,45,25.0,3.8,40,24.0,5.58,4.41,20,13,starter/velo/xwOBA gap,starter/BB%/xwOBA gap
+Joe Boyle,Rays,27,SP,75,23.7,4.22,40,26.3,3.79,19,25.9,5.21,2.99,24,9,velo/starter/BB%,velo change/starter/whiff
+Trevor McDonald,Giants,26,SP,97,19.6,4.22,62,21.8,3.86,70,18.4,5.12,4.27,24,15,starter/velo change/K%,starter/K%/BB%
+Yovanny Cruz,Nationals,27,RP,68,21.1,4.14,33,21.5,4.22,16,21.4,5.06,4.91,23,6,velo/BB%/IP load,K%/velo change/xwOBA gap
+Jackson Jobe,Tigers,24,SP,88,22.2,4.22,53,24.6,3.8,46,26.4,3.91,4.16,29,12,starter/velo/velo change,starter/ERA-FIP/xwOBA gap
+Pierce Johnson,Reds,36,RP,90,21.0,4.15,55,21.4,4.22,49,19.9,4.62,4.68,14,9,velo change/velo/IP load,K%/age/xwOBA gap
+Franco Aleman,Guardians,27,RP,71,22.9,4.15,36,23.3,4.22,22,27.2,4.43,4.8,16,9,xwOBA gap/velo/IP load,xwOBA gap/ERA-FIP/velo change
+Trey Yesavage,Blue Jays,23,SP,110,23.3,4.23,75,25.9,3.82,98,24.2,3.69,4.22,23,15,starter/BB%/whiff,starter/velo change/whiff
+Burch Smith,Tigers,37,RP,68,21.1,4.17,34,21.4,4.23,17,27.4,3.18,3.51,10,9,xwOBA gap/IP load/BB%,xwOBA gap/velo/age
+Wandy Peralta,Padres,35,RP,106,17.0,4.16,71,17.3,4.23,77,15.6,3.61,3.99,13,13,velo/velo change/K%,K%/BB%/ERA-FIP
+Shane Baz,Orioles,28,SP,166,21.2,4.23,132,23.6,3.84,180,20.0,4.11,3.62,15,25,starter/velo/K%,velo change/IP load/starter
+Joey Cantillo,Guardians,27,SP,149,24.4,4.23,114,27.1,3.8,159,24.9,3.62,3.98,16,18,starter/BB%/xwOBA gap,IP load/starter/velo change
+Nick Frasso,Rockies,28,RP,71,21.3,4.17,36,21.6,4.23,22,22.2,5.82,4.12,13,10,xwOBA gap/velo/IP load,BB%/K%/xwOBA gap
+Brock Burke,Reds,30,RP,103,21.3,4.15,68,21.6,4.23,74,23.6,2.3,3.76,12,9,BB%/velo/IP load,ERA-FIP/velo change/whiff
+Michael King,Padres,32,SP,160,21.6,4.23,125,24.0,3.84,185,21.0,3.21,4.13,17,21,starter/velo change/BB%,IP load/starter/ERA-FIP
+Dietrich Enns,Orioles,36,RP,73,20.8,4.16,38,21.2,4.23,16,18.6,3.94,3.54,19,5,BB%/velo change/xwOBA gap,K%/velo/xwOBA gap
+Quinn Mathews,Cardinals,26,SP,85,21.5,4.24,50,23.9,3.84,49,21.8,3.83,3.83,24,16,starter/xwOBA gap/BB%,starter/K%/xwOBA gap
+Peyton Gray,Rangers,32,RP,88,22.0,4.19,53,22.4,4.24,56,24.1,3.86,4.12,9,13,xwOBA gap/IP load/K%,BB%/xwOBA gap/ERA-FIP
+Ryan Watson,Angels,29,RP,96,20.5,4.18,61,20.9,4.24,72,21.2,4.0,3.82,6,13,K%/IP load/ERA-FIP,BB%/K%/velo
+Kyle Bradish,Orioles,30,SP,141,22.3,4.24,106,24.8,3.82,155,21.2,4.12,4.36,23,18,starter/velo/BB%,starter/IP load/K%
+Patrick Sandoval,Red Sox,30,SP,95,21.7,4.24,60,24.1,3.83,70,22.7,5.12,3.77,23,13,starter/xwOBA gap/BB%,starter/K%/xwOBA gap
+José Alvarado,Phillies,32,RP,92,23.1,4.16,57,23.5,4.24,58,25.6,5.86,3.82,11,9,velo/BB%/xwOBA gap,velo change/xwOBA gap/age
+Sam Bachman,Angels,27,RP,86,21.1,4.15,51,21.4,4.25,49,22.6,4.81,4.99,31,5,velo/velo change/BB%,whiff/K%/xwOBA gap
+Ryan Walker,Giants,31,RP,82,20.6,4.18,48,20.9,4.25,33,14.8,7.16,5.52,14,8,BB%/velo/K%,K%/velo change/xwOBA gap
+Kendry Rojas,Twins,24,RP,75,22.9,4.15,40,23.3,4.25,30,26.2,3.34,4.01,28,6,BB%/xwOBA gap/velo,ERA-FIP/xwOBA gap/whiff
+Seth Johnson,Athletics,28,RP,78,22.9,4.16,43,23.3,4.25,34,25.3,5.88,4.61,26,6,velo/xwOBA gap/BB%,xwOBA gap/whiff/age
+Matthew Boyd,Cubs,36,SP,141,19.2,4.25,106,21.4,3.89,127,18.5,3.91,4.21,13,24,starter/K%/ERA-FIP,starter/K%/IP load
+Kenley Jansen,Tigers,39,RP,88,23.8,4.18,53,24.2,4.25,45,28.3,3.2,4.46,6,8,BB%/IP load/whiff,ERA-FIP/age/velo change
+Seranthony Domínguez,Mariners,32,RP,97,24.0,4.17,62,24.4,4.25,62,25.0,3.63,4.54,15,9,velo/BB%/whiff,ERA-FIP/velo change/whiff
+Will Dion,Nationals,27,RP,85,23.8,4.2,50,24.2,4.26,50,27.4,3.62,4.07,8,12,xwOBA gap/IP load/BB%,velo/ERA-FIP/xwOBA gap
+Drew Rom,Athletics,27,RP,69,20.8,4.2,34,21.2,4.26,18,20.5,5.6,3.1,8,8,IP load/ERA-FIP/K%,K%/velo/velo change
+Keaton Winn,Giants,29,RP,82,19.5,4.19,48,19.9,4.26,43,18.8,3.35,3.87,13,10,velo/velo change/BB%,K%/ERA-FIP/age
+Mark Manfredi,Rockies,27,RP,69,21.1,4.18,34,21.4,4.26,18,21.3,3.06,3.55,10,8,BB%/IP load/velo,K%/ERA-FIP/velo change
+Jefry Yan,Mets,30,RP,70,22.7,4.18,35,23.0,4.27,20,27.1,4.87,4.82,28,5,BB%/velo/xwOBA gap,whiff/xwOBA gap/velo change
+Ryne Nelson,Diamondbacks,29,SP,119,19.3,4.27,84,21.4,3.88,87,17.6,4.95,5.26,19,16,starter/velo change/velo,BB%/K%/starter
+Sandy Alcantara,Marlins,31,SP,184,17.4,4.27,150,19.4,3.92,214,17.1,3.87,4.08,18,24,starter/velo/velo change,IP load/starter/K%
+Jovani Morán,Red Sox,30,RP,93,23.6,4.19,58,23.9,4.27,66,26.8,3.15,4.26,13,8,velo change/BB%/whiff,ERA-FIP/whiff/velo
+Peter Lambert,Astros,30,SP,138,21.5,4.27,103,23.9,3.88,156,23.2,3.82,3.91,19,20,starter/xwOBA gap/BB%,starter/IP load/K%
+Braydon Fisher,Blue Jays,26,RP,103,23.9,4.19,68,24.3,4.27,76,23.9,3.21,4.38,9,10,BB%/velo/whiff,velo change/ERA-FIP/whiff
+Nick Mears,Royals,30,RP,75,21.0,4.2,40,21.3,4.27,19,18.1,5.12,4.6,11,8,BB%/velo/IP load,velo change/K%/age
+Clay Holmes,Cubs,34,SP,127,18.4,4.27,92,20.4,3.94,101,18.6,3.29,3.63,17,18,starter/BB%/K%,starter/K%/velo change
+Drew Anderson,Tigers,33,RP,114,22.7,4.21,79,23.1,4.28,108,25.0,3.67,4.28,13,13,velo/xwOBA gap/BB%,ERA-FIP/IP load/xwOBA gap
+José Fermin,Angels,25,RP,90,23.8,4.2,55,24.2,4.28,54,26.1,3.86,3.86,12,9,velo/BB%/whiff,velo change/whiff/xwOBA gap
+Chris Murphy,White Sox,29,RP,80,21.1,4.18,45,21.4,4.28,34,23.3,4.81,4.35,25,6,velo change/velo/BB%,whiff/xwOBA gap/K%
+Blas Castaño,Rockies,28,RP,74,19.7,4.21,39,20.0,4.28,27,18.9,3.62,4.67,13,7,velo change/IP load/K%,K%/ERA-FIP/BB%
+Cam Booser,Rays,35,RP,84,23.2,4.24,49,23.6,4.29,41,29.6,1.98,2.93,4,19,IP load/whiff/age,BB%/velo change/ERA-FIP
+Roki Sasaki,Dodgers,25,SP,125,22.1,4.29,90,24.5,3.85,122,23.6,4.49,4.73,40,12,velo change/velo/starter,starter/IP load/whiff
+Mick Abel,Twins,25,SP,74,22.5,4.3,39,25.0,3.89,20,24.7,3.98,2.76,17,12,starter/velo/BB%,velo change/starter/whiff
+Brayan Bello,Red Sox,28,RP,135,18.4,4.23,100,18.7,4.3,116,18.3,4.33,3.97,11,16,K%/velo/velo change,K%/BB%/IP load
+Freddy Peralta,Rays,31,SP,162,23.0,4.3,127,25.5,3.87,169,21.4,4.42,4.28,19,23,starter/velo/xwOBA gap,starter/IP load/velo change
+Raymond Burgos,Red Sox,28,RP,71,20.5,4.26,36,20.8,4.3,21,19.5,4.22,3.57,3,19,IP load/K%/ERA-FIP,BB%/velo/K%
+Kody Funderburk,Twins,30,RP,90,20.6,4.21,55,21.0,4.3,51,22.1,3.71,3.65,10,8,BB%/IP load/xwOBA gap,K%/velo/velo change
+Nick Martinez,Rays,36,SP,167,16.0,4.3,132,17.8,3.97,180,15.1,3.1,3.96,10,35,starter/K%/velo change,BB%/IP load/starter
+Robert Stock,Mets,37,SP,75,20.0,4.3,40,22.2,3.91,30,19.7,5.93,3.92,35,8,velo change/starter/BB%,starter/K%/age
+Michael Wacha,Royals,35,SP,178,18.2,4.3,143,20.2,3.94,201,19.5,3.32,4.38,13,27,starter/velo change/K%,IP load/starter/BB%
+Tyler Davis,White Sox,28,RP,76,20.8,4.22,41,21.2,4.3,32,21.1,3.66,4.13,12,7,velo/BB%/IP load,K%/ERA-FIP/velo change
+Luinder Avila,Royals,25,SP,96,20.9,4.31,61,23.2,3.91,70,19.7,5.53,4.54,31,8,BB%/velo/velo change,K%/starter/xwOBA gap
+Foster Griffin,Guardians,31,SP,146,21.0,4.31,111,23.4,3.92,173,21.9,3.6,3.96,9,27,starter/K%/age,starter/IP load/BB%
+Gerardo Carrillo,Diamondbacks,28,RP,69,22.3,4.21,34,22.7,4.31,17,25.9,4.15,3.62,24,4,BB%/xwOBA gap/velo,whiff/xwOBA gap/velo change
+Cole Winn,Rangers,27,RP,88,21.3,4.25,53,21.6,4.31,48,22.8,5.62,4.02,6,13,IP load/ERA-FIP/velo,velo change/BB%/K%
+Bryce Miller,Mariners,28,SP,128,22.2,4.31,93,24.6,3.87,119,24.5,4.17,4.41,22,16,starter/velo/velo change,starter/IP load/BB%
+Pete Fairbanks,Marlins,33,RP,87,23.8,4.25,52,24.2,4.31,41,31.1,6.31,4.6,8,8,velo/BB%/IP load,velo change/whiff/age
+Brady Basso,Athletics,29,RP,83,17.7,4.27,48,18.0,4.32,43,15.5,6.07,3.63,13,15,xwOBA gap/K%/ERA-FIP,BB%/K%/xwOBA gap
+Matthew Liberatore,Cardinals,27,SP,153,20.9,4.32,118,23.2,3.9,155,22.8,5.23,4.62,21,17,starter/velo change/velo,starter/IP load/K%
+Brooks Raley,Phillies,39,RP,89,21.9,4.26,54,22.3,4.32,53,22.8,3.25,3.95,3,15,IP load/BB%/K%,velo change/velo/ERA-FIP
+Steven Cruz,Royals,28,RP,94,22.5,4.27,59,22.9,4.32,59,26.4,4.3,5.16,14,11,velo/xwOBA gap/velo change,ERA-FIP/xwOBA gap/whiff
+Cole Wilcox,Mariners,27,RP,74,21.2,4.23,39,21.5,4.32,27,22.8,4.0,4.1,16,6,velo/BB%/IP load,whiff/K%/ERA-FIP
+Hayden Wesneski,Astros,29,SP,94,20.3,4.32,59,22.5,3.94,61,18.7,3.25,3.53,16,19,starter/K%/IP load,starter/K%/velo change
+Blake Weiman,Angels,31,RP,69,20.6,4.29,34,21.0,4.33,18,20.3,2.55,4.01,7,20,xwOBA gap/IP load/K%,BB%/ERA-FIP/velo
+Connor Seabold,Royals,31,RP,73,19.4,4.25,38,19.8,4.33,24,17.4,5.25,4.27,17,7,velo change/xwOBA gap/IP load,K%/xwOBA gap/velo
+Gabriel Hughes,Rockies,25,SP,92,20.4,4.33,57,22.7,3.95,64,19.8,6.33,4.04,22,14,starter/xwOBA gap/ERA-FIP,starter/K%/xwOBA gap
+Orlando Ribalta,Nationals,29,RP,84,21.2,4.24,49,21.6,4.33,43,23.6,3.77,3.91,17,8,velo/velo change/BB%,xwOBA gap/ERA-FIP/whiff
+Luke Murphy,Angels,27,RP,70,21.4,4.26,35,21.7,4.34,20,22.5,6.75,4.2,16,6,xwOBA gap/BB%/IP load,xwOBA gap/K%/velo change
+Tatsuya Imai,Astros,29,SP,98,25.4,4.34,63,28.2,3.88,77,28.7,4.93,4.25,23,8,BB%/velo/starter,whiff/starter/velo change
+Tyler Samaniego,Red Sox,28,RP,70,20.3,4.26,35,20.6,4.34,20,18.9,2.66,3.54,8,12,IP load/K%/BB%,K%/ERA-FIP/velo
+Luis Severino,Athletics,33,SP,108,19.3,4.34,73,21.4,3.96,63,24.0,4.16,4.47,29,10,starter/velo/velo change,starter/ERA-FIP/age
+Cionel Pérez,Mets,31,RP,85,20.1,4.24,50,20.4,4.34,45,22.2,4.76,4.42,18,7,velo/velo change/xwOBA gap,K%/xwOBA gap/age
+Brennan Bernardino,Rockies,35,RP,97,18.8,4.27,62,19.2,4.34,64,18.4,2.81,3.52,4,19,K%/IP load/age,BB%/K%/velo
+Stephen Kolek,Royals,30,SP,98,17.0,4.34,63,18.9,4.0,54,15.2,4.5,4.54,17,21,starter/K%/velo change,BB%/starter/K%
+Brandon Eisert,Pirates,29,RP,89,22.6,4.29,54,23.0,4.34,44,25.9,5.52,3.67,10,11,xwOBA gap/velo change/whiff,velo/BB%/whiff
+Hunter Dobbins,Cardinals,27,SP,93,20.5,4.34,58,22.8,3.95,54,22.5,3.67,4.3,17,14,starter/velo/BB%,velo change/starter/ERA-FIP
+Keider Montero,Tigers,26,SP,147,18.1,4.34,112,20.1,3.97,155,17.1,3.48,3.98,15,21,starter/velo change/K%,BB%/IP load/K%
+Craig Kimbrel,Royals,39,RP,84,22.3,4.26,49,22.7,4.35,46,20.4,4.5,4.12,11,9,BB%/IP load/K%,K%/age/xwOBA gap
+Troy Melton,Tigers,26,SP,122,20.1,4.35,87,22.4,3.98,114,20.0,2.76,4.09,15,24,starter/velo/K%,starter/velo change/ERA-FIP
+Brad Lord,Nationals,27,RP,115,20.2,4.29,80,20.5,4.35,83,21.6,3.78,4.29,9,11,velo/BB%/K%,K%/ERA-FIP/velo change
+Casey Mize,Padres,30,SP,141,19.7,4.35,106,21.9,3.96,131,20.0,4.32,4.14,15,27,starter/xwOBA gap/velo,velo change/starter/BB%
+Riley Cornelio,Nationals,27,RP,78,22.5,4.26,43,22.9,4.36,37,25.0,3.68,4.0,21,5,BB%/whiff/velo,whiff/ERA-FIP/velo change
+Cade Gibson,Marlins,29,RP,91,19.3,4.28,56,19.7,4.36,50,19.9,5.36,3.99,10,9,velo change/xwOBA gap/BB%,K%/velo/xwOBA gap
+Tyler Zuber,Marlins,32,RP,81,21.9,4.31,46,22.3,4.36,40,24.0,5.67,5.24,17,10,xwOBA gap/velo change/velo,BB%/xwOBA gap/age
+Reynaldo López,Braves,33,SP,100,21.2,4.36,65,23.6,3.96,79,21.1,4.54,4.39,10,16,velo/BB%/K%,velo change/K%/age
+Dennis Santana,Diamondbacks,31,RP,95,20.1,4.3,60,20.4,4.36,57,19.6,5.56,5.15,8,12,BB%/K%/IP load,velo change/K%/whiff
+Alimber Santa,Astros,24,RP,68,19.8,4.3,33,20.2,4.37,15,15.3,1.17,3.95,7,11,K%/IP load/BB%,ERA-FIP/K%/velo change
+Tyler Rogers,Blue Jays,36,RP,103,15.6,4.33,68,15.9,4.37,71,13.6,1.77,3.35,2,21,K%/IP load/age,velo/K%/ERA-FIP
+Antwone Kelly,Pirates,23,RP,69,20.0,4.3,34,20.3,4.37,19,17.3,4.82,5.83,18,9,velo/xwOBA gap/IP load,K%/ERA-FIP/xwOBA gap
+Brycen Mautz,Cardinals,25,RP,68,22.2,4.29,33,22.6,4.37,15,25.3,5.87,4.86,21,6,BB%/xwOBA gap/whiff,whiff/xwOBA gap/velo change
+Brent Suter,Braves,37,RP,112,18.8,4.33,77,19.1,4.37,91,20.7,3.36,3.53,5,16,velo change/K%/xwOBA gap,velo/BB%/K%
+Brenan Hanifee,Tigers,29,RP,77,16.7,4.33,42,16.9,4.38,21,10.8,5.06,6.33,10,14,K%/velo/IP load,K%/ERA-FIP/BB%
+Lucas Erceg,Royals,32,RP,90,18.5,4.29,55,18.8,4.38,48,14.9,5.59,5.4,19,8,velo/BB%/K%,K%/velo change/xwOBA gap
+Jason Foley,Giants,31,RP,73,17.6,4.31,38,17.9,4.38,26,12.8,4.15,4.22,11,10,velo/K%/IP load,K%/velo change/age
+Lake Bachar,Pirates,32,RP,110,23.3,4.32,75,23.7,4.39,87,26.0,3.43,4.32,10,13,velo/BB%/whiff,velo change/ERA-FIP/whiff
+Jake Bird,Nationals,31,RP,85,21.8,4.31,50,22.2,4.39,39,23.8,5.35,4.39,12,11,xwOBA gap/velo/IP load,BB%/xwOBA gap/whiff
+Chris Bassitt,Orioles,38,SP,128,19.0,4.39,93,21.2,4.02,102,16.1,4.41,4.31,18,18,starter/velo change/K%,K%/starter/velo
+Ryan Thompson,Diamondbacks,35,RP,84,17.9,4.34,50,18.2,4.39,41,15.6,4.43,3.81,6,16,K%/xwOBA gap/IP load,K%/BB%/velo
+Travis Adams,Twins,27,RP,93,22.1,4.32,58,22.5,4.39,59,25.1,4.58,4.03,10,9,BB%/IP load/xwOBA gap,velo change/whiff/xwOBA gap
+Chase Dollander,Rockies,25,RP,92,20.8,4.31,57,21.1,4.39,44,24.9,3.89,4.17,24,8,velo/velo change/xwOBA gap,ERA-FIP/xwOBA gap/age
+Tristan Beck,Giants,31,RP,75,17.5,4.33,40,17.8,4.4,19,10.8,5.21,4.47,9,13,K%/velo/IP load,K%/BB%/age
+Craig Yoho,Guardians,27,RP,80,22.1,4.31,45,22.5,4.4,38,25.0,4.93,4.64,15,7,velo change/BB%/IP load,whiff/xwOBA gap/velo
+Keegan Akin,Orioles,32,RP,79,20.7,4.33,44,21.1,4.4,25,14.9,5.68,4.36,12,12,K%/IP load/xwOBA gap,K%/BB%/xwOBA gap
+Josh Ekness,Marlins,25,RP,75,19.7,4.31,40,20.0,4.4,31,17.9,3.23,4.53,18,6,velo/BB%/IP load,K%/ERA-FIP/velo change
+Trevor Richards,White Sox,34,RP,102,20.1,4.34,67,20.5,4.4,83,21.2,3.69,4.2,6,13,velo change/K%/IP load,BB%/K%/velo
+Adam Macko,Rangers,26,RP,76,21.3,4.33,40,21.6,4.4,31,22.1,5.23,4.87,14,10,xwOBA gap/velo/IP load,K%/whiff/xwOBA gap
+Andrew Painter,Phillies,24,SP,123,20.9,4.4,88,23.2,3.98,127,20.8,5.4,4.67,26,17,starter/velo/xwOBA gap,starter/IP load/K%
+Tanner Banks,Phillies,35,RP,85,20.9,4.35,50,21.2,4.4,36,21.6,6.19,5.19,8,12,xwOBA gap/IP load/ERA-FIP,velo change/K%/velo
+Tyler Ferguson,Cubs,33,RP,75,22.2,4.31,40,22.6,4.4,19,26.9,5.3,6.15,8,12,velo change/IP load/velo,BB%/ERA-FIP/age
+Bryan King,Astros,30,RP,97,20.5,4.34,62,20.8,4.4,61,18.3,5.19,4.78,9,12,xwOBA gap/K%/IP load,K%/velo/xwOBA gap
+Tim Herrin,Guardians,30,RP,93,21.7,4.3,58,22.0,4.4,57,22.5,3.02,4.09,12,10,BB%/velo/whiff,ERA-FIP/whiff/K%
+A.J. Minter,Twins,33,RP,84,21.7,4.37,49,22.1,4.41,46,22.0,2.56,4.46,3,23,IP load/K%/age,BB%/velo change/ERA-FIP
+Phil Maton,Cubs,34,RP,80,23.5,4.33,45,23.9,4.41,28,22.8,6.18,5.49,7,10,BB%/IP load/whiff,velo change/velo/whiff
+Nate Pearson,Royals,30,RP,84,19.8,4.31,50,20.2,4.41,46,20.5,4.11,3.97,17,7,velo/BB%/IP load,K%/velo change/age
+Jayden Murray,Cubs,30,RP,69,19.6,4.33,34,19.9,4.41,16,17.7,9.37,5.43,18,7,xwOBA gap/velo/BB%,K%/velo change/xwOBA gap
+Yerry De los Santos,Yankees,29,RP,75,19.0,4.34,40,19.3,4.41,22,18.1,2.05,5.01,7,13,velo/IP load/K%,ERA-FIP/K%/velo change
+Eric Orze,Twins,29,RP,85,19.9,4.33,50,20.3,4.42,41,19.0,5.66,3.34,10,9,BB%/xwOBA gap/ERA-FIP,velo change/K%/xwOBA gap
+Beau Brieske,Tigers,29,RP,75,20.9,4.35,40,21.2,4.42,25,23.5,4.97,4.6,11,11,velo/xwOBA gap/IP load,BB%/xwOBA gap/velo change
+Brandan Bidois,Pirates,26,RP,68,22.1,4.34,33,22.5,4.42,16,25.0,6.32,7.18,29,7,BB%/velo/xwOBA gap,whiff/ERA-FIP/xwOBA gap
+Ryne Stanek,Cardinals,35,RP,97,21.9,4.33,62,22.3,4.42,63,24.3,4.02,4.52,15,9,velo/BB%/whiff,velo change/whiff/ERA-FIP
+Gus Varland,Nationals,30,RP,76,20.6,4.35,42,20.9,4.42,33,20.6,6.55,5.28,13,9,velo/xwOBA gap/IP load,K%/xwOBA gap/velo change
+Luis Castillo,White Sox,34,SP,143,19.8,4.42,108,22.0,4.01,131,18.9,5.85,5.04,20,18,starter/velo/velo change,starter/K%/IP load
+Enyel De Los Santos,Astros,31,RP,102,20.9,4.37,67,21.2,4.42,71,22.3,4.79,4.11,9,16,velo/xwOBA gap/whiff,velo change/BB%/K%
+Mason Adams,Rockies,27,SP,74,22.7,4.42,40,25.2,3.99,29,25.0,4.03,5.0,21,15,starter/xwOBA gap/IP load,starter/ERA-FIP/xwOBA gap
+Chase Shugart,Phillies,30,RP,91,21.5,4.36,56,21.9,4.43,54,26.5,4.02,4.66,9,9,velo change/IP load/BB%,ERA-FIP/age/velo
+Adrian Houser,Giants,34,SP,127,16.5,4.43,92,18.4,4.08,110,16.0,4.02,4.55,15,17,velo change/velo/K%,K%/BB%/starter
+JT Brubaker,Giants,33,RP,93,17.5,4.34,58,17.8,4.43,60,15.6,3.58,4.28,8,11,K%/BB%/velo change,K%/ERA-FIP/age
+Beck Way,Royals,27,RP,72,20.6,4.36,37,20.9,4.43,23,20.0,3.86,4.94,12,11,IP load/xwOBA gap/BB%,ERA-FIP/K%/velo change
+Luis García,Twins,40,RP,73,18.4,4.36,38,18.7,4.43,15,8.1,9.0,5.43,11,14,velo/K%/ERA-FIP,K%/velo change/age
+Zack Kelly,Red Sox,32,RP,72,21.1,4.36,37,21.4,4.44,16,19.7,3.31,3.65,7,12,IP load/BB%/K%,velo change/K%/ERA-FIP
+Jose Cuas,Royals,33,RP,72,21.2,4.35,37,21.5,4.44,23,23.1,2.31,2.89,9,7,BB%/IP load/whiff,velo/ERA-FIP/whiff
+Alan Rangel,Phillies,29,RP,74,21.2,4.37,39,21.6,4.45,26,23.6,5.88,4.6,19,9,xwOBA gap/BB%/IP load,xwOBA gap/velo/K%
+José Suarez,Athletics,29,RP,93,20.9,4.37,58,21.3,4.45,61,22.0,5.87,3.85,10,11,xwOBA gap/BB%/ERA-FIP,velo change/K%/xwOBA gap
+Tyler Schweitzer,White Sox,26,RP,79,16.9,4.38,44,17.2,4.45,37,11.7,3.13,4.14,7,14,K%/IP load/velo,K%/ERA-FIP/BB%
+Grayson Rodriguez,Angels,27,SP,109,20.9,4.45,74,23.3,4.04,99,19.1,6.02,5.01,29,15,starter/velo/BB%,starter/K%/velo change
+Peyton Pallette,Guardians,26,RP,70,21.5,4.36,35,21.8,4.45,21,22.7,5.23,4.99,16,5,BB%/velo/IP load,whiff/K%/velo change
+Joe Mantiply,Blue Jays,36,RP,74,19.3,4.4,40,19.7,4.45,27,19.8,3.0,3.58,4,18,IP load/xwOBA gap/K%,BB%/velo/K%
+Albert Suárez,Orioles,37,RP,93,18.0,4.39,58,18.3,4.45,63,17.6,3.86,4.24,7,15,K%/IP load/xwOBA gap,K%/BB%/velo
+Tobias Myers,Mets,28,RP,92,19.1,4.41,57,19.4,4.46,54,17.8,5.53,4.65,7,14,K%/IP load/ERA-FIP,K%/BB%/velo change
+Paxton Schultz,Nationals,29,RP,79,21.2,4.39,44,21.6,4.46,32,20.9,6.4,4.34,8,12,xwOBA gap/IP load/ERA-FIP,velo change/K%/velo
+Ryan Gusto,Marlins,28,SP,114,19.9,4.46,79,22.1,4.05,88,18.9,4.09,4.17,15,19,starter/K%/xwOBA gap,starter/K%/BB%
+Matt Wilkinson,Giants,24,SP,74,20.4,4.46,39,22.6,4.07,28,18.2,3.58,4.55,9,22,starter/IP load/xwOBA gap,BB%/K%/velo
+Paul Sewald,Blue Jays,37,RP,89,22.0,4.42,54,22.4,4.46,53,24.2,4.72,5.24,7,13,velo change/IP load/xwOBA gap,BB%/velo/ERA-FIP
+Kyle Backhus,Phillies,29,RP,72,20.3,4.4,38,20.7,4.47,20,21.3,4.95,4.25,7,13,xwOBA gap/IP load/K%,BB%/velo/K%
+George Klassen,Angels,25,SP,74,20.6,4.47,38,22.9,4.06,27,19.2,3.67,4.73,35,9,BB%/starter/velo,starter/K%/ERA-FIP
+Grant Anderson,Brewers,30,RP,96,21.7,4.41,62,22.0,4.47,59,22.1,3.36,4.32,10,12,xwOBA gap/BB%/IP load,ERA-FIP/K%/whiff
+Brandon Young,Orioles,28,SP,144,19.5,4.47,109,21.6,4.05,157,19.9,3.56,4.47,30,16,velo change/starter/xwOBA gap,starter/IP load/K%
+AJ Smith-Shawver,Braves,24,SP,80,20.8,4.47,45,23.1,4.06,31,18.8,6.61,6.0,20,10,velo/BB%/IP load,K%/starter/velo change
+Eduardo Rodriguez,Diamondbacks,34,SP,170,18.4,4.48,135,20.5,4.1,190,18.1,2.89,3.89,13,27,starter/K%/velo change,IP load/starter/K%
+Jack Leiter,Rangers,27,SP,115,22.1,4.48,80,24.6,4.05,80,23.4,5.29,4.76,21,16,starter/velo/BB%,velo change/starter/K%
+John Schreiber,Yankees,33,RP,97,18.8,4.41,62,19.2,4.48,60,16.3,3.28,4.62,9,11,BB%/K%/velo change,K%/ERA-FIP/velo
+Yoendrys Gómez,Twins,27,RP,100,20.8,4.39,65,21.1,4.48,67,21.9,4.3,4.4,15,6,velo change/BB%/velo,K%/ERA-FIP/age
+Matt Strahm,Royals,35,RP,84,22.2,4.42,49,22.6,4.48,36,18.6,7.32,7.14,8,13,xwOBA gap/IP load/K%,K%/velo change/velo
+Tyler Holton,Tigers,31,RP,104,18.9,4.44,69,19.2,4.49,72,18.3,2.75,4.06,4,21,K%/IP load/age,BB%/K%/velo change
+Carlos Vargas,Mariners,27,RP,77,18.7,4.43,42,19.0,4.49,19,21.0,4.74,3.94,7,16,velo/xwOBA gap/IP load,velo change/BB%/K%
+Julian Garcia,Reds,32,RP,83,21.4,4.42,48,21.8,4.49,46,22.9,3.13,4.6,10,11,BB%/xwOBA gap/IP load,ERA-FIP/velo/K%
+Khristian Curtis,Pirates,25,RP,70,19.2,4.4,36,19.6,4.49,21,14.9,4.71,4.34,13,7,BB%/K%/IP load,K%/velo change/xwOBA gap
+Elmer Rodríguez,Yankees,23,SP,73,19.7,4.49,38,21.9,4.11,27,16.8,5.4,4.86,33,11,starter/BB%/velo,starter/K%/whiff
+Hoby Milner,Mariners,36,RP,88,18.0,4.44,53,18.3,4.49,42,14.1,3.64,4.39,3,21,K%/IP load/age,BB%/K%/velo
+Shota Imanaga,Cubs,33,SP,162,22.0,4.49,127,24.5,4.04,174,24.6,3.77,4.47,13,27,starter/velo change/whiff,BB%/IP load/starter
+Cody Laweryson,Twins,29,RP,69,21.7,4.42,34,22.0,4.49,17,23.1,4.86,5.08,5,11,IP load/BB%/K%,velo change/velo/K%
+Zac Thornton,Mets,25,SP,102,19.6,4.49,67,21.8,4.1,84,18.7,3.42,4.51,10,25,starter/K%/IP load,BB%/starter/K%
+Zebby Matthews,Twins,27,SP,133,21.9,4.49,98,24.4,4.04,130,21.3,4.9,4.7,16,24,starter/velo/xwOBA gap,starter/velo change/BB%
+Mitch Farris,Angels,26,RP,92,22.4,4.42,57,22.8,4.49,60,24.4,4.05,4.67,10,9,BB%/velo change/xwOBA gap,velo/ERA-FIP/whiff
+Kumar Rocker,Rangers,27,SP,140,20.8,4.5,105,23.1,4.08,148,21.4,4.38,4.31,18,19,starter/BB%/xwOBA gap,starter/IP load/K%
+Jack Perkins,Athletics,27,RP,124,23.7,4.43,89,24.0,4.5,121,25.9,6.1,4.77,16,14,xwOBA gap/velo/BB%,velo change/IP load/xwOBA gap
+Justin Bruihl,Cardinals,30,RP,100,17.6,4.42,65,17.9,4.5,78,15.3,3.59,3.95,6,14,K%/velo change/IP load,K%/velo/ERA-FIP
+Randy Vásquez,Padres,28,SP,144,15.1,4.5,109,16.8,4.16,141,14.8,3.9,4.24,14,17,velo change/starter/K%,K%/BB%/IP load
+Hunter Bigge,Rays,29,RP,71,20.3,4.41,36,20.6,4.5,19,16.5,6.98,4.5,18,5,BB%/velo/K%,K%/velo change/whiff
+Casey Legumina,Rays,30,RP,101,19.6,4.44,66,19.9,4.5,72,18.0,3.77,3.96,6,20,xwOBA gap/K%/IP load,velo change/BB%/K%
+Ben Peoples,Rangers,26,RP,68,19.5,4.42,33,19.8,4.5,16,14.7,2.76,5.92,17,11,velo/xwOBA gap/BB%,ERA-FIP/K%/xwOBA gap
+Kyle Finnegan,Tigers,35,RP,96,19.2,4.42,61,19.5,4.5,61,17.4,4.3,5.42,15,9,velo/BB%/K%,K%/ERA-FIP/age
+Edward Cabrera,Cubs,29,SP,114,22.4,4.51,79,24.9,4.06,80,20.3,5.96,5.35,25,14,velo/starter/BB%,starter/K%/velo change
+Ryan Rolison,Cubs,29,RP,96,18.9,4.43,61,19.2,4.51,63,21.5,3.14,3.93,17,7,velo change/BB%/xwOBA gap,ERA-FIP/K%/xwOBA gap
+Jack Ralston,Marlins,29,RP,69,21.9,4.44,34,22.2,4.51,17,24.7,5.71,6.39,12,8,xwOBA gap/BB%/IP load,ERA-FIP/xwOBA gap/velo change
+Reiver Sanmartin,Giants,31,RP,71,19.7,4.45,36,20.0,4.51,21,17.2,4.22,4.41,7,15,xwOBA gap/IP load/K%,velo change/K%/BB%
+Drey Jameson,Diamondbacks,29,RP,70,18.6,4.42,35,18.9,4.51,19,15.1,5.12,4.13,13,9,velo/BB%/K%,K%/velo change/whiff
+Cesar Perdomo,Giants,25,SP,72,18.8,4.51,37,20.9,4.13,25,13.5,3.65,4.92,17,20,starter/K%/xwOBA gap,K%/BB%/starter
+Cooper Criswell,Mariners,30,RP,82,17.6,4.44,47,17.9,4.51,41,18.0,3.32,3.79,8,10,velo change/xwOBA gap/K%,velo/K%/ERA-FIP
+Andrew Sears,Tigers,24,SP,70,19.9,4.51,34,22.1,4.11,19,16.3,7.11,5.47,29,13,xwOBA gap/K%/IP load,K%/xwOBA gap/velo change
+Davis Martin,White Sox,30,SP,147,18.6,4.51,112,20.6,4.15,146,19.8,3.95,3.83,11,25,starter/K%/ERA-FIP,starter/velo change/IP load
+Trent Thornton,Cubs,33,RP,88,18.6,4.44,53,18.9,4.51,48,15.8,3.35,5.21,10,12,velo change/K%/IP load,K%/ERA-FIP/age
+Justin Topa,Yankees,36,RP,77,17.7,4.43,42,18.0,4.51,22,13.9,6.95,6.01,9,9,BB%/K%/IP load,K%/velo change/age
+Connor Phillips,Reds,26,RP,78,22.2,4.39,42,22.6,4.51,30,20.0,5.4,5.87,26,3,BB%/velo/IP load,K%/whiff/ERA-FIP
+Robby Ahlstrom,Rangers,28,RP,78,20.6,4.45,44,21.0,4.52,37,20.7,6.08,5.18,13,10,xwOBA gap/velo/IP load,K%/xwOBA gap/velo change
+Michael McGreevy,Cardinals,26,SP,154,16.7,4.52,119,18.6,4.17,169,16.4,3.95,4.23,8,30,starter/K%/age,velo change/starter/IP load
+Zak Kent,Nationals,29,RP,70,19.5,4.44,35,19.9,4.52,16,15.6,5.51,5.49,13,10,xwOBA gap/K%/BB%,K%/xwOBA gap/velo
+Spencer Strider,Braves,28,SP,92,23.9,4.53,57,26.5,4.06,39,27.9,5.31,5.36,32,12,starter/BB%/velo,starter/velo change/whiff
+Robert Gasser,Brewers,28,SP,115,21.0,4.53,80,23.4,4.14,109,22.2,3.87,4.23,10,24,starter/K%/age,velo change/starter/BB%
+Sam Moll,Reds,35,RP,90,21.2,4.44,55,21.5,4.53,56,21.8,4.79,4.18,9,9,BB%/xwOBA gap/IP load,K%/velo/age
+Anthony Banda,Twins,33,RP,84,20.8,4.46,49,21.1,4.54,34,21.2,4.46,4.32,9,12,velo/IP load/BB%,velo change/K%/whiff
+Hayden Juenger,Athletics,26,RP,68,17.2,4.46,33,17.5,4.54,16,7.4,9.0,4.04,13,7,K%/ERA-FIP/xwOBA gap,K%/xwOBA gap/velo change
+Geoff Hartlieb,Athletics,33,RP,74,19.3,4.44,39,19.6,4.54,28,17.7,4.82,3.6,14,10,xwOBA gap/BB%/IP load,K%/velo change/xwOBA gap
+Jordan Leasure,White Sox,28,RP,76,23.7,4.46,41,24.1,4.54,19,23.1,6.27,6.64,14,10,velo/BB%/IP load,velo change/whiff/ERA-FIP
+Jordan Montgomery,Rangers,34,RP,73,17.8,4.49,38,18.1,4.55,26,19.2,4.15,3.87,7,15,IP load/K%/xwOBA gap,BB%/K%/velo
+Tyler Phillips,Marlins,29,SP,131,18.2,4.55,96,20.3,4.17,127,18.8,3.34,4.65,17,15,velo/BB%/velo change,K%/ERA-FIP/IP load
+Jonathan Hernández,Dodgers,30,RP,73,20.2,4.46,38,20.5,4.55,25,20.2,5.68,4.95,15,7,velo/BB%/IP load,K%/velo change/age
+Scott Blewett,Athletics,31,RP,83,19.6,4.49,48,19.9,4.55,37,21.2,3.13,3.56,7,16,xwOBA gap/IP load/K%,velo change/BB%/K%
+Kodai Senga,Mets,34,RP,102,22.4,4.44,67,22.7,4.55,61,26.5,7.34,5.82,29,4,velo change/BB%/xwOBA gap,whiff/age/xwOBA gap
+Cody Bolton,Astros,29,RP,70,21.1,4.46,35,21.4,4.55,20,23.2,5.4,5.1,15,6,BB%/IP load/ERA-FIP,K%/velo change/velo
+Kai-Wei Teng,Astros,28,RP,100,21.8,4.45,65,22.1,4.55,74,22.2,4.76,4.76,14,12,BB%/xwOBA gap/velo change,K%/xwOBA gap/velo
+Noah Schultz,White Sox,23,SP,97,20.9,4.55,62,23.2,4.15,74,20.7,5.57,4.84,14,13,starter/BB%/K%,starter/K%/velo change
+Jackson Kent,Nationals,24,SP,78,19.7,4.55,43,21.9,4.16,36,17.6,5.94,4.23,27,8,BB%/starter/K%,starter/K%/velo change
+Cody Bradford,Rangers,29,SP,82,17.5,4.56,47,19.4,4.19,44,11.4,4.3,4.62,10,25,starter/K%/IP load,K%/BB%/velo
+Mason Englert,Rays,27,RP,84,21.1,4.52,49,21.4,4.56,39,21.2,5.95,6.23,6,19,IP load/K%/xwOBA gap,BB%/velo change/velo
+Dean Kremer,Twins,31,SP,122,20.6,4.56,87,22.9,4.14,90,23.6,4.68,4.78,14,21,starter/IP load/K%,starter/velo change/BB%
+Caleb Ferguson,Cardinals,30,RP,83,20.2,4.48,48,20.5,4.56,33,20.7,5.18,4.92,7,10,BB%/IP load/xwOBA gap,velo change/K%/velo
+J.T. Ginn,Athletics,28,SP,138,21.5,4.57,103,23.9,4.15,138,20.9,3.71,4.38,16,21,starter/BB%/xwOBA gap,starter/IP load/velo change
+Emerson Hancock,Mariners,28,SP,138,19.7,4.57,103,21.9,4.18,139,22.3,3.57,4.0,11,28,starter/velo/K%,BB%/velo change/starter
+Justin Sterner,Athletics,30,RP,88,22.0,4.51,53,22.3,4.57,43,21.7,6.12,5.49,10,13,xwOBA gap/whiff/IP load,BB%/velo/whiff
+Tanner Bibee,Guardians,28,SP,172,20.4,4.57,137,22.7,4.17,188,19.0,4.36,4.52,11,30,starter/K%/xwOBA gap,IP load/starter/velo change
+Cade Povich,Orioles,27,SP,90,21.2,4.57,55,23.6,4.14,37,17.5,4.38,4.99,17,17,starter/K%/IP load,starter/K%/velo change
+Cristian Javier,Astros,30,SP,95,20.5,4.58,60,22.8,4.17,63,21.4,5.14,4.72,17,14,starter/BB%/xwOBA gap,starter/K%/velo change
+Steven Matz,Rays,36,RP,108,17.8,4.53,73,18.1,4.58,80,17.8,5.49,5.02,8,17,K%/velo/ERA-FIP,velo change/K%/BB%
+Yuki Matsui,Padres,31,RP,98,22.6,4.49,63,23.0,4.58,64,26.2,1.83,4.18,10,10,BB%/whiff/IP load,ERA-FIP/whiff/velo
+Tom Cosgrove,Nationals,31,RP,69,20.0,4.52,34,20.4,4.59,16,18.9,7.71,5.24,10,9,xwOBA gap/velo change/IP load,velo/K%/xwOBA gap
+Ryan Borucki,Giants,33,RP,75,19.1,4.52,40,19.5,4.59,24,14.4,4.94,4.87,11,15,K%/IP load/xwOBA gap,K%/velo change/whiff
+Mitch Keller,Pirates,31,SP,136,18.6,4.59,100,20.7,4.21,116,17.7,5.29,4.54,13,22,starter/K%/ERA-FIP,velo change/starter/K%
+Angel Chivilli,Yankees,24,RP,74,19.1,4.52,39,19.4,4.6,17,21.9,3.78,5.74,22,9,velo/velo change/xwOBA gap,ERA-FIP/whiff/K%
+Jonathan Pintaro,Mets,29,RP,75,21.4,4.51,40,21.8,4.6,31,23.1,5.28,5.12,12,8,BB%/xwOBA gap/IP load,xwOBA gap/K%/velo
+Ethan Pecko,Astros,24,SP,77,19.4,4.61,42,21.6,4.23,34,16.4,3.93,5.05,12,14,starter/K%/BB%,K%/ERA-FIP/starter
+Seth Lugo,Royals,37,SP,161,18.3,4.61,126,20.3,4.23,172,17.8,5.17,4.38,13,24,starter/K%/ERA-FIP,starter/IP load/K%
+Shane Bieber,Blue Jays,32,SP,92,20.3,4.61,57,22.6,4.19,56,18.2,4.37,5.15,15,17,starter/BB%/K%,starter/K%/ERA-FIP
+Rhett Lowder,Reds,25,SP,127,18.0,4.61,92,20.0,4.23,133,17.1,5.74,4.7,16,17,starter/K%/BB%,starter/K%/IP load
+Ethan Roberts,Cubs,29,RP,74,18.8,4.53,39,19.1,4.62,26,15.5,4.21,5.28,15,7,velo change/BB%/K%,K%/ERA-FIP/velo
+Daniel Lynch IV,Royals,30,RP,110,16.7,4.55,75,17.0,4.62,86,15.7,4.08,4.51,9,15,K%/velo change/velo,K%/BB%/ERA-FIP
+Danny Coulombe,Red Sox,37,RP,75,19.4,4.54,40,19.7,4.63,22,10.4,4.5,4.96,6,9,BB%/K%/IP load,K%/velo/ERA-FIP
+Grant Holmes,Braves,31,SP,147,19.8,4.63,112,22.0,4.22,152,17.9,3.44,4.75,17,22,starter/K%/BB%,starter/IP load/K%
+Coleman Crow,Brewers,26,SP,69,18.6,4.63,34,20.7,4.26,19,11.8,5.3,4.55,11,18,starter/K%/IP load,K%/starter/velo
+Connor Thomas,Royals,29,RP,73,18.5,4.57,38,18.8,4.64,26,15.3,7.01,5.01,13,9,velo change/xwOBA gap/K%,K%/velo/BB%
+Gavin Collyer,Rangers,26,RP,72,20.7,4.54,38,21.0,4.64,25,20.4,5.4,5.3,15,5,BB%/IP load/velo,K%/velo change/xwOBA gap
+Brandon Sproat,Brewers,26,SP,111,22.6,4.64,76,25.1,4.2,97,23.9,5.57,5.21,23,12,starter/BB%/velo,starter/velo change/xwOBA gap
+Yunior Marte,Giants,23,SP,72,19.2,4.64,37,21.3,4.24,24,14.6,4.44,5.77,15,15,K%/IP load/starter,K%/ERA-FIP/starter
+Nolan Hoffman,Royals,29,RP,68,20.3,4.56,33,20.7,4.64,15,17.9,3.6,3.3,5,18,xwOBA gap/IP load/K%,velo change/K%/velo
+Tyler Kinley,Tigers,36,RP,96,20.7,4.56,61,21.1,4.65,57,20.7,3.45,5.21,10,13,BB%/velo/whiff,ERA-FIP/velo change/K%
+Matt Waldron,Nationals,30,RP,82,18.8,4.58,47,19.1,4.65,43,17.0,6.54,4.6,10,14,xwOBA gap/K%/velo change,BB%/K%/velo
+Robbie Ray,Padres,35,SP,161,20.8,4.65,126,23.2,4.23,166,19.9,3.59,4.69,17,20,starter/BB%/K%,starter/IP load/velo change
+Ryan Feltner,Rockies,30,SP,125,17.8,4.65,90,19.7,4.25,123,16.8,5.4,5.05,29,14,starter/velo change/xwOBA gap,K%/starter/IP load
+Jake Woodford,Rays,30,RP,78,17.6,4.59,42,17.8,4.65,28,18.7,7.81,4.51,6,12,ERA-FIP/xwOBA gap/IP load,BB%/velo change/K%
+Jalen Beeks,Rangers,33,RP,79,18.8,4.6,44,19.1,4.66,26,18.6,3.81,5.41,5,18,IP load/K%/age,velo change/ERA-FIP/K%
+Nick Lodolo,Reds,29,SP,130,20.4,4.66,95,22.7,4.25,109,17.1,4.97,5.7,21,20,starter/K%/BB%,starter/K%/ERA-FIP
+Max Kranick,Nationals,29,RP,73,17.5,4.58,38,17.8,4.66,18,11.7,9.33,7.03,20,6,BB%/velo/K%,K%/velo change/xwOBA gap
+Kohl Drake,Diamondbacks,26,SP,70,20.3,4.66,35,22.6,4.26,21,17.9,6.53,6.2,15,18,starter/IP load/K%,starter/K%/velo
+Nick Davila,Mariners,28,RP,74,17.2,4.57,39,17.5,4.66,27,10.9,4.94,4.97,10,9,K%/BB%/velo,K%/velo change/ERA-FIP
+Connor Brogdon,Guardians,32,RP,73,21.4,4.61,38,21.8,4.66,16,21.4,5.06,6.04,10,16,xwOBA gap/IP load/velo change,BB%/ERA-FIP/K%
+Jordan Romano,Rockies,34,RP,81,22.3,4.59,46,22.7,4.67,34,25.5,5.61,4.11,11,9,BB%/xwOBA gap/velo,velo change/xwOBA gap/whiff
+Randy Dobnak,Royals,32,SP,98,16.9,4.67,63,18.8,4.32,74,15.3,3.51,4.22,11,21,starter/K%/IP load,K%/starter/velo change
+Jose Franco,Reds,26,RP,70,19.5,4.57,35,19.8,4.67,20,16.1,4.43,5.9,18,6,BB%/velo/xwOBA gap,K%/ERA-FIP/xwOBA gap
+Andrew Abbott,Reds,28,SP,160,19.2,4.67,125,21.3,4.26,166,18.0,4.61,4.93,17,20,starter/BB%/K%,starter/IP load/K%
+Mitchell Parker,Nationals,27,RP,96,17.1,4.61,61,17.4,4.68,40,19.1,6.58,5.47,9,10,velo change/IP load/K%,K%/BB%/velo
+Ronel Blanco,Astros,33,SP,82,21.5,4.68,47,23.9,4.23,34,20.3,6.68,6.37,20,11,BB%/starter/IP load,K%/starter/whiff
+Sean Manaea,Mets,35,SP,141,21.9,4.68,106,24.4,4.26,151,22.1,4.78,4.54,6,26,starter/xwOBA gap/K%,velo change/IP load/BB%
+Jacob Waguespack,Tigers,33,RP,84,19.6,4.59,48,20.0,4.68,47,19.1,2.49,4.55,6,14,BB%/K%/IP load,ERA-FIP/K%/velo
+Javier Assad,Cubs,29,RP,111,17.4,4.61,76,17.7,4.69,94,16.7,3.63,4.92,10,14,velo change/K%/age,K%/ERA-FIP/BB%
+Taylor Rogers,Twins,36,RP,95,20.3,4.61,60,20.6,4.69,60,19.6,4.33,4.18,6,13,xwOBA gap/BB%/K%,velo change/K%/velo
+Anthony Kay,White Sox,32,SP,139,18.3,4.69,104,20.3,4.32,158,18.2,4.44,4.75,18,22,starter/velo/K%,starter/IP load/K%
+Shaun Anderson,Angels,32,RP,71,19.0,4.62,36,19.4,4.69,20,18.3,7.65,5.65,17,7,xwOBA gap/velo change/BB%,K%/xwOBA gap/velo
+Aaron Nola,Phillies,34,SP,157,22.2,4.69,122,24.7,4.22,175,23.8,4.67,4.87,17,23,starter/xwOBA gap/velo change,IP load/starter/velo
+George Soriano,Cardinals,28,RP,97,21.2,4.6,62,21.6,4.69,66,22.8,4.23,4.8,17,7,velo/BB%/velo change,ERA-FIP/K%/whiff
+Matt Gage,Giants,34,RP,77,19.1,4.61,42,19.4,4.7,27,17.5,5.6,6.32,13,9,BB%/xwOBA gap/IP load,K%/ERA-FIP/velo change
+Antonio Senzatela,Brewers,32,RP,110,15.5,4.62,75,15.7,4.7,73,19.3,4.05,3.67,11,11,velo/velo change/K%,K%/xwOBA gap/age
+Colin Rea,Cubs,36,SP,144,17.4,4.7,109,19.4,4.32,137,17.2,4.34,4.8,10,19,K%/starter/velo change,K%/IP load/ERA-FIP
+Clayton Beeter,Nationals,28,RP,86,22.8,4.59,52,23.1,4.7,48,22.5,4.5,5.43,12,8,BB%/velo/IP load,velo change/ERA-FIP/whiff
+Aaron Bummer,Royals,33,RP,74,20.2,4.64,39,20.5,4.71,17,14.8,10.26,9.16,9,10,BB%/xwOBA gap/K%,K%/velo change/velo
+Patrick Corbin,Blue Jays,37,SP,116,17.8,4.71,80,19.8,4.32,80,17.5,5.51,4.64,12,20,starter/K%/ERA-FIP,K%/starter/BB%
+Ryan Yarbrough,Yankees,35,RP,98,18.0,4.64,63,18.3,4.72,63,18.3,3.69,3.45,4,14,velo change/K%/IP load,velo/K%/age
+Merrill Kelly,Diamondbacks,38,SP,159,18.2,4.72,124,20.2,4.32,162,16.1,4.94,5.32,15,20,starter/K%/velo change,starter/K%/IP load
+Trevor Martin,Angels,26,RP,68,18.8,4.64,33,19.1,4.72,15,12.3,4.11,7.08,13,15,xwOBA gap/K%/IP load,K%/ERA-FIP/xwOBA gap
+Hunter Barco,Pirates,26,RP,69,19.7,4.63,34,20.0,4.72,18,16.1,7.64,7.01,16,6,BB%/xwOBA gap/K%,K%/xwOBA gap/velo change
+Jose Cabrera,Diamondbacks,25,SP,74,19.2,4.72,39,21.3,4.33,28,15.5,5.72,5.92,16,15,xwOBA gap/K%/starter,K%/starter/velo
+Seth Halvorsen,Dodgers,27,RP,78,19.5,4.65,44,19.8,4.73,29,16.3,5.9,6.17,18,9,velo/BB%/K%,velo change/K%/ERA-FIP
+Sammy Peralta,Angels,29,RP,73,19.6,4.65,38,20.0,4.73,23,20.5,6.65,5.06,7,12,xwOBA gap/IP load/ERA-FIP,velo/K%/velo change
+Cal Quantrill,Rangers,32,RP,127,16.9,4.66,92,17.2,4.73,110,18.3,2.86,4.01,9,20,velo change/K%/age,BB%/K%/ERA-FIP
+Griffin Canning,Padres,31,RP,112,19.5,4.66,77,19.8,4.75,89,22.3,5.68,4.75,15,11,BB%/velo change/xwOBA gap,K%/xwOBA gap/age
+Blade Tidwell,Giants,26,SP,90,19.5,4.75,55,21.7,4.35,57,19.6,4.45,4.74,12,16,velo/K%/IP load,velo change/K%/ERA-FIP
+Chase Petty,Reds,24,RP,76,16.9,4.67,41,17.2,4.75,32,10.8,4.83,5.75,15,15,velo/K%/velo change,K%/BB%/ERA-FIP
+Mike Burrows,Astros,27,SP,117,20.1,4.75,82,22.4,4.32,95,17.7,5.99,5.63,22,20,starter/velo/xwOBA gap,starter/K%/velo change
+Zac Gallen,Diamondbacks,31,SP,132,18.3,4.75,97,20.4,4.34,105,13.6,6.07,5.34,17,21,starter/K%/ERA-FIP,K%/starter/BB%
+Drew Pomeranz,Cubs,38,RP,80,19.8,4.68,44,20.2,4.76,29,12.6,5.59,6.93,8,12,BB%/K%/IP load,K%/ERA-FIP/velo change
+Kade Morris,Athletics,25,RP,69,18.1,4.7,34,18.4,4.77,17,11.2,10.9,7.43,28,12,xwOBA gap/K%/ERA-FIP,K%/xwOBA gap/BB%
+Joel Kuhnel,Giants,32,RP,82,17.0,4.69,48,17.2,4.77,45,13.9,4.4,5.34,8,13,K%/IP load/BB%,K%/ERA-FIP/velo change
+Trey Gibson,Orioles,25,SP,80,20.7,4.77,45,23.0,4.34,40,20.0,6.13,5.65,24,9,BB%/starter/IP load,starter/K%/velo change
+Tanner Gordon,Rockies,29,SP,119,18.2,4.79,84,20.2,4.36,104,18.0,6.68,4.85,14,18,xwOBA gap/K%/ERA-FIP,BB%/K%/xwOBA gap
+Zach Agnos,Rockies,26,RP,109,15.8,4.72,74,16.1,4.8,91,14.3,5.93,4.57,8,14,K%/ERA-FIP/BB%,K%/velo change/xwOBA gap
+Bryce Elder,Braves,28,SP,150,19.1,4.81,115,21.2,4.39,149,19.1,4.11,4.62,11,27,starter/K%/xwOBA gap,starter/velo change/IP load
+Bryse Wilson,Brewers,29,RP,82,17.8,4.75,47,18.1,4.81,35,20.5,4.33,3.61,4,17,IP load/K%/ERA-FIP,BB%/K%/velo
+Ryan Weiss,Astros,30,RP,73,21.4,4.73,38,21.8,4.82,26,22.9,7.62,7.1,24,6,BB%/xwOBA gap/velo,xwOBA gap/K%/velo change
+Luis Morales,Athletics,24,RP,73,19.8,4.73,38,20.1,4.82,16,14.4,13.5,9.97,33,5,BB%/velo/xwOBA gap,K%/velo change/xwOBA gap
+Carson Seymour,Giants,28,RP,79,18.3,4.74,44,18.6,4.82,32,16.4,4.55,5.72,13,9,velo/BB%/K%,K%/ERA-FIP/age
+Max Scherzer,Blue Jays,42,SP,111,20.3,4.83,76,22.5,4.39,85,18.7,5.74,5.11,17,20,starter/xwOBA gap/K%,starter/velo change/K%
+Luis Gil,Yankees,29,RP,79,19.7,4.71,44,20.0,4.83,27,13.7,4.61,7.12,20,10,BB%/velo/K%,K%/ERA-FIP/velo change
+Simeon Woods Richardson,Blue Jays,26,SP,104,19.1,4.83,69,21.2,4.42,66,13.2,6.68,5.83,16,12,BB%/K%/xwOBA gap,K%/velo change/velo
+Tony Santillan,Reds,30,RP,88,21.6,4.75,53,22.0,4.84,41,18.8,6.42,7.06,9,9,BB%/velo/IP load,velo change/K%/ERA-FIP
+Slade Cecconi,Guardians,28,SP,134,19.1,4.84,99,21.3,4.42,121,18.8,4.91,4.55,8,26,starter/K%/xwOBA gap,velo change/K%/starter
+Mike Paredes,Twins,26,SP,77,17.5,4.85,42,19.4,4.47,34,12.3,4.72,5.66,12,17,K%/IP load/starter,K%/ERA-FIP/velo
+Justin Lawrence,Nationals,32,RP,79,21.4,4.75,44,21.8,4.87,34,24.3,7.34,6.97,21,5,BB%/velo/velo change,xwOBA gap/age/whiff
+Martín Pérez,Braves,36,SP,137,17.3,4.87,102,19.2,4.51,142,17.1,3.04,4.32,8,22,starter/BB%/K%,K%/velo/starter
+Jimmy Herget,Rockies,33,RP,95,20.5,4.79,60,20.8,4.87,54,19.8,5.7,5.39,4,19,xwOBA gap/BB%/K%,velo change/K%/velo
+Mitch Bratt,Diamondbacks,23,SP,82,18.5,4.87,47,20.6,4.49,44,15.5,4.7,5.12,23,12,starter/BB%/xwOBA gap,starter/K%/velo
+Erick Fedde,White Sox,34,RP,145,15.8,4.8,110,16.0,4.88,141,16.3,3.83,5.01,12,16,velo change/K%/BB%,K%/IP load/ERA-FIP
+PJ Poulin,Nationals,30,RP,81,19.4,4.78,46,19.7,4.88,37,16.3,2.7,4.95,6,13,BB%/K%/IP load,velo change/ERA-FIP/K%
+Eli Morgan,Royals,31,RP,70,19.0,4.81,35,19.3,4.88,19,17.6,5.12,6.51,8,14,xwOBA gap/IP load/K%,K%/velo change/ERA-FIP
+JR Ritchie,Braves,24,SP,97,21.0,4.88,62,23.3,4.45,73,20.9,4.91,5.55,18,11,BB%/starter/K%,K%/starter/ERA-FIP
+Kyle Freeland,Rockies,34,SP,144,17.1,4.89,109,19.0,4.49,135,17.6,6.65,5.09,11,28,starter/xwOBA gap/K%,BB%/starter/K%
+Carlos Carrasco,Braves,40,RP,73,17.4,4.83,38,17.7,4.9,17,9.6,5.94,5.5,7,20,K%/xwOBA gap/IP load,BB%/K%/velo
+JP Sears,Padres,31,SP,90,18.5,4.9,55,20.5,4.47,33,17.5,4.68,5.15,18,16,starter/velo change/xwOBA gap,K%/starter/BB%
+Jason Alexander,Astros,34,SP,77,19.0,4.92,42,21.1,4.51,18,16.7,9.33,5.88,14,11,xwOBA gap/ERA-FIP/IP load,K%/velo change/velo
+Osvaldo Bido,White Sox,31,RP,77,18.6,4.82,42,18.9,4.92,19,13.6,6.27,6.26,18,8,velo change/BB%/K%,K%/xwOBA gap/age
+Xzavion Curry,Mets,28,RP,71,18.4,4.85,36,18.7,4.92,21,16.0,5.48,7.37,8,13,xwOBA gap/K%/IP load,K%/ERA-FIP/velo
+Philip Abner,Giants,25,RP,70,18.7,4.85,35,19.0,4.94,19,11.6,7.11,7.89,10,9,BB%/K%/IP load,K%/velo/ERA-FIP
+Mason Black,Royals,27,RP,76,18.0,4.84,41,18.3,4.94,31,13.4,4.31,6.48,13,7,BB%/velo change/K%,K%/ERA-FIP/velo
+Carson Whisenhunt,Giants,26,SP,80,18.4,4.94,45,20.4,4.53,35,15.9,6.49,5.38,30,11,starter/BB%/K%,starter/K%/velo
+Chris Paddack,Rangers,31,SP,104,16.8,4.94,69,18.7,4.53,57,15.0,6.79,4.85,11,18,K%/starter/ERA-FIP,K%/velo change/BB%
+Ron Marinaccio,Reds,31,RP,90,19.7,4.85,55,20.0,4.94,58,18.5,6.09,5.68,8,13,xwOBA gap/BB%/K%,velo change/K%/velo
+Aaron Civale,Cubs,32,RP,126,18.7,4.88,91,19.0,4.94,111,18.5,4.2,4.64,6,24,xwOBA gap/K%/age,velo change/K%/BB%
+Mason Barnett,Athletics,26,RP,87,20.6,4.84,52,20.9,4.94,50,21.8,7.02,6.66,25,7,xwOBA gap/BB%/velo change,xwOBA gap/K%/age
+Spencer Arrighetti,Blue Jays,27,SP,119,22.2,4.95,84,24.6,4.5,111,21.5,4.96,5.44,18,13,BB%/starter/velo change,starter/K%/velo
+Chris Roycroft,Athletics,30,RP,81,17.6,4.87,46,17.9,4.97,38,15.3,6.57,6.86,16,8,velo change/xwOBA gap/BB%,K%/xwOBA gap/ERA-FIP
+Bailey Ober,Twins,31,SP,140,18.9,4.97,105,21.0,4.55,131,17.1,4.47,4.61,7,36,starter/K%/xwOBA gap,velo change/starter/K%
+Logan Allen,Guardians,28,RP,84,18.3,4.9,49,18.6,4.98,17,19.8,5.94,4.96,6,16,IP load/xwOBA gap/K%,velo change/velo/K%
+John King,Marlins,32,RP,90,16.3,4.91,55,16.5,4.98,50,16.8,3.99,4.87,3,20,K%/IP load/BB%,velo change/K%/ERA-FIP
+Brady Singer,Reds,30,SP,156,19.3,4.98,120,21.4,4.56,157,17.4,5.85,5.62,13,25,starter/K%/BB%,starter/IP load/K%
+Sean Sullivan,Rockies,24,SP,71,18.8,4.99,36,20.9,4.59,22,14.0,8.87,6.46,27,16,xwOBA gap/starter/K%,K%/velo/starter
+Alex Lange,Royals,31,RP,90,20.8,4.88,55,21.1,4.99,60,21.8,6.75,5.87,12,11,xwOBA gap/BB%/velo,velo change/K%/xwOBA gap
+Lucas Giolito,Padres,32,SP,89,18.2,5.0,54,20.2,4.61,30,13.0,5.16,6.07,12,14,BB%/starter/K%,velo change/K%/starter
+Jesse Scholtens,Rays,33,RP,85,19.5,4.94,50,19.8,5.0,48,17.7,4.34,5.95,4,25,K%/xwOBA gap/IP load,velo change/K%/ERA-FIP
+Richard Lovelady,Nationals,31,RP,79,18.9,4.9,44,19.2,5.0,35,18.0,4.11,5.59,12,10,BB%/xwOBA gap/K%,K%/ERA-FIP/velo
+Walker Buehler,Padres,32,SP,149,18.2,5.02,114,20.3,4.61,154,20.1,4.63,4.51,16,20,starter/xwOBA gap/K%,starter/IP load/K%
+Sam Aldegheri,Angels,25,SP,78,18.1,5.02,43,20.1,4.62,34,14.6,5.08,5.33,14,13,BB%/starter/K%,K%/starter/velo
+Carson Palmquist,Nationals,26,SP,72,19.2,5.03,37,21.3,4.62,16,19.2,7.71,4.08,19,8,xwOBA gap/velo change/ERA-FIP,velo/K%/xwOBA gap
+Jack Kochanowicz,Angels,26,SP,103,15.7,5.04,68,17.4,4.66,64,15.9,6.19,4.97,32,10,starter/velo/BB%,starter/K%/xwOBA gap
+Tim Hill,Yankees,37,RP,96,13.5,4.99,61,13.8,5.05,59,10.4,4.6,5.93,4,21,K%/IP load/velo change,K%/BB%/velo
+Miles Mikolas,Nationals,38,RP,134,14.0,5.01,99,14.3,5.05,116,11.6,5.82,5.77,9,22,K%/velo change/xwOBA gap,BB%/K%/IP load
+Eric Lauer,Dodgers,32,SP,125,18.5,5.06,90,20.5,4.63,108,15.5,5.23,6.0,11,24,starter/K%/xwOBA gap,K%/starter/velo
+Michael Lorenzen,Blue Jays,35,SP,138,16.7,5.07,103,18.6,4.66,127,14.5,7.21,5.45,18,17,starter/K%/xwOBA gap,K%/starter/IP load
+Jacob Lopez,Athletics,29,SP,131,21.8,5.09,96,24.3,4.63,123,20.3,5.47,5.22,14,22,starter/xwOBA gap/BB%,velo change/starter/velo
+Ryan Johnson,Angels,24,SP,112,19.3,5.11,76,21.4,4.69,100,18.1,5.04,5.33,11,23,starter/BB%/K%,velo change/starter/K%
+Jake Irvin,Nationals,30,SP,131,18.9,5.11,96,21.0,4.66,107,23.4,5.48,5.08,17,13,starter/velo change/BB%,starter/IP load/velo
+Lance McCullers Jr.,Brewers,33,SP,88,21.9,5.12,52,24.4,4.66,44,24.6,6.55,4.96,18,11,BB%/starter/xwOBA gap,velo change/starter/velo
+Brandon Williamson,Reds,29,SP,86,18.1,5.17,51,20.2,4.77,53,15.6,5.3,5.89,15,13,BB%/starter/K%,K%/starter/velo
+Zack Littell,Diamondbacks,31,SP,141,16.2,5.19,106,18.0,4.78,124,13.5,5.21,6.08,8,23,K%/starter/age,K%/BB%/IP load
+Jameson Taillon,Blue Jays,35,SP,116,18.6,5.2,81,20.6,4.75,86,20.5,5.65,6.6,11,23,starter/K%/BB%,starter/velo change/velo
+Jose Quintana,Rockies,38,SP,97,15.9,5.2,62,17.7,4.82,48,11.8,5.44,6.08,12,22,starter/K%/IP load,K%/starter/velo change
+Tomoyuki Sugano,Rockies,37,SP,153,15.2,5.22,118,16.9,4.81,154,14.6,5.37,5.39,11,27,starter/K%/velo change,BB%/K%/starter
+Jeffrey Springs,Athletics,34,SP,148,18.2,5.23,113,20.2,4.78,143,17.8,6.18,6.02,20,19,starter/velo change/xwOBA gap,starter/K%/IP load
+Scott Barlow,Athletics,34,RP,84,21.3,5.21,48,21.7,5.33,33,19.1,6.48,6.43,4,17,BB%/whiff/IP load,velo change/K%/whiff
+Germán Márquez,Padres,32,SP,99,15.7,5.36,64,17.4,4.94,53,15.7,5.26,6.61,21,16,starter/xwOBA gap/K%,K%/ERA-FIP/starter
+Taijuan Walker,Phillies,34,SP,84,16.2,5.49,49,18.0,5.06,23,14.8,9.13,7.78,16,13,starter/K%/xwOBA gap,K%/starter/velo
