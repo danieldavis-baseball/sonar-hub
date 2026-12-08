@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SONAR Hub · 2027 MLB Projections</title>
+<script src="https://cdn.jsdelivr.net/npm/d3-dsv@3"></script>
+<style>
+:root { --bg:#fafaf7; --panel:#fff; --fg:#1d1d1b; --muted:#6b6b66; --line:#e3e2dc; --up:#1f7a3d; --down:#b3261e; --accent:#13274f; }
+@media (prefers-color-scheme: dark) { :root { --bg:#141413; --panel:#1f1f1d; --fg:#ececea; --muted:#9c9b95; --line:#34332f; --up:#5cc47f; --down:#f08070; --accent:#8fb0ff; } }
+* { box-sizing: border-box; }
+body { margin:0; background:var(--bg); color:var(--fg); font:15px/1.45 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+.wrap { max-width: 1100px; margin: 0 auto; padding: 20px 16px 40px; }
+h1 { font-family: Georgia, serif; font-weight: 400; font-size: 32px; margin: 0 0 4px; }
+.sub, .note { color: var(--muted); }
+.note { font-size: 13px; margin: 4px 0 10px; }
+.bar { display:flex; flex-wrap:wrap; gap:8px; margin:16px 0; align-items:center; }
+button.tab, select, input { font: inherit; color: var(--fg); background: var(--panel); border:1px solid var(--line); border-radius:8px; padding:7px 12px; }
+button.tab { cursor:pointer; } button.tab.on { background: var(--accent); color: #fff; border-color: var(--accent); }
+.card { background:var(--panel); border:1px solid var(--line); border-radius:10px; padding:16px; margin-bottom:16px; }
+h2 { font-size:18px; font-weight:600; margin:0 0 8px; }
+input.search { width:100%; max-width:420px; }
+.scroll { overflow-x:auto; }
+table { border-collapse:collapse; width:100%; font-variant-numeric:tabular-nums; }
+th, td { padding:6px 8px; text-align:right; white-space:nowrap; }
+th:first-child, td:first-child { text-align:left; }
+th { color:var(--muted); font-weight:600; font-size:12px; cursor:pointer; }
+tbody tr { border-top:1px solid var(--line); cursor:pointer; }
+tbody tr:hover { background: color-mix(in srgb, var(--accent) 8%, transparent); }
+.up { color:var(--up); } .down { color:var(--down); } .flat { color:var(--muted); }
+.pname { font-family: Georgia, serif; font-size:28px; margin:0; }
+.chips { display:flex; flex-wrap:wrap; gap:10px; margin:12px 0; }
+.chip { border:1px solid var(--line); border-radius:8px; padding:8px 14px; min-width:150px; }
+.chip b { display:block; font-family:Georgia, serif; font-weight:400; font-size:26px; }
+.chip.hiB { border-color: var(--up); } .chip.hiX { border-color: var(--down); }
+.why { display:block; color:var(--muted); font-size:12px; }
+.grid { display:grid; grid-template-columns: repeat(auto-fit, minmax(260px,1fr)); gap:16px; }
+ul.list { list-style:none; padding:0; margin:0; } ul.list li { padding:6px 0; border-top:1px solid var(--line); cursor:pointer; }
+footer { color:var(--muted); font-size:12px; margin-top:24px; }
+[hidden] { display:none !important; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>SONAR Hub</h1>
+  <div class="sub">2027 MLB projections and breakout/bust chances from SONAR, the projection model built by Daniel Davis.</div>
+  <p id="take" class="note"></p>
+  <div class="bar">
+    <button class="tab on" data-tab="player">Player</button>
+    <button class="tab" data-tab="hitters">Hitters</button>
+    <button class="tab" data-tab="pitchers">Pitchers</button>
+    <button class="tab" data-tab="breakouts">Breakout / bust</button>
+    <select id="team" aria-label="Team"><option value="">All teams</option></select>
+    <select id="role" aria-label="Pitcher role"><option value="s">Pitchers as starters</option><option value="r">Pitchers as relievers</option></select>
+  </div>
+
+  <section id="player" class="sec">
+    <div class="card">
+      <h2>Find a player</h2>
+      <input class="search" id="search" type="search" list="names" placeholder="Type a name, e.g. Michael Harris II">
+      <datalist id="names"></datalist>
+      <p class="note">Green = projected to improve on 2026, red = projected to get worse. For K% (hitters) and FIP, lower is better.</p>
+    </div>
+    <div class="card" id="card"><p class="note">Search for a player above, or tap a name in any table.</p></div>
+  </section>
+  <section id="hitters" class="sec" hidden><div class="card"><h2>2027 hitter projections</h2><p class="note">Tap a column to sort, a player to open his page.</p><div class="scroll" id="htable"></div></div></section>
+  <section id="pitchers" class="sec" hidden><div class="card"><h2>2027 pitcher projections</h2><p class="note">Every pitcher is projected as a starter and as a reliever. Use the role menu to switch.</p><div class="scroll" id="ptable"></div></div></section>
+  <section id="breakouts" class="sec" hidden>
+    <p class="note">Chance of beating (breakout) or missing (bust) the SONAR projection by .015 wOBA for hitters or 0.30 FIP for pitchers. Trust the order more than the exact percent.</p>
+    <div class="grid">
+      <div class="card"><h2>Hitter breakouts</h2><ul class="list" id="lhb"></ul></div>
+      <div class="card"><h2>Hitter busts</h2><ul class="list" id="lhx"></ul></div>
+      <div class="card"><h2>Pitcher breakouts</h2><ul class="list" id="lpb"></ul></div>
+      <div class="card"><h2>Pitcher busts</h2><ul class="list" id="lpx"></ul></div>
+    </div>
+  </section>
+
+  <details class="card"><summary>How SONAR works</summary>
+    <p>SONAR is Daniel Davis's projection model. It blends each player's last three MLB seasons (weighted 5/4/3 for hitters, 3/2/1 for pitchers), pulls small samples toward league average, adjusts for age, and adds a Statcast correction (xwOBA gap, contact quality, whiff rate, velocity). Projections assume a neutral park. Teams are each player's last 2026 team.</p>
+    <p>Tested on 2026, a season the model never saw: hitter wOBA missed by about 32 points on average; pitcher FIP by 0.76, against 1.09 for last year's FIP. The breakout/bust models find real breakouts about twice as often as chance. "Drivers" are the stats pushing each chance up most.</p>
+    <p>MLB data only: rookies and players with little MLB history lean on league average.</p>
+  </details>
+  <footer>SONAR v0.5 · © Daniel Davis · Data: MLB Stats API and Baseball Savant, 2015–2026.</footer>
+</div>
+<script>
+const S = { team: '', role: 's', H: [], P: [], hs: ['wOBA', -1], ps: ['FIP', 1] };
+const $ = (id) => document.getElementById(id);
+const el = (t, c, x) => { const e = document.createElement(t); if (c) e.className = c; if (x != null) e.textContent = x; return e; };
+const f3 = (v) => v == null || isNaN(v) ? '—' : v.toFixed(3).replace(/^0/, '');
+const fx = (d) => (v) => v == null || isNaN(v) ? '—' : (+v).toFixed(d);
+const team = (r) => !S.team || r.t === S.team;
+const num = (o) => { for (const k in o) if (!['n','t','pos','role','bw','xw'].includes(k)) o[k] = o[k] === '' ? null : +o[k]; return o; };
+
+Promise.all(['hitters.csv', 'pitchers.csv'].map((u) => fetch(u).then((r) => { if (!r.ok) throw new Error(u); return r.text(); }))).then(([h, p]) => {
+  S.H = d3.csvParse(h, num); S.P = d3.csvParse(p, num);
+  const teams = [...new Set(S.H.map((r) => r.t))].filter(Boolean).sort();
+  teams.forEach((t) => $('team').append(new Option(t, t)));
+  [...new Set([...S.H, ...S.P].map((r) => r.n))].sort().forEach((n) => { const o = el('option'); o.value = n; $('names').append(o); });
+  const th = d3Max(S.H.filter((r) => r.PA >= 400), 'wOBA', 1), tp = d3Max(S.P.filter((r) => r.role === 'SP' && r.IPs >= 120), 'FIPs', -1);
+  $('take').textContent = `Top projected hitter: ${th.n} (${f3(th.wOBA)} wOBA). Top projected starter: ${tp.n} (${fx(2)(tp.FIPs)} FIP).`;
+  if (location.hash) { const b = document.querySelector(`[data-tab="${location.hash.slice(1)}"]`); if (b) b.click(); }
+  renderAll();
+}).catch(() => { $('take').textContent = 'Projection data files are missing. Upload hitters.csv and pitchers.csv to the repo.'; });
+function d3Max(rows, k, dir) { return rows.reduce((a, b) => (a == null || dir * b[k] > dir * a[k] ? b : a), null); }
+
+document.querySelectorAll('.tab').forEach((b) => b.onclick = () => {
+  document.querySelectorAll('.tab').forEach((x) => x.classList.toggle('on', x === b));
+  document.querySelectorAll('.sec').forEach((s) => s.hidden = s.id !== b.dataset.tab);
+  history.replaceState(null, '', '#' + b.dataset.tab);
+});
+$('team').onchange = (e) => { S.team = e.target.value; renderAll(); };
+$('role').onchange = (e) => { S.role = e.target.value; renderAll(); if (S.cur) card(...S.cur); };
+$('search').onchange = (e) => {
+  const v = e.target.value.trim().toLowerCase();
+  const all = [...S.H.map((r) => ['h', r]), ...S.P.map((r) => ['p', r])];
+  const hit = all.find(([, r]) => r.n.toLowerCase() === v) || all.find(([, r]) => r.n.toLowerCase().includes(v));
+  if (hit) card(...hit);
+};
+function open(kind, r) { document.querySelector('[data-tab="player"]').click(); card(kind, r); window.scrollTo({ top: 0, behavior: 'smooth' }); }
+
+function change(v27, v26, low, d) {
+  const td = el('td');
+  if (v27 == null || v26 == null) { td.className = 'flat'; td.textContent = '—'; return td; }
+  const x = v27 - v26; const tiny = Math.abs(x) < Math.pow(10, -d) / 2;
+  td.className = tiny ? 'flat' : ((low ? x < 0 : x > 0) ? 'up' : 'down');
+  td.textContent = tiny ? '—' : (x > 0 ? '↑ +' : '↓ ') + x.toFixed(d).replace(/^(-?)0\./, '$1.');
+  return td;
+}
+function tier(p, rows, k) { const s = rows.map((r) => r[k]).filter((v) => v != null).sort((a, b) => a - b); const q = (f) => s[Math.floor(f * (s.length - 1))]; return p >= q(.9) ? 'High' : p >= q(.7) ? 'Elevated' : 'Normal'; }
+
+function card(kind, r) {
+  S.cur = [kind, r]; const c = $('card'); c.replaceChildren();
+  c.append(el('p', 'pname', r.n));
+  c.append(el('p', 'note', `${r.t} · ${kind === 'h' ? r.pos : '2026 role: ' + r.role} · age ${r.age} in 2027`));
+  const rows = kind === 'h' ? S.H : S.P, chips = el('div', 'chips');
+  [['Breakout chance', 'b', 'bw', 'hiB'], ['Bust chance', 'x', 'xw', 'hiX']].forEach(([lab, k, w, cls]) => {
+    const t = tier(r[k], rows, k), ch = el('div', 'chip' + (t === 'High' ? ' ' + cls : ''));
+    ch.append(el('span', 'note', lab), el('b', null, r[k] == null ? '—' : r[k] + '%'), el('span', 'why', t + (r[w] ? ' · drivers: ' + r[w] : '')));
+    chips.append(ch);
+  });
+  c.append(chips);
+  const defs = kind === 'h'
+    ? [['PA', 'PA0', 'PA', 0], ['AVG', 'AVG0', 'AVG', 3], ['OBP', 'OBP0', 'OBP', 3], ['SLG', 'SLG0', 'SLG', 3], ['wOBA', 'wOBA0', 'wOBA', 3], ['HR', 'HR0', 'HR', 0], ['K%', 'K0', 'K', 1, true]]
+    : [['IP', 'IP0', 'IP' + S.role, 0], ['K%', 'K0', 'K' + S.role, 1], ['FIP', 'FIP0', 'FIP' + S.role, 2, true]];
+  const t = el('table'), hr = el('tr'); ['Stat', '2026', '2027 proj.' + (kind === 'p' ? (S.role === 's' ? ' (SP)' : ' (RP)') : ''), 'Change'].forEach((h) => hr.append(el('th', null, h)));
+  const thd = el('thead'); thd.append(hr); t.append(thd); const tb = el('tbody');
+  defs.forEach(([lab, a, b, d, low]) => {
+    const show = (v) => v == null ? '—' : d === 3 ? f3(v) : (+v).toFixed(d);
+    const tr = el('tr'); tr.style.cursor = 'default';
+    tr.append(el('td', null, lab), el('td', null, show(r[a])), el('td', null, show(r[b])), change(r[b], r[a], low, d)); tb.append(tr);
+  });
+  t.append(tb); const w = el('div', 'scroll'); w.append(t); c.append(w);
+  if (kind === 'p') c.append(el('p', 'note', `2026 ERA ${fx(2)(r.ERA0)}. Use the role menu to see him as a ${S.role === 's' ? 'reliever' : 'starter'}.`));
+}
+
+function table(box, cols, rows, sortKey, kind) {
+  box.replaceChildren(); const t = el('table'), hr = el('tr');
+  cols.forEach(([lab, k]) => { const th = el('th', null, lab + (sortKey[0] === k ? (sortKey[1] > 0 ? ' ▲' : ' ▼') : '')); th.onclick = () => { sortKey[1] = sortKey[0] === k ? -sortKey[1] : (k === 'n' || k === 't' || k.startsWith('FIP') ? 1 : -1); sortKey[0] = k; renderAll(); }; hr.append(th); });
+  const thd = el('thead'); thd.append(hr); t.append(thd); const tb = el('tbody');
+  rows.forEach((r) => { const tr = el('tr'); tr.onclick = () => open(kind, r); cols.forEach(([, k, f]) => tr.append(el('td', null, r[k] == null ? '—' : f ? f(r[k]) : r[k]))); tb.append(tr); });
+  t.append(tb); box.append(t);
+}
+const sortRows = (rows, [k, dir]) => rows.slice().sort((a, b) => (a[k] == null) - (b[k] == null) || (typeof a[k] === 'string' ? dir * a[k].localeCompare(b[k]) : dir * (a[k] - b[k])));
+
+function renderAll() {
+  const lim = S.team ? 80 : 200;
+  table($('htable'), [['Player', 'n'], ['Team', 't'], ['Pos', 'pos'], ['PA', 'PA'], ['wOBA', 'wOBA', f3], ['2026 wOBA', 'wOBA0', f3], ['AVG', 'AVG', f3], ['OBP', 'OBP', f3], ['SLG', 'SLG', f3], ['HR', 'HR'], ['K%', 'K', fx(1)], ['Breakout %', 'b'], ['Bust %', 'x']], sortRows(S.H.filter(team), S.hs).slice(0, lim), S.hs, 'h');
+  const pk = S.ps[0].startsWith('FIP') && S.ps[0] !== 'FIP0' ? ['FIP' + S.role, S.ps[1]] : S.ps;
+  table($('ptable'), [['Player', 'n'], ['Team', 't'], ['2026 role', 'role'], ['IP', 'IP' + S.role], ['K%', 'K' + S.role, fx(1)], ['FIP', 'FIP' + S.role, fx(2)], ['2026 FIP', 'FIP0', fx(2)], ['Breakout %', 'b'], ['Bust %', 'x']], sortRows(S.P.filter(team), pk).slice(0, lim), S.ps, 'p');
+  [['lhb', S.H, 'b', 'bw', 'h'], ['lhx', S.H, 'x', 'xw', 'h'], ['lpb', S.P, 'b', 'bw', 'p'], ['lpx', S.P, 'x', 'xw', 'p']].forEach(([id, rows, k, w, kind]) => {
+    const ul = $(id); ul.replaceChildren();
+    rows.filter(team).filter((r) => r[k] != null).sort((a, b) => b[k] - a[k]).slice(0, 10).forEach((r) => {
+      const li = el('li'); li.onclick = () => open(kind, r);
+      li.append(el('span', null, `${r.n} · `), el('b', null, r[k] + '%'), el('span', 'why', `${r.t} · drivers: ${r[w] || '—'}`)); ul.append(li);
+    });
+  });
+}
+</script>
+</body>
+</html>
