@@ -1,597 +1,597 @@
-n,t,age,role,IPs,Ks,FIPs,IPr,Kr,FIPr,IP0,K0,ERA0,FIP0,b,x,bw,xw
-Mason Miller,Padres,28,RP,101,37.2,2.3,66,37.9,2.33,70,47.4,1.67,1.17,21,6,velo/whiff/BB%,whiff/xwOBA gap/age
-Cade Smith,Guardians,28,RP,104,30.8,2.61,69,31.3,2.64,74,36.3,1.95,2.18,14,8,velo/velo change/whiff,whiff/BB%/ERA-FIP
-Jacob Misiorowski,Brewers,25,SP,154,33.4,2.66,119,37.1,2.22,175,37.9,1.8,2.17,29,16,velo/starter/whiff,IP load/starter/BB%
-Chris Sale,Braves,38,SP,154,28.4,2.73,119,31.6,2.36,163,30.9,2.16,2.29,22,20,starter/velo change/velo,BB%/starter/IP load
-Jhoan Duran,Phillies,29,RP,97,27.4,2.77,62,27.9,2.79,59,35.6,1.82,1.41,15,11,velo/whiff/xwOBA gap,BB%/whiff/xwOBA gap
-Tarik Skubal,Dodgers,30,SP,159,28.2,2.88,124,31.4,2.5,159,30.0,2.72,2.51,17,25,starter/velo/whiff,BB%/starter/IP load
-Adrian Morejon,Padres,28,RP,110,25.4,2.86,75,25.8,2.89,86,30.4,2.83,2.37,20,7,velo/velo change/whiff,whiff/BB%/xwOBA gap
-Cam Schlittler,Yankees,26,SP,164,28.6,3.05,129,31.8,2.64,194,31.4,1.95,2.56,20,19,starter/velo/velo change,IP load/starter/BB%
-Grant Taylor,White Sox,25,RP,106,28.2,3.04,71,28.7,3.08,84,31.5,2.25,2.77,16,9,velo/velo change/whiff,whiff/ERA-FIP/xwOBA gap
-Paul Skenes,Pirates,25,SP,166,28.1,3.12,131,31.2,2.73,174,28.1,3.82,3.33,18,23,starter/velo/whiff,velo change/IP load/starter
-Cristopher Sánchez,Phillies,30,SP,184,24.1,3.17,149,26.8,2.81,207,27.0,2.91,2.8,16,27,starter/velo/whiff,IP load/BB%/starter
-Blake Snell,Dodgers,34,SP,88,26.9,3.2,52,29.9,2.81,43,31.8,1.9,1.72,34,11,starter/velo change/velo,starter/whiff/age
-Louis Varland,Blue Jays,29,RP,106,25.1,3.18,71,25.5,3.22,78,31.6,1.27,1.83,13,9,velo/velo change/whiff,BB%/ERA-FIP/whiff
-Andrés Muñoz,Mariners,28,RP,95,29.8,3.17,60,30.3,3.22,57,37.1,4.24,3.34,23,5,velo/velo change/whiff,whiff/age/xwOBA gap
-Aroldis Chapman,Red Sox,39,RP,92,29.4,3.18,57,29.9,3.23,52,33.3,1.92,2.5,10,10,velo/BB%/whiff,velo change/whiff/ERA-FIP
-Jesús Luzardo,Phillies,29,SP,168,27.0,3.25,133,30.0,2.84,180,30.3,2.86,2.78,22,20,starter/velo/whiff,IP load/starter/BB%
-Mason Montgomery,Pirates,27,RP,99,30.1,3.22,64,30.6,3.28,69,37.8,2.88,2.36,16,7,velo/whiff/xwOBA gap,whiff/velo change/xwOBA gap
-Trevor Megill,Brewers,33,RP,96,25.1,3.25,60,25.5,3.28,62,28.5,2.63,1.85,7,13,velo/whiff/IP load,velo change/BB%/whiff
-Garrett Whitlock,Red Sox,31,RP,93,25.6,3.29,58,26.1,3.32,52,29.8,1.72,2.11,6,16,velo/whiff/IP load,BB%/velo change/whiff
-Bradgley Rodriguez,Padres,23,RP,98,24.4,3.33,63,24.8,3.37,74,26.9,2.19,2.78,19,11,velo/velo change/xwOBA gap,BB%/whiff/ERA-FIP
-Dylan Cease,Blue Jays,31,SP,161,29.2,3.37,126,32.4,2.93,169,34.9,2.4,2.56,24,14,starter/velo/BB%,starter/IP load/whiff
-Parker Messick,Guardians,26,SP,157,24.3,3.37,122,27.0,3.0,186,25.8,2.56,3.07,21,20,starter/velo change/xwOBA gap,IP load/starter/BB%
-Garrett Crochet,Red Sox,28,SP,96,28.9,3.38,60,32.1,2.93,30,26.8,6.3,4.3,25,13,starter/velo/IP load,starter/whiff/velo change
-Abner Uribe,Brewers,27,RP,97,25.1,3.34,62,25.5,3.39,59,26.5,1.97,2.68,13,10,velo/whiff/IP load,ERA-FIP/whiff/BB%
-Yoshinobu Yamamoto,Dodgers,28,SP,170,25.8,3.41,135,28.7,3.03,185,25.7,2.53,3.33,16,24,starter/velo/velo change,IP load/BB%/starter
-Edgardo Henriquez,Dodgers,25,RP,92,25.0,3.35,57,25.4,3.42,60,29.3,2.85,2.5,19,7,velo/BB%/whiff,whiff/xwOBA gap/velo change
-Chase Burns,Reds,24,SP,142,28.4,3.42,106,31.5,2.98,154,29.4,2.86,3.24,24,20,velo/starter/whiff,velo change/starter/IP load
-Josh Hader,Astros,33,RP,88,28.7,3.4,53,29.2,3.44,45,32.9,1.01,1.94,11,11,whiff/velo/IP load,whiff/ERA-FIP/velo change
-Jacob deGrom,Rangers,39,SP,159,26.9,3.45,124,29.9,3.02,163,30.1,4.2,3.11,22,19,starter/velo/whiff,starter/IP load/BB%
-Aaron Ashby,Brewers,29,RP,111,26.2,3.39,76,26.6,3.46,89,30.3,3.12,3.11,17,8,velo/BB%/xwOBA gap,whiff/xwOBA gap/age
-Didier Fuentes,Braves,22,RP,98,25.6,3.43,63,26.1,3.47,73,31.0,2.45,2.6,16,8,velo/velo change/whiff,BB%/whiff/xwOBA gap
-Bryan Woo,Mariners,27,SP,165,24.2,3.47,130,26.9,3.08,173,24.6,4.01,3.24,19,21,starter/velo/velo change,BB%/IP load/starter
-Tanner Scott,Dodgers,32,RP,98,25.6,3.46,62,26.1,3.5,64,32.7,2.69,2.09,11,10,velo/whiff/velo change,BB%/whiff/age
-Braxton Ashcraft,Pirates,27,SP,150,24.3,3.5,115,27.0,3.1,165,25.9,3.65,3.5,23,21,starter/velo/velo change,BB%/starter/IP load
-Spencer Miles,Blue Jays,26,RP,108,22.5,3.47,73,22.9,3.51,96,24.0,2.73,2.65,9,13,velo/age/ERA-FIP,BB%/velo change/IP load
-Jared Jones,Pirates,25,SP,111,26.7,3.53,76,29.6,3.1,102,29.6,3.72,3.22,29,16,velo/starter/whiff,starter/whiff/BB%
-Drew Sommers,Tigers,26,RP,80,27.3,3.48,45,27.8,3.53,40,36.7,3.63,2.57,22,6,xwOBA gap/velo change/velo,xwOBA gap/whiff/BB%
-Ben Brown,Cubs,27,RP,105,23.8,3.49,70,24.2,3.54,68,24.5,1.85,2.5,15,13,velo/velo change/whiff,BB%/ERA-FIP/whiff
-David Bednar,Yankees,32,RP,101,25.0,3.5,66,25.4,3.54,69,27.1,2.47,2.61,8,14,velo/whiff/IP load,velo change/BB%/whiff
-Brent Headrick,Yankees,29,RP,102,26.3,3.5,66,26.7,3.54,78,30.1,2.18,2.46,10,11,xwOBA gap/whiff/velo,whiff/xwOBA gap/ERA-FIP
-Robert Suarez,Braves,36,RP,84,21.6,3.54,49,22.0,3.57,34,20.0,1.06,2.48,7,16,velo/IP load/K%,BB%/ERA-FIP/velo change
-Tyler Glasnow,Dodgers,33,SP,106,27.9,3.57,71,31.0,3.13,74,34.0,3.53,2.73,21,13,starter/velo/whiff,starter/whiff/velo change
-Tyron Guerrero,Red Sox,36,RP,80,22.0,3.54,45,22.4,3.58,41,24.7,3.1,2.46,14,11,velo/xwOBA gap/IP load,BB%/age/velo change
-Drew Rasmussen,Rays,31,SP,161,23.0,3.58,126,25.6,3.22,172,26.0,2.67,2.81,11,26,starter/velo/ERA-FIP,BB%/starter/IP load
-Edwin Díaz,Dodgers,33,RP,76,28.4,3.54,41,28.9,3.6,19,29.2,8.68,4.44,20,6,velo/whiff/BB%,whiff/velo change/xwOBA gap
-Samy Natera Jr.,Angels,27,RP,76,26.8,3.54,41,27.2,3.6,32,36.6,3.13,1.9,13,7,whiff/velo/BB%,whiff/xwOBA gap/velo change
-Dylan Lee,Braves,32,RP,100,25.6,3.58,65,26.0,3.6,67,29.4,3.09,2.14,7,14,whiff/xwOBA gap/ERA-FIP,BB%/velo change/whiff
-Hunter Greene,Reds,27,SP,85,27.0,3.61,50,30.0,3.18,28,27.3,6.83,3.57,27,13,velo/starter/ERA-FIP,velo change/starter/BB%
-Max Fried,Yankees,33,SP,136,22.0,3.61,101,24.4,3.28,113,24.0,2.8,2.65,13,22,starter/velo/ERA-FIP,velo change/starter/BB%
-Brandyn Garcia,Diamondbacks,27,RP,87,25.0,3.55,52,25.5,3.61,51,31.2,1.93,2.57,8,13,velo/IP load/xwOBA gap,BB%/velo change/ERA-FIP
-Zack Wheeler,Phillies,37,SP,156,27.4,3.61,121,30.5,3.18,162,29.9,3.0,3.35,15,25,starter/velo/xwOBA gap,starter/velo change/IP load
-Logan Webb,Giants,30,SP,161,21.3,3.62,126,23.6,3.29,161,20.1,4.31,3.45,11,27,starter/K%/ERA-FIP,starter/BB%/IP load
-Juan Morillo,Diamondbacks,28,RP,96,24.1,3.57,61,24.5,3.64,64,28.0,2.24,2.71,16,10,velo/xwOBA gap/whiff,velo change/ERA-FIP/whiff
-Jack Dreyer,Dodgers,28,RP,100,23.9,3.61,65,24.3,3.65,65,28.0,3.2,3.41,11,8,velo change/IP load/BB%,whiff/ERA-FIP/velo
-Gabe Speier,Mariners,32,RP,89,24.7,3.61,54,25.1,3.66,46,23.7,2.93,3.86,11,11,velo/velo change/IP load,ERA-FIP/BB%/whiff
-Jeff Hoffman,Twins,34,RP,100,27.9,3.61,65,28.3,3.66,66,34.9,3.55,2.48,14,8,velo/whiff/BB%,whiff/age/xwOBA gap
-Griffin Jax,Rays,32,SP,123,26.0,3.67,88,28.9,3.24,112,25.3,3.53,3.76,14,20,velo/starter/whiff,velo change/whiff/starter
-Jeremiah Estrada,Padres,28,RP,83,29.0,3.63,48,29.4,3.68,31,30.2,3.48,3.04,12,9,velo/BB%/whiff,velo change/whiff/xwOBA gap
-Reid Detmers,Angels,27,SP,159,27.0,3.68,124,30.0,3.25,185,28.5,3.36,3.01,11,29,starter/velo/whiff,velo change/IP load/starter
-Sean Newcomb,White Sox,34,RP,114,21.0,3.61,79,21.4,3.68,90,22.6,3.09,3.21,14,8,velo change/BB%/K%,K%/age/ERA-FIP
-Logan Henderson,Brewers,25,SP,112,27.2,3.68,77,30.3,3.25,98,29.6,2.47,3.32,11,23,starter/age/whiff,BB%/starter/ERA-FIP
-Nolan McLean,Mets,25,SP,155,25.4,3.69,120,28.2,3.29,180,26.0,3.16,3.59,20,16,starter/velo/velo change,IP load/starter/ERA-FIP
-Devin Williams,Mets,32,RP,86,26.9,3.62,52,27.4,3.69,41,28.3,4.43,3.05,14,8,whiff/BB%/xwOBA gap,whiff/velo change/xwOBA gap
-Payton Tolle,Red Sox,24,SP,136,26.4,3.69,101,29.3,3.27,149,28.4,3.03,3.04,16,25,starter/xwOBA gap/velo,velo change/starter/BB%
-Raisel Iglesias,Braves,37,RP,97,23.6,3.66,62,24.0,3.7,60,26.8,2.55,3.17,7,14,velo/whiff/IP load,BB%/velo change/whiff
-Cade Cavalli,Nationals,28,SP,150,25.0,3.7,115,27.8,3.3,170,28.3,3.02,3.25,19,21,starter/velo/xwOBA gap,starter/IP load/BB%
-Gavin Williams,Guardians,27,SP,169,27.8,3.7,134,30.9,3.23,184,33.2,3.76,3.47,27,13,starter/velo change/velo,IP load/starter/whiff
-Logan Gilbert,Mariners,30,SP,166,26.4,3.7,131,29.4,3.26,186,27.3,3.73,3.83,22,22,starter/velo/whiff,IP load/starter/BB%
-Kevin Ginkel,Diamondbacks,33,RP,96,23.0,3.67,61,23.4,3.72,68,26.2,4.12,3.5,13,11,velo/velo change/xwOBA gap,BB%/whiff/age
-Jonathan Bowlan,Phillies,30,RP,93,25.3,3.67,58,25.8,3.72,56,31.9,3.36,3.37,17,8,velo change/velo/whiff,BB%/whiff/xwOBA gap
-Hunter Brown,Astros,28,SP,132,25.8,3.73,97,28.7,3.31,107,27.5,3.19,3.77,26,13,starter/velo/BB%,starter/ERA-FIP/IP load
-Dedniel Núñez,Mets,31,RP,70,24.0,3.69,36,24.4,3.73,19,27.8,3.32,3.73,9,18,velo/whiff/IP load,BB%/whiff/ERA-FIP
-Ranger Suarez,Red Sox,31,SP,150,21.6,3.74,115,24.0,3.39,148,22.9,3.22,3.16,14,20,starter/velo change/xwOBA gap,starter/IP load/velo
-Matt Brash,Mariners,29,RP,73,23.5,3.68,38,23.9,3.75,17,23.4,.54,2.92,14,9,velo/velo change/IP load,ERA-FIP/whiff/K%
-Trevor Rogers,Orioles,29,SP,156,21.2,3.75,121,23.6,3.38,170,22.5,4.03,3.45,17,20,starter/velo change/ERA-FIP,BB%/starter/IP load
-Justin Slaten,Red Sox,29,RP,79,22.5,3.72,44,22.9,3.76,31,28.5,4.6,3.04,10,9,velo/velo change/IP load,BB%/whiff/xwOBA gap
-Erik Sabrowski,Guardians,29,RP,87,29.4,3.67,52,29.9,3.76,48,37.4,2.61,2.81,13,5,BB%/whiff/IP load,whiff/ERA-FIP/xwOBA gap
-Evan Phillips,Dodgers,32,RP,74,24.2,3.72,39,24.6,3.76,26,31.1,3.46,3.87,11,9,velo change/velo/IP load,BB%/ERA-FIP/whiff
-Grant Wolfram,Orioles,30,RP,89,23.1,3.71,54,23.5,3.77,52,27.0,4.3,2.66,13,10,xwOBA gap/velo/ERA-FIP,BB%/xwOBA gap/velo change
-Will Vest,Tigers,32,RP,80,22.0,3.72,45,22.4,3.78,27,23.3,6.07,3.4,11,9,velo/ERA-FIP/IP load,velo change/K%/age
-George Kirby,Mariners,29,SP,160,21.3,3.78,125,23.6,3.4,175,20.0,4.33,3.9,24,22,starter/velo/xwOBA gap,IP load/starter/BB%
-Nick Pivetta,Padres,34,SP,96,24.7,3.8,60,27.5,3.38,35,30.0,2.86,2.21,13,15,starter/IP load/velo change,BB%/starter/age
-Anthony Bender,Marlins,32,RP,82,22.5,3.73,47,22.9,3.8,34,29.3,2.62,2.4,8,8,velo/IP load/BB%,velo change/age/xwOBA gap
-Bryan Baker,Rays,32,RP,98,24.2,3.76,63,24.6,3.81,62,25.8,1.44,3.07,9,12,velo/IP load/BB%,ERA-FIP/velo change/whiff
-Luke Weaver,Pirates,33,RP,97,24.6,3.76,62,25.0,3.81,60,27.3,2.69,2.97,7,13,whiff/velo/IP load,BB%/whiff/velo change
-Daniel Espino,Guardians,26,RP,68,25.2,3.75,33,25.6,3.81,15,38.5,4.11,3.75,26,6,velo/xwOBA gap/whiff,whiff/xwOBA gap/velo change
-Michael Petersen,Marlins,33,RP,95,24.1,3.75,60,24.5,3.82,66,30.1,3.02,3.13,14,7,velo/BB%/velo change,whiff/age/ERA-FIP
-Daniel Palencia,Cubs,27,RP,80,23.7,3.76,45,24.0,3.82,30,24.4,3.64,4.04,16,9,velo/IP load/BB%,velo change/ERA-FIP/whiff
-Eury Pérez,Marlins,24,SP,149,25.2,3.82,114,28.0,3.4,159,25.8,3.91,4.07,30,14,velo/starter/BB%,starter/IP load/whiff
-Nate Lavender,Mets,27,RP,71,24.2,3.77,36,24.6,3.82,22,32.9,1.66,1.85,5,12,IP load/whiff/age,BB%/velo/velo change
-Kris Bubic,Dodgers,29,SP,99,23.4,3.83,64,26.0,3.46,55,24.8,3.76,3.54,14,12,BB%/starter/IP load,starter/velo change/velo
-Ben Joyce,Angels,26,RP,68,22.2,3.78,33,22.6,3.85,15,29.5,4.11,3.56,26,3,velo/BB%/velo change,whiff/age/xwOBA gap
-José A. Ferrer,Mariners,27,RP,100,19.6,3.79,65,20.0,3.85,65,18.3,4.18,4.09,13,13,velo/xwOBA gap/K%,BB%/K%/xwOBA gap
-Brandon Woodruff,Brewers,34,SP,89,25.5,3.86,54,28.3,3.45,45,27.0,2.98,3.19,11,22,starter/IP load/ERA-FIP,BB%/starter/velo change
-Jonathan Loáisiga,Diamondbacks,32,RP,96,18.6,3.82,62,18.9,3.86,67,18.4,2.42,2.88,15,13,velo/velo change/xwOBA gap,BB%/K%/ERA-FIP
-Will Klein,Dodgers,27,RP,82,23.5,3.77,47,23.9,3.86,42,25.9,3.67,3.41,22,6,velo/velo change/xwOBA gap,xwOBA gap/age/whiff
-Jacob Latz,Rangers,31,RP,105,23.3,3.8,70,23.7,3.86,72,30.6,2.12,2.84,8,9,velo change/velo/whiff,ERA-FIP/whiff/age
-Walbert Ureña,Angels,23,SP,134,22.3,3.86,99,24.7,3.49,148,22.7,2.97,3.62,29,15,velo/starter/BB%,starter/IP load/ERA-FIP
-Sonny Gray,Red Sox,37,SP,163,22.8,3.88,128,25.3,3.49,169,21.8,2.72,3.47,11,29,starter/K%/xwOBA gap,starter/IP load/BB%
-Gregory Soto,Pirates,32,RP,100,23.8,3.8,64,24.2,3.88,67,27.7,3.63,3.32,13,9,velo/BB%/xwOBA gap,velo change/whiff/xwOBA gap
-Hunter Gaddis,Guardians,29,RP,97,22.2,3.84,62,22.6,3.89,60,22.2,2.98,3.96,11,11,velo/velo change/whiff,ERA-FIP/whiff/K%
-Hagen Smith,White Sox,23,RP,74,26.6,3.82,39,27.1,3.89,28,37.3,1.29,2.35,9,6,BB%/whiff/IP load,whiff/ERA-FIP/velo
-Calvin Faucher,Marlins,31,RP,100,22.4,3.82,65,22.7,3.91,68,24.8,3.56,2.95,13,6,BB%/velo change/velo,age/whiff/xwOBA gap
-Joe Ryan,Twins,31,SP,149,24.8,3.91,114,27.5,3.49,145,25.9,3.79,3.7,15,25,starter/xwOBA gap/velo,BB%/starter/IP load
-Cole Ragans,Royals,29,SP,84,28.3,3.92,49,31.5,3.44,35,29.8,4.84,6.18,31,10,starter/BB%/whiff,starter/ERA-FIP/whiff
-Andrew Alvarez,Nationals,28,SP,119,22.6,3.92,84,25.1,3.54,113,24.1,3.43,3.32,16,11,velo change/starter/BB%,starter/IP load/velo
-Trent Harris,Giants,28,RP,72,23.3,3.86,37,23.6,3.92,23,28.7,2.31,2.24,11,10,xwOBA gap/IP load/velo,BB%/xwOBA gap/velo change
-Matt Festa,Guardians,34,RP,99,22.0,3.88,64,22.4,3.93,67,23.9,3.78,3.61,9,12,velo change/IP load/whiff,BB%/velo/whiff
-Tommy Nance,Twins,36,RP,93,22.8,3.87,58,23.1,3.93,60,26.4,3.92,3.82,8,9,velo/BB%/IP load,age/whiff/velo change
-Andrew Morris,Twins,25,RP,97,21.0,3.88,62,21.4,3.93,74,21.5,4.4,3.29,13,10,velo/xwOBA gap/ERA-FIP,K%/xwOBA gap/velo change
-Steven Okert,Astros,35,RP,101,23.7,3.89,66,24.1,3.93,68,26.1,2.13,3.23,4,20,whiff/IP load/age,BB%/velo change/ERA-FIP
-Alex McFarlane,Phillies,26,RP,70,22.2,3.87,34,22.5,3.94,19,25.3,2.84,3.47,14,9,velo/IP load/whiff,ERA-FIP/whiff/velo change
-Shane McClanahan,Rays,30,SP,119,21.1,3.94,84,23.4,3.57,118,21.8,3.36,3.5,17,19,starter/velo/K%,starter/IP load/K%
-Kyle Leahy,Cardinals,30,SP,139,20.9,3.95,104,23.2,3.58,140,22.1,3.66,3.59,12,25,starter/velo/K%,velo change/starter/BB%
-Gerrit Cole,Yankees,36,SP,124,23.1,3.96,88,25.7,3.54,127,25.2,3.61,3.93,17,22,starter/velo/xwOBA gap,BB%/starter/IP load
-Kyle Harrison,Brewers,25,SP,121,25.1,3.96,86,27.8,3.51,116,27.9,4.2,4.02,21,15,starter/velo change/xwOBA gap,starter/BB%/IP load
-Wilber Dotel,Pirates,24,RP,81,21.6,3.9,46,22.0,3.96,42,22.5,4.46,3.22,14,9,velo/IP load/ERA-FIP,K%/velo change/xwOBA gap
-Connor Prielipp,Twins,26,SP,123,22.9,3.97,88,25.5,3.57,126,23.9,4.87,3.73,21,16,starter/velo/xwOBA gap,starter/IP load/velo change
-Graham Ashcraft,Reds,29,RP,84,21.1,3.89,49,21.4,3.97,35,26.5,4.08,3.69,23,4,BB%/velo/velo change,whiff/xwOBA gap/age
-Yohan Ramírez,Pirates,32,RP,106,24.4,3.88,71,24.8,3.97,85,28.2,2.86,3.36,13,8,velo/BB%/velo change,ERA-FIP/whiff/age
-Anthony Nunez,Orioles,25,RP,90,23.4,3.9,55,23.8,3.97,60,25.9,4.07,3.49,12,9,velo/whiff/BB%,whiff/velo change/xwOBA gap
-Kyle Hurt,Dodgers,29,RP,83,24.2,3.9,48,24.6,3.97,46,29.3,4.14,3.56,16,7,velo/BB%/whiff,whiff/velo change/xwOBA gap
-Dylan Dodd,Braves,29,RP,88,23.0,3.92,53,23.4,3.97,50,27.3,2.54,3.82,9,10,velo change/whiff/IP load,ERA-FIP/BB%/velo
-Ryan Helsley,Orioles,32,RP,73,23.7,3.91,38,24.1,3.97,15,30.9,4.11,4.66,22,6,velo/BB%/xwOBA gap,whiff/velo change/ERA-FIP
-Kevin Gausman,Cubs,36,SP,168,22.1,3.98,133,24.5,3.58,178,24.5,4.51,3.74,13,25,starter/velo/ERA-FIP,IP load/starter/BB%
-Luis Medina,Athletics,28,RP,96,24.5,3.9,62,24.9,3.98,73,29.3,3.08,3.57,16,7,velo/BB%/whiff,whiff/ERA-FIP/velo change
-Jake Bennett,Red Sox,26,SP,117,20.2,3.98,82,22.5,3.62,113,20.0,3.65,3.51,13,25,starter/K%/xwOBA gap,BB%/starter/K%
-Alex Hoppe,Orioles,28,RP,81,22.3,3.91,46,22.7,3.98,43,24.5,4.43,3.43,17,7,velo/BB%/IP load,velo change/xwOBA gap/whiff
-Andrew Kittredge,Orioles,37,RP,90,21.2,3.95,54,21.6,3.98,48,18.7,3.54,3.74,8,17,velo/K%/IP load,BB%/K%/velo change
-Alex Vesia,Dodgers,31,RP,95,27.4,3.92,60,27.8,3.99,58,31.2,2.64,3.1,8,8,BB%/whiff/IP load,velo change/whiff/ERA-FIP
-Orion Kerkering,Phillies,26,RP,95,23.2,3.9,60,23.6,3.99,58,23.5,4.97,4.17,16,7,velo/BB%/xwOBA gap,velo change/xwOBA gap/K%
-Emmet Sheehan,Dodgers,27,SP,124,26.6,4.0,88,29.5,3.55,112,28.0,4.57,4.27,17,23,starter/velo/whiff,velo change/starter/BB%
-MacKenzie Gore,Rangers,28,SP,162,23.7,4.0,128,26.3,3.58,173,23.2,4.58,3.87,21,18,starter/velo/BB%,IP load/starter/velo change
-Kevin Kelly,Rays,29,RP,101,21.0,3.97,66,21.3,4.0,74,22.6,2.44,3.02,4,16,velo change/IP load/K%,BB%/velo/ERA-FIP
-Yennier Cano,Orioles,33,RP,91,20.8,3.93,56,21.2,4.0,50,22.1,2.9,2.78,9,13,velo/IP load/xwOBA gap,BB%/K%/velo change
-Nathan Eovaldi,Rangers,37,SP,146,22.3,4.02,111,24.8,3.63,146,23.5,4.2,4.19,12,25,starter/whiff/K%,BB%/starter/IP load
-Tim Mayza,Phillies,35,RP,95,20.4,3.98,60,20.7,4.03,67,23.6,3.48,3.4,10,12,velo change/xwOBA gap/velo,BB%/age/xwOBA gap
-Christian Scott,Mets,28,SP,115,25.1,4.03,80,27.9,3.6,110,28.3,3.85,3.61,21,14,starter/BB%/velo,starter/IP load/velo change
-Camilo Doval,Giants,29,RP,97,23.3,3.93,62,23.7,4.03,61,24.2,4.15,4.2,23,7,velo/BB%/velo change,whiff/xwOBA gap/age
-Taj Bradley,Twins,26,SP,163,24.5,4.03,128,27.3,3.59,178,27.4,3.73,3.82,21,15,starter/velo change/BB%,IP load/starter/whiff
-Luis Gastelum,Cardinals,25,RP,78,24.2,3.98,43,24.6,4.04,37,28.9,4.42,3.97,10,10,whiff/IP load/velo,whiff/BB%/velo change
-Shane Drohan,Brewers,28,SP,122,22.6,4.04,87,25.1,3.64,125,23.7,4.19,3.73,16,16,xwOBA gap/velo/starter,IP load/starter/xwOBA gap
-Tyler Wells,Rays,32,RP,98,22.6,4.0,63,23.0,4.04,72,26.0,2.38,3.38,5,16,whiff/IP load/age,BB%/ERA-FIP/velo change
-Erik Miller,Red Sox,29,RP,89,25.3,3.93,54,25.7,4.04,51,32.6,2.98,3.26,17,6,BB%/velo/whiff,whiff/velo change/ERA-FIP
-Bryan Hudson,White Sox,30,RP,95,21.2,3.98,60,21.5,4.04,67,20.9,3.74,3.29,11,12,velo change/xwOBA gap/K%,BB%/velo/K%
-Tayler Saucedo,Angels,34,RP,72,22.1,3.97,37,22.5,4.04,21,29.9,2.53,2.68,12,8,velo change/xwOBA gap/IP load,whiff/velo/BB%
-Chad Patrick,Brewers,28,RP,125,21.7,3.98,90,22.1,4.05,106,21.1,3.4,4.17,13,9,velo change/BB%/K%,ERA-FIP/K%/velo
-Ian Seymour,Rays,28,RP,132,25.6,4.02,97,26.1,4.05,133,28.7,4.21,4.09,8,16,velo change/xwOBA gap/whiff,BB%/IP load/velo
-Rico Garcia,Orioles,33,RP,97,23.1,4.0,62,23.5,4.05,67,25.7,3.09,3.89,11,12,velo/whiff/IP load,whiff/ERA-FIP/velo change
-José Soriano,Blue Jays,28,SP,166,21.3,4.06,131,23.6,3.68,177,22.7,3.91,3.9,21,20,starter/velo/BB%,IP load/starter/velo change
-Caleb Thielbar,Cubs,40,RP,91,24.0,4.01,56,24.4,4.06,50,28.3,4.86,4.7,9,9,velo change/IP load/whiff,age/whiff/velo
-Carlos Rodón,Yankees,34,SP,122,23.9,4.06,87,26.6,3.64,84,26.8,2.67,3.44,23,13,starter/BB%/velo change,starter/ERA-FIP/whiff
-Ryan Zeferjahn,Cubs,29,RP,100,26.2,3.96,66,26.7,4.06,70,30.9,3.88,3.82,27,4,velo change/velo/BB%,whiff/xwOBA gap/age
-Brad Keller,Phillies,31,RP,83,22.0,4.01,48,22.3,4.07,31,23.7,4.02,4.15,12,9,velo/IP load/BB%,velo change/age/ERA-FIP
-Robert Garcia,Rangers,31,RP,76,21.9,4.02,41,22.3,4.08,19,15.5,2.41,4.06,12,11,BB%/K%/IP load,K%/ERA-FIP/velo change
-Colin Holderman,Guardians,31,RP,89,20.2,3.98,54,20.6,4.08,53,22.5,2.73,3.16,16,7,velo change/velo/IP load,ERA-FIP/K%/whiff
-Matt Svanson,Cardinals,28,RP,88,22.2,4.01,53,22.6,4.09,43,19.8,7.27,4.3,9,8,velo/ERA-FIP/BB%,velo change/K%/age
-Kade Anderson,Mariners,22,SP,78,21.6,4.09,43,24.0,3.7,36,21.9,3.79,3.52,19,18,starter/IP load/K%,starter/BB%/K%
-Chase Silseth,Rangers,27,RP,91,24.4,4.01,56,24.8,4.09,60,27.3,3.6,3.93,19,7,BB%/velo/velo change,whiff/ERA-FIP/xwOBA gap
-Gordon Graceffo,Cardinals,27,RP,105,19.6,4.02,70,20.0,4.09,81,19.3,2.67,3.79,8,10,BB%/K%/velo change,K%/ERA-FIP/age
-Justin Wrobleski,Dodgers,26,SP,137,21.4,4.09,102,23.8,3.7,140,20.4,3.66,4.14,11,23,starter/velo/K%,BB%/IP load/starter
-Ryan Weathers,Yankees,27,SP,132,23.3,4.09,98,25.9,3.68,137,25.2,3.6,3.62,12,27,starter/velo/whiff,velo change/starter/BB%
-Andrew Nardi,Marlins,28,RP,71,24.6,4.04,36,25.0,4.1,23,27.3,5.16,4.6,14,8,BB%/xwOBA gap/IP load,whiff/xwOBA gap/velo change
-DL Hall,Brewers,28,RP,94,22.1,4.01,60,22.5,4.1,61,26.6,1.91,3.88,15,5,velo change/BB%/velo,ERA-FIP/age/whiff
-Janson Junk,Marlins,31,SP,133,17.2,4.1,98,19.1,3.76,124,17.0,4.22,4.13,16,20,starter/velo change/K%,starter/BB%/K%
-Framber Valdez,Tigers,33,SP,166,19.6,4.1,131,21.8,3.75,174,17.8,4.03,4.14,17,23,starter/K%/velo,IP load/starter/K%
-David Morgan,Padres,27,RP,81,22.9,4.02,46,23.2,4.1,33,24.1,3.78,3.88,21,6,velo/BB%/xwOBA gap,whiff/xwOBA gap/velo change
-Carmen Mlodzinski,Pirates,28,RP,131,19.0,4.03,96,19.3,4.1,123,18.1,3.95,3.75,7,19,velo/K%/ERA-FIP,velo change/K%/IP load
-Gage Jump,Athletics,24,SP,109,23.6,4.1,74,26.2,3.67,99,24.7,5.47,4.01,30,12,starter/velo/BB%,starter/xwOBA gap/velo change
-Cole Sulser,Rays,37,RP,90,21.7,4.05,55,22.0,4.1,56,23.7,4.31,3.63,6,13,IP load/velo change/ERA-FIP,BB%/velo/age
-Brock Stewart,Dodgers,35,RP,77,22.7,4.05,42,23.1,4.11,27,24.3,2.7,3.81,12,12,velo/xwOBA gap/IP load,velo change/ERA-FIP/whiff
-Garrett Cleavinger,Rays,33,RP,87,26.0,4.03,52,26.4,4.11,41,29.8,4.79,4.12,12,7,velo/BB%/whiff,velo change/whiff/age
-Daniel Duarte,Mets,30,RP,75,22.6,4.05,40,23.0,4.11,30,26.8,2.12,3.2,4,13,IP load/age/velo change,BB%/ERA-FIP/velo
-Tyler Mahle,Braves,32,SP,143,20.5,4.11,108,22.8,3.74,149,22.3,3.99,3.99,16,19,starter/velo change/K%,starter/IP load/BB%
-Dylan Smith,Giants,27,RP,81,21.6,4.02,46,22.0,4.11,40,25.4,3.86,3.63,15,5,velo change/BB%/velo,age/xwOBA gap/whiff
-Max Meyer,Marlins,28,SP,122,23.5,4.12,87,26.1,3.7,111,26.2,2.68,3.51,20,17,starter/velo/BB%,starter/ERA-FIP/IP load
-Dax Fulton,Marlins,25,RP,74,22.0,4.04,39,22.3,4.12,29,23.8,3.77,3.2,14,7,BB%/velo/IP load,velo change/whiff/xwOBA gap
-Bryan Abreu,Astros,30,RP,98,27.7,4.03,63,28.1,4.12,63,29.9,3.73,4.62,10,9,BB%/velo/whiff,velo change/whiff/ERA-FIP
-Fernando Cruz,Yankees,37,RP,92,27.1,4.03,57,27.5,4.12,55,28.6,3.13,4.18,13,10,whiff/BB%/xwOBA gap,whiff/ERA-FIP/velo change
-Brendon Little,Blue Jays,30,RP,81,25.5,4.03,46,25.9,4.12,28,33.3,6.35,4.93,34,3,BB%/velo change/whiff,whiff/xwOBA gap/age
-Mason Fluharty,Blue Jays,25,RP,97,23.5,4.06,62,23.8,4.13,63,24.7,3.3,3.66,10,10,velo change/BB%/xwOBA gap,velo/whiff/ERA-FIP
-Kyle Hart,Padres,34,RP,96,20.5,4.06,61,20.8,4.13,64,22.0,4.92,3.63,17,6,velo change/BB%/xwOBA gap,K%/age/xwOBA gap
-David Peterson,Cubs,31,SP,151,19.7,4.13,116,21.8,3.77,148,20.7,4.79,3.96,15,14,starter/velo change/BB%,IP load/starter/K%
-Miguel Ullola,Astros,25,RP,68,22.2,4.08,33,22.6,4.14,17,25.8,2.16,4.0,10,12,velo/IP load/whiff,ERA-FIP/BB%/whiff
-Dustin May,Brewers,29,SP,146,21.5,4.14,111,23.9,3.74,146,23.2,4.7,3.63,26,14,starter/velo change/velo,starter/IP load/BB%
-Hogan Harris,Athletics,30,RP,102,23.1,4.04,67,23.5,4.14,70,28.3,3.33,4.08,17,5,velo change/BB%/velo,ERA-FIP/xwOBA gap/age
-José Urquidy,Phillies,32,RP,78,19.5,4.08,43,19.8,4.14,36,18.3,4.95,3.62,14,13,xwOBA gap/velo change/IP load,BB%/K%/xwOBA gap
-Jordan Hicks,White Sox,30,RP,91,21.4,4.04,56,21.7,4.14,48,29.6,3.94,3.64,31,3,velo change/velo/BB%,xwOBA gap/age/whiff
-Erik Tolman,Nationals,28,RP,68,22.0,4.06,33,22.4,4.14,15,25.4,2.93,3.49,17,6,velo/BB%/IP load,ERA-FIP/whiff/velo change
-Mark Leiter Jr.,Athletics,36,RP,82,23.5,4.08,47,23.9,4.14,34,26.4,4.28,2.95,6,15,xwOBA gap/whiff/IP load,velo change/whiff/BB%
-Austin Warren,Mets,31,RP,86,22.5,4.07,51,22.8,4.15,50,25.5,4.11,4.07,14,6,velo change/BB%/IP load,age/whiff/xwOBA gap
-Michael Rucker,Mariners,33,RP,82,23.1,4.09,47,23.5,4.15,44,26.9,5.56,3.9,10,8,IP load/ERA-FIP/velo,velo change/age/xwOBA gap
-Huascar Brazobán,White Sox,37,RP,100,20.1,4.06,65,20.5,4.15,67,21.0,2.96,3.74,13,10,velo/BB%/velo change,K%/ERA-FIP/age
-Evan Sisk,Pirates,30,RP,84,23.3,4.05,49,23.7,4.15,45,25.4,3.02,3.73,16,6,velo change/BB%/xwOBA gap,velo/ERA-FIP/xwOBA gap
-Juan Mejia,Rockies,26,RP,101,21.6,4.06,66,21.9,4.15,70,20.4,5.27,4.17,20,7,velo/BB%/xwOBA gap,K%/xwOBA gap/whiff
-Taylor Clarke,Diamondbacks,34,RP,102,17.8,4.11,67,18.1,4.15,73,15.6,2.96,3.85,6,18,velo/K%/IP load,BB%/K%/ERA-FIP
-Caleb Kilian,Phillies,30,RP,84,22.9,4.08,49,23.3,4.15,48,26.8,4.91,3.83,14,8,velo/BB%/xwOBA gap,whiff/velo change/xwOBA gap
-Bubba Chandler,Pirates,24,SP,140,21.2,4.15,105,23.5,3.77,154,20.8,4.5,4.24,27,15,velo/starter/BB%,starter/IP load/velo change
-Greg Weissert,Red Sox,32,RP,97,20.8,4.11,62,21.1,4.16,61,23.5,3.26,3.97,8,12,xwOBA gap/velo/IP load,ERA-FIP/BB%/xwOBA gap
-Elvis Alvarado,Athletics,28,RP,92,24.7,4.09,57,25.2,4.16,55,28.4,3.9,4.56,17,8,velo/BB%/whiff,whiff/ERA-FIP/velo change
-Jakob Junis,Rangers,34,RP,94,18.1,4.1,59,18.4,4.16,54,16.2,3.64,3.93,8,11,velo change/K%/IP load,K%/BB%/velo
-Ty Madden,Tigers,27,RP,84,21.8,4.11,48,22.2,4.16,47,24.3,3.26,3.55,7,13,IP load/age/xwOBA gap,BB%/velo/ERA-FIP
-Michael Soroka,Diamondbacks,29,SP,127,23.1,4.16,92,25.6,3.77,116,24.1,3.41,3.19,10,24,starter/ERA-FIP/age,velo change/BB%/starter
-Wyatt Olds,Red Sox,27,RP,68,23.1,4.09,33,23.4,4.16,16,29.4,1.15,4.12,13,9,BB%/velo/whiff,ERA-FIP/whiff/velo change
-Jack Flaherty,Tigers,31,SP,120,25.1,4.16,85,27.9,3.71,88,26.0,4.48,4.05,20,14,starter/BB%/whiff,starter/velo change/whiff
-AJ Blubaugh,Astros,26,RP,111,22.8,4.09,76,23.2,4.16,96,23.4,3.66,4.31,13,9,velo change/velo/BB%,ERA-FIP/whiff/K%
-Connelly Early,Nationals,25,SP,109,23.8,4.16,74,26.4,3.75,95,23.5,3.33,4.54,17,19,starter/BB%/age,starter/ERA-FIP/velo change
-Kirby Yates,Pirates,40,RP,85,25.7,4.1,50,26.1,4.16,42,27.5,3.19,3.19,5,15,whiff/xwOBA gap/IP load,velo change/whiff/velo
-Sam Hentges,Giants,30,RP,78,22.2,4.08,43,22.5,4.17,37,23.7,3.19,3.24,15,6,BB%/velo/xwOBA gap,whiff/xwOBA gap/velo change
-Anthony Molina,Giants,25,SP,80,19.5,4.17,46,21.7,3.78,34,22.8,3.97,3.04,18,12,velo change/velo/IP load,BB%/starter/K%
-Josh Walker,Orioles,32,RP,76,21.6,4.1,41,22.0,4.17,30,23.0,2.08,3.33,9,11,xwOBA gap/IP load/BB%,ERA-FIP/velo change/xwOBA gap
-Jaden Hill,Rockies,27,RP,83,21.3,4.08,48,21.7,4.17,40,22.1,5.22,4.03,21,6,velo/BB%/xwOBA gap,K%/whiff/xwOBA gap
-Jacob Webb,Cubs,33,RP,100,22.0,4.11,65,22.4,4.17,67,25.7,3.36,4.03,10,10,velo change/whiff/velo,whiff/ERA-FIP/age
-Will Warren,Yankees,28,SP,154,22.8,4.18,119,25.3,3.74,156,23.3,3.92,3.94,17,19,starter/velo change/xwOBA gap,starter/IP load/BB%
-Landen Roupp,Giants,28,SP,148,21.1,4.18,113,23.4,3.81,155,21.8,4.01,3.73,19,16,starter/BB%/K%,starter/IP load/K%
-Eduard Bazardo,Mariners,31,RP,102,22.7,4.12,66,23.1,4.18,67,23.6,4.01,4.73,10,10,velo/velo change/IP load,ERA-FIP/K%/age
-Trevor Williams,Rangers,35,RP,83,19.9,4.13,48,20.2,4.18,29,28.3,3.14,3.8,8,8,velo change/IP load/xwOBA gap,velo/ERA-FIP/age
-Alec Gamboa,Red Sox,30,RP,76,19.4,4.11,42,19.7,4.18,33,17.4,1.91,3.19,11,12,velo/xwOBA gap/K%,K%/ERA-FIP/xwOBA gap
-Victor Vodnik,Marlins,27,RP,94,19.2,4.09,59,19.5,4.19,59,16.5,4.91,4.11,21,7,velo/BB%/K%,K%/xwOBA gap/age
-Enmanuel De Jesus,Tigers,30,RP,81,21.0,4.12,46,21.3,4.19,42,21.9,3.83,3.38,7,11,IP load/K%/ERA-FIP,K%/velo/velo change
-Brant Hurter,Tigers,28,RP,84,20.6,4.12,49,21.0,4.19,35,16.8,3.06,3.47,7,11,BB%/K%/IP load,K%/velo change/velo
-Ryan Fernandez,Cardinals,29,RP,74,23.1,4.11,40,23.4,4.19,23,28.0,3.52,3.23,15,8,xwOBA gap/BB%/whiff,whiff/xwOBA gap/velo change
-Brandon Pfaadt,Diamondbacks,28,SP,146,19.0,4.19,111,21.1,3.83,136,16.7,3.77,3.89,11,24,starter/K%/age,BB%/K%/IP load
-Emilio Pagán,Reds,36,RP,88,24.0,4.14,53,24.4,4.19,43,25.9,3.38,4.18,6,16,IP load/whiff/xwOBA gap,BB%/velo change/ERA-FIP
-Blake Treinen,Dodgers,39,RP,78,23.3,4.12,42,23.7,4.19,30,23.8,3.64,3.74,11,10,xwOBA gap/velo/BB%,velo change/age/xwOBA gap
-JoJo Romero,Brewers,30,RP,94,20.7,4.13,59,21.1,4.19,56,22.7,3.36,3.97,7,12,IP load/velo/K%,BB%/ERA-FIP/K%
-Jason Adam,Padres,35,RP,84,20.9,4.13,49,21.3,4.19,34,15.5,2.62,4.85,8,21,whiff/K%/velo,ERA-FIP/K%/velo change
-Cam Sanders,Orioles,30,RP,75,23.4,4.11,40,23.8,4.2,29,30.5,4.6,3.27,20,4,BB%/velo/whiff,whiff/age/xwOBA gap
-Jonah Tong,Mets,24,SP,77,23.4,4.2,42,26.0,3.78,31,25.4,3.82,3.3,14,13,BB%/IP load/xwOBA gap,velo change/starter/whiff
-Isaac Mattson,Pirates,31,RP,84,20.5,4.12,49,20.8,4.2,39,20.5,5.35,3.72,10,7,BB%/velo change/IP load,K%/age/velo
-Paul Blackburn,Yankees,33,RP,106,19.2,4.13,71,19.5,4.2,85,20.5,1.59,3.75,11,10,velo change/BB%/K%,ERA-FIP/K%/velo
-Riley O'Brien,Cardinals,32,RP,97,21.4,4.1,62,21.7,4.2,64,23.2,4.08,3.94,12,9,velo/BB%/IP load,velo change/K%/age
-Noah Cameron,Royals,27,SP,162,20.6,4.2,128,22.9,3.82,177,21.2,4.11,3.92,15,21,starter/velo change/K%,IP load/starter/velo
-Shawn Armstrong,Guardians,36,RP,85,21.4,4.14,50,21.8,4.21,35,22.1,4.58,4.43,8,8,BB%/IP load/K%,velo change/K%/age
-Luis Mey,Reds,26,RP,79,24.3,4.11,44,24.7,4.21,35,30.3,6.23,3.59,16,5,velo/BB%/ERA-FIP,velo change/whiff/xwOBA gap
-Yusei Kikuchi,Angels,36,SP,112,21.6,4.21,77,24.0,3.79,68,22.0,4.92,3.93,26,14,starter/velo/BB%,starter/K%/age
-Sean Burke,White Sox,27,SP,160,23.7,4.21,125,26.4,3.78,172,25.8,3.34,3.62,14,20,starter/velo/BB%,IP load/starter/velo change
-Bennett Sousa,Astros,32,RP,80,22.9,4.14,45,23.3,4.21,30,22.7,6.0,4.93,15,9,BB%/xwOBA gap/whiff,velo change/whiff/xwOBA gap
-Ray Kerr,Braves,32,RP,69,20.3,4.17,34,20.7,4.22,18,16.7,1.47,3.97,7,22,velo/IP load/K%,BB%/ERA-FIP/K%
-Tyler Alexander,Rangers,32,RP,106,18.6,4.16,71,18.9,4.22,73,19.2,3.7,3.1,7,12,velo change/K%/xwOBA gap,velo/K%/BB%
-Victor Mederos,Braves,26,RP,79,20.9,4.13,44,21.3,4.22,34,23.0,3.41,3.07,17,7,velo change/xwOBA gap/IP load,whiff/K%/xwOBA gap
-Tejay Antone,Reds,33,RP,88,22.0,4.15,52,22.4,4.22,55,24.4,3.11,3.75,7,14,IP load/whiff/K%,BB%/ERA-FIP/velo
-Andre Pallante,Cardinals,28,SP,157,16.5,4.22,122,18.4,3.89,162,16.2,3.83,3.74,23,20,starter/velo change/velo,starter/K%/IP load
-David Sandlin,White Sox,26,SP,80,22.5,4.22,45,25.0,3.8,40,24.0,5.58,4.41,20,13,starter/velo/xwOBA gap,starter/BB%/xwOBA gap
-Joe Boyle,Rays,27,SP,75,23.7,4.22,40,26.3,3.79,19,25.9,5.21,2.99,24,9,velo/starter/BB%,velo change/starter/whiff
-Trevor McDonald,Giants,26,SP,97,19.6,4.22,62,21.8,3.86,70,18.4,5.12,4.27,24,15,starter/velo change/K%,starter/K%/BB%
-Yovanny Cruz,Nationals,27,RP,68,21.1,4.14,33,21.5,4.22,16,21.4,5.06,4.91,23,6,velo/BB%/IP load,K%/velo change/xwOBA gap
-Jackson Jobe,Tigers,24,SP,88,22.2,4.22,53,24.6,3.8,46,26.4,3.91,4.16,29,12,starter/velo/velo change,starter/ERA-FIP/xwOBA gap
-Pierce Johnson,Reds,36,RP,90,21.0,4.15,55,21.4,4.22,49,19.9,4.62,4.68,14,9,velo change/velo/IP load,K%/age/xwOBA gap
-Franco Aleman,Guardians,27,RP,71,22.9,4.15,36,23.3,4.22,22,27.2,4.43,4.8,16,9,xwOBA gap/velo/IP load,xwOBA gap/ERA-FIP/velo change
-Trey Yesavage,Blue Jays,23,SP,110,23.3,4.23,75,25.9,3.82,98,24.2,3.69,4.22,23,15,starter/BB%/whiff,starter/velo change/whiff
-Burch Smith,Tigers,37,RP,68,21.1,4.17,34,21.4,4.23,17,27.4,3.18,3.51,10,9,xwOBA gap/IP load/BB%,xwOBA gap/velo/age
-Wandy Peralta,Padres,35,RP,106,17.0,4.16,71,17.3,4.23,77,15.6,3.61,3.99,13,13,velo/velo change/K%,K%/BB%/ERA-FIP
-Shane Baz,Orioles,28,SP,166,21.2,4.23,132,23.6,3.84,180,20.0,4.11,3.62,15,25,starter/velo/K%,velo change/IP load/starter
-Joey Cantillo,Guardians,27,SP,149,24.4,4.23,114,27.1,3.8,159,24.9,3.62,3.98,16,18,starter/BB%/xwOBA gap,IP load/starter/velo change
-Nick Frasso,Rockies,28,RP,71,21.3,4.17,36,21.6,4.23,22,22.2,5.82,4.12,13,10,xwOBA gap/velo/IP load,BB%/K%/xwOBA gap
-Brock Burke,Reds,30,RP,103,21.3,4.15,68,21.6,4.23,74,23.6,2.3,3.76,12,9,BB%/velo/IP load,ERA-FIP/velo change/whiff
-Michael King,Padres,32,SP,160,21.6,4.23,125,24.0,3.84,185,21.0,3.21,4.13,17,21,starter/velo change/BB%,IP load/starter/ERA-FIP
-Dietrich Enns,Orioles,36,RP,73,20.8,4.16,38,21.2,4.23,16,18.6,3.94,3.54,19,5,BB%/velo change/xwOBA gap,K%/velo/xwOBA gap
-Quinn Mathews,Cardinals,26,SP,85,21.5,4.24,50,23.9,3.84,49,21.8,3.83,3.83,24,16,starter/xwOBA gap/BB%,starter/K%/xwOBA gap
-Peyton Gray,Rangers,32,RP,88,22.0,4.19,53,22.4,4.24,56,24.1,3.86,4.12,9,13,xwOBA gap/IP load/K%,BB%/xwOBA gap/ERA-FIP
-Ryan Watson,Angels,29,RP,96,20.5,4.18,61,20.9,4.24,72,21.2,4.0,3.82,6,13,K%/IP load/ERA-FIP,BB%/K%/velo
-Kyle Bradish,Orioles,30,SP,141,22.3,4.24,106,24.8,3.82,155,21.2,4.12,4.36,23,18,starter/velo/BB%,starter/IP load/K%
-Patrick Sandoval,Red Sox,30,SP,95,21.7,4.24,60,24.1,3.83,70,22.7,5.12,3.77,23,13,starter/xwOBA gap/BB%,starter/K%/xwOBA gap
-José Alvarado,Phillies,32,RP,92,23.1,4.16,57,23.5,4.24,58,25.6,5.86,3.82,11,9,velo/BB%/xwOBA gap,velo change/xwOBA gap/age
-Sam Bachman,Angels,27,RP,86,21.1,4.15,51,21.4,4.25,49,22.6,4.81,4.99,31,5,velo/velo change/BB%,whiff/K%/xwOBA gap
-Ryan Walker,Giants,31,RP,82,20.6,4.18,48,20.9,4.25,33,14.8,7.16,5.52,14,8,BB%/velo/K%,K%/velo change/xwOBA gap
-Kendry Rojas,Twins,24,RP,75,22.9,4.15,40,23.3,4.25,30,26.2,3.34,4.01,28,6,BB%/xwOBA gap/velo,ERA-FIP/xwOBA gap/whiff
-Seth Johnson,Athletics,28,RP,78,22.9,4.16,43,23.3,4.25,34,25.3,5.88,4.61,26,6,velo/xwOBA gap/BB%,xwOBA gap/whiff/age
-Matthew Boyd,Cubs,36,SP,141,19.2,4.25,106,21.4,3.89,127,18.5,3.91,4.21,13,24,starter/K%/ERA-FIP,starter/K%/IP load
-Kenley Jansen,Tigers,39,RP,88,23.8,4.18,53,24.2,4.25,45,28.3,3.2,4.46,6,8,BB%/IP load/whiff,ERA-FIP/age/velo change
-Seranthony Domínguez,Mariners,32,RP,97,24.0,4.17,62,24.4,4.25,62,25.0,3.63,4.54,15,9,velo/BB%/whiff,ERA-FIP/velo change/whiff
-Will Dion,Nationals,27,RP,85,23.8,4.2,50,24.2,4.26,50,27.4,3.62,4.07,8,12,xwOBA gap/IP load/BB%,velo/ERA-FIP/xwOBA gap
-Drew Rom,Athletics,27,RP,69,20.8,4.2,34,21.2,4.26,18,20.5,5.6,3.1,8,8,IP load/ERA-FIP/K%,K%/velo/velo change
-Keaton Winn,Giants,29,RP,82,19.5,4.19,48,19.9,4.26,43,18.8,3.35,3.87,13,10,velo/velo change/BB%,K%/ERA-FIP/age
-Mark Manfredi,Rockies,27,RP,69,21.1,4.18,34,21.4,4.26,18,21.3,3.06,3.55,10,8,BB%/IP load/velo,K%/ERA-FIP/velo change
-Jefry Yan,Mets,30,RP,70,22.7,4.18,35,23.0,4.27,20,27.1,4.87,4.82,28,5,BB%/velo/xwOBA gap,whiff/xwOBA gap/velo change
-Ryne Nelson,Diamondbacks,29,SP,119,19.3,4.27,84,21.4,3.88,87,17.6,4.95,5.26,19,16,starter/velo change/velo,BB%/K%/starter
-Sandy Alcantara,Marlins,31,SP,184,17.4,4.27,150,19.4,3.92,214,17.1,3.87,4.08,18,24,starter/velo/velo change,IP load/starter/K%
-Jovani Morán,Red Sox,30,RP,93,23.6,4.19,58,23.9,4.27,66,26.8,3.15,4.26,13,8,velo change/BB%/whiff,ERA-FIP/whiff/velo
-Peter Lambert,Astros,30,SP,138,21.5,4.27,103,23.9,3.88,156,23.2,3.82,3.91,19,20,starter/xwOBA gap/BB%,starter/IP load/K%
-Braydon Fisher,Blue Jays,26,RP,103,23.9,4.19,68,24.3,4.27,76,23.9,3.21,4.38,9,10,BB%/velo/whiff,velo change/ERA-FIP/whiff
-Nick Mears,Royals,30,RP,75,21.0,4.2,40,21.3,4.27,19,18.1,5.12,4.6,11,8,BB%/velo/IP load,velo change/K%/age
-Clay Holmes,Cubs,34,SP,127,18.4,4.27,92,20.4,3.94,101,18.6,3.29,3.63,17,18,starter/BB%/K%,starter/K%/velo change
-Drew Anderson,Tigers,33,RP,114,22.7,4.21,79,23.1,4.28,108,25.0,3.67,4.28,13,13,velo/xwOBA gap/BB%,ERA-FIP/IP load/xwOBA gap
-José Fermin,Angels,25,RP,90,23.8,4.2,55,24.2,4.28,54,26.1,3.86,3.86,12,9,velo/BB%/whiff,velo change/whiff/xwOBA gap
-Chris Murphy,White Sox,29,RP,80,21.1,4.18,45,21.4,4.28,34,23.3,4.81,4.35,25,6,velo change/velo/BB%,whiff/xwOBA gap/K%
-Blas Castaño,Rockies,28,RP,74,19.7,4.21,39,20.0,4.28,27,18.9,3.62,4.67,13,7,velo change/IP load/K%,K%/ERA-FIP/BB%
-Cam Booser,Rays,35,RP,84,23.2,4.24,49,23.6,4.29,41,29.6,1.98,2.93,4,19,IP load/whiff/age,BB%/velo change/ERA-FIP
-Roki Sasaki,Dodgers,25,SP,125,22.1,4.29,90,24.5,3.85,122,23.6,4.49,4.73,40,12,velo change/velo/starter,starter/IP load/whiff
-Mick Abel,Twins,25,SP,74,22.5,4.3,39,25.0,3.89,20,24.7,3.98,2.76,17,12,starter/velo/BB%,velo change/starter/whiff
-Brayan Bello,Red Sox,28,RP,135,18.4,4.23,100,18.7,4.3,116,18.3,4.33,3.97,11,16,K%/velo/velo change,K%/BB%/IP load
-Freddy Peralta,Rays,31,SP,162,23.0,4.3,127,25.5,3.87,169,21.4,4.42,4.28,19,23,starter/velo/xwOBA gap,starter/IP load/velo change
-Raymond Burgos,Red Sox,28,RP,71,20.5,4.26,36,20.8,4.3,21,19.5,4.22,3.57,3,19,IP load/K%/ERA-FIP,BB%/velo/K%
-Kody Funderburk,Twins,30,RP,90,20.6,4.21,55,21.0,4.3,51,22.1,3.71,3.65,10,8,BB%/IP load/xwOBA gap,K%/velo/velo change
-Nick Martinez,Rays,36,SP,167,16.0,4.3,132,17.8,3.97,180,15.1,3.1,3.96,10,35,starter/K%/velo change,BB%/IP load/starter
-Robert Stock,Mets,37,SP,75,20.0,4.3,40,22.2,3.91,30,19.7,5.93,3.92,35,8,velo change/starter/BB%,starter/K%/age
-Michael Wacha,Royals,35,SP,178,18.2,4.3,143,20.2,3.94,201,19.5,3.32,4.38,13,27,starter/velo change/K%,IP load/starter/BB%
-Tyler Davis,White Sox,28,RP,76,20.8,4.22,41,21.2,4.3,32,21.1,3.66,4.13,12,7,velo/BB%/IP load,K%/ERA-FIP/velo change
-Luinder Avila,Royals,25,SP,96,20.9,4.31,61,23.2,3.91,70,19.7,5.53,4.54,31,8,BB%/velo/velo change,K%/starter/xwOBA gap
-Foster Griffin,Guardians,31,SP,146,21.0,4.31,111,23.4,3.92,173,21.9,3.6,3.96,9,27,starter/K%/age,starter/IP load/BB%
-Gerardo Carrillo,Diamondbacks,28,RP,69,22.3,4.21,34,22.7,4.31,17,25.9,4.15,3.62,24,4,BB%/xwOBA gap/velo,whiff/xwOBA gap/velo change
-Cole Winn,Rangers,27,RP,88,21.3,4.25,53,21.6,4.31,48,22.8,5.62,4.02,6,13,IP load/ERA-FIP/velo,velo change/BB%/K%
-Bryce Miller,Mariners,28,SP,128,22.2,4.31,93,24.6,3.87,119,24.5,4.17,4.41,22,16,starter/velo/velo change,starter/IP load/BB%
-Pete Fairbanks,Marlins,33,RP,87,23.8,4.25,52,24.2,4.31,41,31.1,6.31,4.6,8,8,velo/BB%/IP load,velo change/whiff/age
-Brady Basso,Athletics,29,RP,83,17.7,4.27,48,18.0,4.32,43,15.5,6.07,3.63,13,15,xwOBA gap/K%/ERA-FIP,BB%/K%/xwOBA gap
-Matthew Liberatore,Cardinals,27,SP,153,20.9,4.32,118,23.2,3.9,155,22.8,5.23,4.62,21,17,starter/velo change/velo,starter/IP load/K%
-Brooks Raley,Phillies,39,RP,89,21.9,4.26,54,22.3,4.32,53,22.8,3.25,3.95,3,15,IP load/BB%/K%,velo change/velo/ERA-FIP
-Steven Cruz,Royals,28,RP,94,22.5,4.27,59,22.9,4.32,59,26.4,4.3,5.16,14,11,velo/xwOBA gap/velo change,ERA-FIP/xwOBA gap/whiff
-Cole Wilcox,Mariners,27,RP,74,21.2,4.23,39,21.5,4.32,27,22.8,4.0,4.1,16,6,velo/BB%/IP load,whiff/K%/ERA-FIP
-Hayden Wesneski,Astros,29,SP,94,20.3,4.32,59,22.5,3.94,61,18.7,3.25,3.53,16,19,starter/K%/IP load,starter/K%/velo change
-Blake Weiman,Angels,31,RP,69,20.6,4.29,34,21.0,4.33,18,20.3,2.55,4.01,7,20,xwOBA gap/IP load/K%,BB%/ERA-FIP/velo
-Connor Seabold,Royals,31,RP,73,19.4,4.25,38,19.8,4.33,24,17.4,5.25,4.27,17,7,velo change/xwOBA gap/IP load,K%/xwOBA gap/velo
-Gabriel Hughes,Rockies,25,SP,92,20.4,4.33,57,22.7,3.95,64,19.8,6.33,4.04,22,14,starter/xwOBA gap/ERA-FIP,starter/K%/xwOBA gap
-Orlando Ribalta,Nationals,29,RP,84,21.2,4.24,49,21.6,4.33,43,23.6,3.77,3.91,17,8,velo/velo change/BB%,xwOBA gap/ERA-FIP/whiff
-Luke Murphy,Angels,27,RP,70,21.4,4.26,35,21.7,4.34,20,22.5,6.75,4.2,16,6,xwOBA gap/BB%/IP load,xwOBA gap/K%/velo change
-Tatsuya Imai,Astros,29,SP,98,25.4,4.34,63,28.2,3.88,77,28.7,4.93,4.25,23,8,BB%/velo/starter,whiff/starter/velo change
-Tyler Samaniego,Red Sox,28,RP,70,20.3,4.26,35,20.6,4.34,20,18.9,2.66,3.54,8,12,IP load/K%/BB%,K%/ERA-FIP/velo
-Luis Severino,Athletics,33,SP,108,19.3,4.34,73,21.4,3.96,63,24.0,4.16,4.47,29,10,starter/velo/velo change,starter/ERA-FIP/age
-Cionel Pérez,Mets,31,RP,85,20.1,4.24,50,20.4,4.34,45,22.2,4.76,4.42,18,7,velo/velo change/xwOBA gap,K%/xwOBA gap/age
-Brennan Bernardino,Rockies,35,RP,97,18.8,4.27,62,19.2,4.34,64,18.4,2.81,3.52,4,19,K%/IP load/age,BB%/K%/velo
-Stephen Kolek,Royals,30,SP,98,17.0,4.34,63,18.9,4.0,54,15.2,4.5,4.54,17,21,starter/K%/velo change,BB%/starter/K%
-Brandon Eisert,Pirates,29,RP,89,22.6,4.29,54,23.0,4.34,44,25.9,5.52,3.67,10,11,xwOBA gap/velo change/whiff,velo/BB%/whiff
-Hunter Dobbins,Cardinals,27,SP,93,20.5,4.34,58,22.8,3.95,54,22.5,3.67,4.3,17,14,starter/velo/BB%,velo change/starter/ERA-FIP
-Keider Montero,Tigers,26,SP,147,18.1,4.34,112,20.1,3.97,155,17.1,3.48,3.98,15,21,starter/velo change/K%,BB%/IP load/K%
-Craig Kimbrel,Royals,39,RP,84,22.3,4.26,49,22.7,4.35,46,20.4,4.5,4.12,11,9,BB%/IP load/K%,K%/age/xwOBA gap
-Troy Melton,Tigers,26,SP,122,20.1,4.35,87,22.4,3.98,114,20.0,2.76,4.09,15,24,starter/velo/K%,starter/velo change/ERA-FIP
-Brad Lord,Nationals,27,RP,115,20.2,4.29,80,20.5,4.35,83,21.6,3.78,4.29,9,11,velo/BB%/K%,K%/ERA-FIP/velo change
-Casey Mize,Padres,30,SP,141,19.7,4.35,106,21.9,3.96,131,20.0,4.32,4.14,15,27,starter/xwOBA gap/velo,velo change/starter/BB%
-Riley Cornelio,Nationals,27,RP,78,22.5,4.26,43,22.9,4.36,37,25.0,3.68,4.0,21,5,BB%/whiff/velo,whiff/ERA-FIP/velo change
-Cade Gibson,Marlins,29,RP,91,19.3,4.28,56,19.7,4.36,50,19.9,5.36,3.99,10,9,velo change/xwOBA gap/BB%,K%/velo/xwOBA gap
-Tyler Zuber,Marlins,32,RP,81,21.9,4.31,46,22.3,4.36,40,24.0,5.67,5.24,17,10,xwOBA gap/velo change/velo,BB%/xwOBA gap/age
-Reynaldo López,Braves,33,SP,100,21.2,4.36,65,23.6,3.96,79,21.1,4.54,4.39,10,16,velo/BB%/K%,velo change/K%/age
-Dennis Santana,Diamondbacks,31,RP,95,20.1,4.3,60,20.4,4.36,57,19.6,5.56,5.15,8,12,BB%/K%/IP load,velo change/K%/whiff
-Alimber Santa,Astros,24,RP,68,19.8,4.3,33,20.2,4.37,15,15.3,1.17,3.95,7,11,K%/IP load/BB%,ERA-FIP/K%/velo change
-Tyler Rogers,Blue Jays,36,RP,103,15.6,4.33,68,15.9,4.37,71,13.6,1.77,3.35,2,21,K%/IP load/age,velo/K%/ERA-FIP
-Antwone Kelly,Pirates,23,RP,69,20.0,4.3,34,20.3,4.37,19,17.3,4.82,5.83,18,9,velo/xwOBA gap/IP load,K%/ERA-FIP/xwOBA gap
-Brycen Mautz,Cardinals,25,RP,68,22.2,4.29,33,22.6,4.37,15,25.3,5.87,4.86,21,6,BB%/xwOBA gap/whiff,whiff/xwOBA gap/velo change
-Brent Suter,Braves,37,RP,112,18.8,4.33,77,19.1,4.37,91,20.7,3.36,3.53,5,16,velo change/K%/xwOBA gap,velo/BB%/K%
-Brenan Hanifee,Tigers,29,RP,77,16.7,4.33,42,16.9,4.38,21,10.8,5.06,6.33,10,14,K%/velo/IP load,K%/ERA-FIP/BB%
-Lucas Erceg,Royals,32,RP,90,18.5,4.29,55,18.8,4.38,48,14.9,5.59,5.4,19,8,velo/BB%/K%,K%/velo change/xwOBA gap
-Jason Foley,Giants,31,RP,73,17.6,4.31,38,17.9,4.38,26,12.8,4.15,4.22,11,10,velo/K%/IP load,K%/velo change/age
-Lake Bachar,Pirates,32,RP,110,23.3,4.32,75,23.7,4.39,87,26.0,3.43,4.32,10,13,velo/BB%/whiff,velo change/ERA-FIP/whiff
-Jake Bird,Nationals,31,RP,85,21.8,4.31,50,22.2,4.39,39,23.8,5.35,4.39,12,11,xwOBA gap/velo/IP load,BB%/xwOBA gap/whiff
-Chris Bassitt,Orioles,38,SP,128,19.0,4.39,93,21.2,4.02,102,16.1,4.41,4.31,18,18,starter/velo change/K%,K%/starter/velo
-Ryan Thompson,Diamondbacks,35,RP,84,17.9,4.34,50,18.2,4.39,41,15.6,4.43,3.81,6,16,K%/xwOBA gap/IP load,K%/BB%/velo
-Travis Adams,Twins,27,RP,93,22.1,4.32,58,22.5,4.39,59,25.1,4.58,4.03,10,9,BB%/IP load/xwOBA gap,velo change/whiff/xwOBA gap
-Chase Dollander,Rockies,25,RP,92,20.8,4.31,57,21.1,4.39,44,24.9,3.89,4.17,24,8,velo/velo change/xwOBA gap,ERA-FIP/xwOBA gap/age
-Tristan Beck,Giants,31,RP,75,17.5,4.33,40,17.8,4.4,19,10.8,5.21,4.47,9,13,K%/velo/IP load,K%/BB%/age
-Craig Yoho,Guardians,27,RP,80,22.1,4.31,45,22.5,4.4,38,25.0,4.93,4.64,15,7,velo change/BB%/IP load,whiff/xwOBA gap/velo
-Keegan Akin,Orioles,32,RP,79,20.7,4.33,44,21.1,4.4,25,14.9,5.68,4.36,12,12,K%/IP load/xwOBA gap,K%/BB%/xwOBA gap
-Josh Ekness,Marlins,25,RP,75,19.7,4.31,40,20.0,4.4,31,17.9,3.23,4.53,18,6,velo/BB%/IP load,K%/ERA-FIP/velo change
-Trevor Richards,White Sox,34,RP,102,20.1,4.34,67,20.5,4.4,83,21.2,3.69,4.2,6,13,velo change/K%/IP load,BB%/K%/velo
-Adam Macko,Rangers,26,RP,76,21.3,4.33,40,21.6,4.4,31,22.1,5.23,4.87,14,10,xwOBA gap/velo/IP load,K%/whiff/xwOBA gap
-Andrew Painter,Phillies,24,SP,123,20.9,4.4,88,23.2,3.98,127,20.8,5.4,4.67,26,17,starter/velo/xwOBA gap,starter/IP load/K%
-Tanner Banks,Phillies,35,RP,85,20.9,4.35,50,21.2,4.4,36,21.6,6.19,5.19,8,12,xwOBA gap/IP load/ERA-FIP,velo change/K%/velo
-Tyler Ferguson,Cubs,33,RP,75,22.2,4.31,40,22.6,4.4,19,26.9,5.3,6.15,8,12,velo change/IP load/velo,BB%/ERA-FIP/age
-Bryan King,Astros,30,RP,97,20.5,4.34,62,20.8,4.4,61,18.3,5.19,4.78,9,12,xwOBA gap/K%/IP load,K%/velo/xwOBA gap
-Tim Herrin,Guardians,30,RP,93,21.7,4.3,58,22.0,4.4,57,22.5,3.02,4.09,12,10,BB%/velo/whiff,ERA-FIP/whiff/K%
-A.J. Minter,Twins,33,RP,84,21.7,4.37,49,22.1,4.41,46,22.0,2.56,4.46,3,23,IP load/K%/age,BB%/velo change/ERA-FIP
-Phil Maton,Cubs,34,RP,80,23.5,4.33,45,23.9,4.41,28,22.8,6.18,5.49,7,10,BB%/IP load/whiff,velo change/velo/whiff
-Nate Pearson,Royals,30,RP,84,19.8,4.31,50,20.2,4.41,46,20.5,4.11,3.97,17,7,velo/BB%/IP load,K%/velo change/age
-Jayden Murray,Cubs,30,RP,69,19.6,4.33,34,19.9,4.41,16,17.7,9.37,5.43,18,7,xwOBA gap/velo/BB%,K%/velo change/xwOBA gap
-Yerry De los Santos,Yankees,29,RP,75,19.0,4.34,40,19.3,4.41,22,18.1,2.05,5.01,7,13,velo/IP load/K%,ERA-FIP/K%/velo change
-Eric Orze,Twins,29,RP,85,19.9,4.33,50,20.3,4.42,41,19.0,5.66,3.34,10,9,BB%/xwOBA gap/ERA-FIP,velo change/K%/xwOBA gap
-Beau Brieske,Tigers,29,RP,75,20.9,4.35,40,21.2,4.42,25,23.5,4.97,4.6,11,11,velo/xwOBA gap/IP load,BB%/xwOBA gap/velo change
-Brandan Bidois,Pirates,26,RP,68,22.1,4.34,33,22.5,4.42,16,25.0,6.32,7.18,29,7,BB%/velo/xwOBA gap,whiff/ERA-FIP/xwOBA gap
-Ryne Stanek,Cardinals,35,RP,97,21.9,4.33,62,22.3,4.42,63,24.3,4.02,4.52,15,9,velo/BB%/whiff,velo change/whiff/ERA-FIP
-Gus Varland,Nationals,30,RP,76,20.6,4.35,42,20.9,4.42,33,20.6,6.55,5.28,13,9,velo/xwOBA gap/IP load,K%/xwOBA gap/velo change
-Luis Castillo,White Sox,34,SP,143,19.8,4.42,108,22.0,4.01,131,18.9,5.85,5.04,20,18,starter/velo/velo change,starter/K%/IP load
-Enyel De Los Santos,Astros,31,RP,102,20.9,4.37,67,21.2,4.42,71,22.3,4.79,4.11,9,16,velo/xwOBA gap/whiff,velo change/BB%/K%
-Mason Adams,Rockies,27,SP,74,22.7,4.42,40,25.2,3.99,29,25.0,4.03,5.0,21,15,starter/xwOBA gap/IP load,starter/ERA-FIP/xwOBA gap
-Chase Shugart,Phillies,30,RP,91,21.5,4.36,56,21.9,4.43,54,26.5,4.02,4.66,9,9,velo change/IP load/BB%,ERA-FIP/age/velo
-Adrian Houser,Giants,34,SP,127,16.5,4.43,92,18.4,4.08,110,16.0,4.02,4.55,15,17,velo change/velo/K%,K%/BB%/starter
-JT Brubaker,Giants,33,RP,93,17.5,4.34,58,17.8,4.43,60,15.6,3.58,4.28,8,11,K%/BB%/velo change,K%/ERA-FIP/age
-Beck Way,Royals,27,RP,72,20.6,4.36,37,20.9,4.43,23,20.0,3.86,4.94,12,11,IP load/xwOBA gap/BB%,ERA-FIP/K%/velo change
-Luis García,Twins,40,RP,73,18.4,4.36,38,18.7,4.43,15,8.1,9.0,5.43,11,14,velo/K%/ERA-FIP,K%/velo change/age
-Zack Kelly,Red Sox,32,RP,72,21.1,4.36,37,21.4,4.44,16,19.7,3.31,3.65,7,12,IP load/BB%/K%,velo change/K%/ERA-FIP
-Jose Cuas,Royals,33,RP,72,21.2,4.35,37,21.5,4.44,23,23.1,2.31,2.89,9,7,BB%/IP load/whiff,velo/ERA-FIP/whiff
-Alan Rangel,Phillies,29,RP,74,21.2,4.37,39,21.6,4.45,26,23.6,5.88,4.6,19,9,xwOBA gap/BB%/IP load,xwOBA gap/velo/K%
-José Suarez,Athletics,29,RP,93,20.9,4.37,58,21.3,4.45,61,22.0,5.87,3.85,10,11,xwOBA gap/BB%/ERA-FIP,velo change/K%/xwOBA gap
-Tyler Schweitzer,White Sox,26,RP,79,16.9,4.38,44,17.2,4.45,37,11.7,3.13,4.14,7,14,K%/IP load/velo,K%/ERA-FIP/BB%
-Grayson Rodriguez,Angels,27,SP,109,20.9,4.45,74,23.3,4.04,99,19.1,6.02,5.01,29,15,starter/velo/BB%,starter/K%/velo change
-Peyton Pallette,Guardians,26,RP,70,21.5,4.36,35,21.8,4.45,21,22.7,5.23,4.99,16,5,BB%/velo/IP load,whiff/K%/velo change
-Joe Mantiply,Blue Jays,36,RP,74,19.3,4.4,40,19.7,4.45,27,19.8,3.0,3.58,4,18,IP load/xwOBA gap/K%,BB%/velo/K%
-Albert Suárez,Orioles,37,RP,93,18.0,4.39,58,18.3,4.45,63,17.6,3.86,4.24,7,15,K%/IP load/xwOBA gap,K%/BB%/velo
-Tobias Myers,Mets,28,RP,92,19.1,4.41,57,19.4,4.46,54,17.8,5.53,4.65,7,14,K%/IP load/ERA-FIP,K%/BB%/velo change
-Paxton Schultz,Nationals,29,RP,79,21.2,4.39,44,21.6,4.46,32,20.9,6.4,4.34,8,12,xwOBA gap/IP load/ERA-FIP,velo change/K%/velo
-Ryan Gusto,Marlins,28,SP,114,19.9,4.46,79,22.1,4.05,88,18.9,4.09,4.17,15,19,starter/K%/xwOBA gap,starter/K%/BB%
-Matt Wilkinson,Giants,24,SP,74,20.4,4.46,39,22.6,4.07,28,18.2,3.58,4.55,9,22,starter/IP load/xwOBA gap,BB%/K%/velo
-Paul Sewald,Blue Jays,37,RP,89,22.0,4.42,54,22.4,4.46,53,24.2,4.72,5.24,7,13,velo change/IP load/xwOBA gap,BB%/velo/ERA-FIP
-Kyle Backhus,Phillies,29,RP,72,20.3,4.4,38,20.7,4.47,20,21.3,4.95,4.25,7,13,xwOBA gap/IP load/K%,BB%/velo/K%
-George Klassen,Angels,25,SP,74,20.6,4.47,38,22.9,4.06,27,19.2,3.67,4.73,35,9,BB%/starter/velo,starter/K%/ERA-FIP
-Grant Anderson,Brewers,30,RP,96,21.7,4.41,62,22.0,4.47,59,22.1,3.36,4.32,10,12,xwOBA gap/BB%/IP load,ERA-FIP/K%/whiff
-Brandon Young,Orioles,28,SP,144,19.5,4.47,109,21.6,4.05,157,19.9,3.56,4.47,30,16,velo change/starter/xwOBA gap,starter/IP load/K%
-AJ Smith-Shawver,Braves,24,SP,80,20.8,4.47,45,23.1,4.06,31,18.8,6.61,6.0,20,10,velo/BB%/IP load,K%/starter/velo change
-Eduardo Rodriguez,Diamondbacks,34,SP,170,18.4,4.48,135,20.5,4.1,190,18.1,2.89,3.89,13,27,starter/K%/velo change,IP load/starter/K%
-Jack Leiter,Rangers,27,SP,115,22.1,4.48,80,24.6,4.05,80,23.4,5.29,4.76,21,16,starter/velo/BB%,velo change/starter/K%
-John Schreiber,Yankees,33,RP,97,18.8,4.41,62,19.2,4.48,60,16.3,3.28,4.62,9,11,BB%/K%/velo change,K%/ERA-FIP/velo
-Yoendrys Gómez,Twins,27,RP,100,20.8,4.39,65,21.1,4.48,67,21.9,4.3,4.4,15,6,velo change/BB%/velo,K%/ERA-FIP/age
-Matt Strahm,Royals,35,RP,84,22.2,4.42,49,22.6,4.48,36,18.6,7.32,7.14,8,13,xwOBA gap/IP load/K%,K%/velo change/velo
-Tyler Holton,Tigers,31,RP,104,18.9,4.44,69,19.2,4.49,72,18.3,2.75,4.06,4,21,K%/IP load/age,BB%/K%/velo change
-Carlos Vargas,Mariners,27,RP,77,18.7,4.43,42,19.0,4.49,19,21.0,4.74,3.94,7,16,velo/xwOBA gap/IP load,velo change/BB%/K%
-Julian Garcia,Reds,32,RP,83,21.4,4.42,48,21.8,4.49,46,22.9,3.13,4.6,10,11,BB%/xwOBA gap/IP load,ERA-FIP/velo/K%
-Khristian Curtis,Pirates,25,RP,70,19.2,4.4,36,19.6,4.49,21,14.9,4.71,4.34,13,7,BB%/K%/IP load,K%/velo change/xwOBA gap
-Elmer Rodríguez,Yankees,23,SP,73,19.7,4.49,38,21.9,4.11,27,16.8,5.4,4.86,33,11,starter/BB%/velo,starter/K%/whiff
-Hoby Milner,Mariners,36,RP,88,18.0,4.44,53,18.3,4.49,42,14.1,3.64,4.39,3,21,K%/IP load/age,BB%/K%/velo
-Shota Imanaga,Cubs,33,SP,162,22.0,4.49,127,24.5,4.04,174,24.6,3.77,4.47,13,27,starter/velo change/whiff,BB%/IP load/starter
-Cody Laweryson,Twins,29,RP,69,21.7,4.42,34,22.0,4.49,17,23.1,4.86,5.08,5,11,IP load/BB%/K%,velo change/velo/K%
-Zac Thornton,Mets,25,SP,102,19.6,4.49,67,21.8,4.1,84,18.7,3.42,4.51,10,25,starter/K%/IP load,BB%/starter/K%
-Zebby Matthews,Twins,27,SP,133,21.9,4.49,98,24.4,4.04,130,21.3,4.9,4.7,16,24,starter/velo/xwOBA gap,starter/velo change/BB%
-Mitch Farris,Angels,26,RP,92,22.4,4.42,57,22.8,4.49,60,24.4,4.05,4.67,10,9,BB%/velo change/xwOBA gap,velo/ERA-FIP/whiff
-Kumar Rocker,Rangers,27,SP,140,20.8,4.5,105,23.1,4.08,148,21.4,4.38,4.31,18,19,starter/BB%/xwOBA gap,starter/IP load/K%
-Jack Perkins,Athletics,27,RP,124,23.7,4.43,89,24.0,4.5,121,25.9,6.1,4.77,16,14,xwOBA gap/velo/BB%,velo change/IP load/xwOBA gap
-Justin Bruihl,Cardinals,30,RP,100,17.6,4.42,65,17.9,4.5,78,15.3,3.59,3.95,6,14,K%/velo change/IP load,K%/velo/ERA-FIP
-Randy Vásquez,Padres,28,SP,144,15.1,4.5,109,16.8,4.16,141,14.8,3.9,4.24,14,17,velo change/starter/K%,K%/BB%/IP load
-Hunter Bigge,Rays,29,RP,71,20.3,4.41,36,20.6,4.5,19,16.5,6.98,4.5,18,5,BB%/velo/K%,K%/velo change/whiff
-Casey Legumina,Rays,30,RP,101,19.6,4.44,66,19.9,4.5,72,18.0,3.77,3.96,6,20,xwOBA gap/K%/IP load,velo change/BB%/K%
-Ben Peoples,Rangers,26,RP,68,19.5,4.42,33,19.8,4.5,16,14.7,2.76,5.92,17,11,velo/xwOBA gap/BB%,ERA-FIP/K%/xwOBA gap
-Kyle Finnegan,Tigers,35,RP,96,19.2,4.42,61,19.5,4.5,61,17.4,4.3,5.42,15,9,velo/BB%/K%,K%/ERA-FIP/age
-Edward Cabrera,Cubs,29,SP,114,22.4,4.51,79,24.9,4.06,80,20.3,5.96,5.35,25,14,velo/starter/BB%,starter/K%/velo change
-Ryan Rolison,Cubs,29,RP,96,18.9,4.43,61,19.2,4.51,63,21.5,3.14,3.93,17,7,velo change/BB%/xwOBA gap,ERA-FIP/K%/xwOBA gap
-Jack Ralston,Marlins,29,RP,69,21.9,4.44,34,22.2,4.51,17,24.7,5.71,6.39,12,8,xwOBA gap/BB%/IP load,ERA-FIP/xwOBA gap/velo change
-Reiver Sanmartin,Giants,31,RP,71,19.7,4.45,36,20.0,4.51,21,17.2,4.22,4.41,7,15,xwOBA gap/IP load/K%,velo change/K%/BB%
-Drey Jameson,Diamondbacks,29,RP,70,18.6,4.42,35,18.9,4.51,19,15.1,5.12,4.13,13,9,velo/BB%/K%,K%/velo change/whiff
-Cesar Perdomo,Giants,25,SP,72,18.8,4.51,37,20.9,4.13,25,13.5,3.65,4.92,17,20,starter/K%/xwOBA gap,K%/BB%/starter
-Cooper Criswell,Mariners,30,RP,82,17.6,4.44,47,17.9,4.51,41,18.0,3.32,3.79,8,10,velo change/xwOBA gap/K%,velo/K%/ERA-FIP
-Andrew Sears,Tigers,24,SP,70,19.9,4.51,34,22.1,4.11,19,16.3,7.11,5.47,29,13,xwOBA gap/K%/IP load,K%/xwOBA gap/velo change
-Davis Martin,White Sox,30,SP,147,18.6,4.51,112,20.6,4.15,146,19.8,3.95,3.83,11,25,starter/K%/ERA-FIP,starter/velo change/IP load
-Trent Thornton,Cubs,33,RP,88,18.6,4.44,53,18.9,4.51,48,15.8,3.35,5.21,10,12,velo change/K%/IP load,K%/ERA-FIP/age
-Justin Topa,Yankees,36,RP,77,17.7,4.43,42,18.0,4.51,22,13.9,6.95,6.01,9,9,BB%/K%/IP load,K%/velo change/age
-Connor Phillips,Reds,26,RP,78,22.2,4.39,42,22.6,4.51,30,20.0,5.4,5.87,26,3,BB%/velo/IP load,K%/whiff/ERA-FIP
-Robby Ahlstrom,Rangers,28,RP,78,20.6,4.45,44,21.0,4.52,37,20.7,6.08,5.18,13,10,xwOBA gap/velo/IP load,K%/xwOBA gap/velo change
-Michael McGreevy,Cardinals,26,SP,154,16.7,4.52,119,18.6,4.17,169,16.4,3.95,4.23,8,30,starter/K%/age,velo change/starter/IP load
-Zak Kent,Nationals,29,RP,70,19.5,4.44,35,19.9,4.52,16,15.6,5.51,5.49,13,10,xwOBA gap/K%/BB%,K%/xwOBA gap/velo
-Spencer Strider,Braves,28,SP,92,23.9,4.53,57,26.5,4.06,39,27.9,5.31,5.36,32,12,starter/BB%/velo,starter/velo change/whiff
-Robert Gasser,Brewers,28,SP,115,21.0,4.53,80,23.4,4.14,109,22.2,3.87,4.23,10,24,starter/K%/age,velo change/starter/BB%
-Sam Moll,Reds,35,RP,90,21.2,4.44,55,21.5,4.53,56,21.8,4.79,4.18,9,9,BB%/xwOBA gap/IP load,K%/velo/age
-Anthony Banda,Twins,33,RP,84,20.8,4.46,49,21.1,4.54,34,21.2,4.46,4.32,9,12,velo/IP load/BB%,velo change/K%/whiff
-Hayden Juenger,Athletics,26,RP,68,17.2,4.46,33,17.5,4.54,16,7.4,9.0,4.04,13,7,K%/ERA-FIP/xwOBA gap,K%/xwOBA gap/velo change
-Geoff Hartlieb,Athletics,33,RP,74,19.3,4.44,39,19.6,4.54,28,17.7,4.82,3.6,14,10,xwOBA gap/BB%/IP load,K%/velo change/xwOBA gap
-Jordan Leasure,White Sox,28,RP,76,23.7,4.46,41,24.1,4.54,19,23.1,6.27,6.64,14,10,velo/BB%/IP load,velo change/whiff/ERA-FIP
-Jordan Montgomery,Rangers,34,RP,73,17.8,4.49,38,18.1,4.55,26,19.2,4.15,3.87,7,15,IP load/K%/xwOBA gap,BB%/K%/velo
-Tyler Phillips,Marlins,29,SP,131,18.2,4.55,96,20.3,4.17,127,18.8,3.34,4.65,17,15,velo/BB%/velo change,K%/ERA-FIP/IP load
-Jonathan Hernández,Dodgers,30,RP,73,20.2,4.46,38,20.5,4.55,25,20.2,5.68,4.95,15,7,velo/BB%/IP load,K%/velo change/age
-Scott Blewett,Athletics,31,RP,83,19.6,4.49,48,19.9,4.55,37,21.2,3.13,3.56,7,16,xwOBA gap/IP load/K%,velo change/BB%/K%
-Kodai Senga,Mets,34,RP,102,22.4,4.44,67,22.7,4.55,61,26.5,7.34,5.82,29,4,velo change/BB%/xwOBA gap,whiff/age/xwOBA gap
-Cody Bolton,Astros,29,RP,70,21.1,4.46,35,21.4,4.55,20,23.2,5.4,5.1,15,6,BB%/IP load/ERA-FIP,K%/velo change/velo
-Kai-Wei Teng,Astros,28,RP,100,21.8,4.45,65,22.1,4.55,74,22.2,4.76,4.76,14,12,BB%/xwOBA gap/velo change,K%/xwOBA gap/velo
-Noah Schultz,White Sox,23,SP,97,20.9,4.55,62,23.2,4.15,74,20.7,5.57,4.84,14,13,starter/BB%/K%,starter/K%/velo change
-Jackson Kent,Nationals,24,SP,78,19.7,4.55,43,21.9,4.16,36,17.6,5.94,4.23,27,8,BB%/starter/K%,starter/K%/velo change
-Cody Bradford,Rangers,29,SP,82,17.5,4.56,47,19.4,4.19,44,11.4,4.3,4.62,10,25,starter/K%/IP load,K%/BB%/velo
-Mason Englert,Rays,27,RP,84,21.1,4.52,49,21.4,4.56,39,21.2,5.95,6.23,6,19,IP load/K%/xwOBA gap,BB%/velo change/velo
-Dean Kremer,Twins,31,SP,122,20.6,4.56,87,22.9,4.14,90,23.6,4.68,4.78,14,21,starter/IP load/K%,starter/velo change/BB%
-Caleb Ferguson,Cardinals,30,RP,83,20.2,4.48,48,20.5,4.56,33,20.7,5.18,4.92,7,10,BB%/IP load/xwOBA gap,velo change/K%/velo
-J.T. Ginn,Athletics,28,SP,138,21.5,4.57,103,23.9,4.15,138,20.9,3.71,4.38,16,21,starter/BB%/xwOBA gap,starter/IP load/velo change
-Emerson Hancock,Mariners,28,SP,138,19.7,4.57,103,21.9,4.18,139,22.3,3.57,4.0,11,28,starter/velo/K%,BB%/velo change/starter
-Justin Sterner,Athletics,30,RP,88,22.0,4.51,53,22.3,4.57,43,21.7,6.12,5.49,10,13,xwOBA gap/whiff/IP load,BB%/velo/whiff
-Tanner Bibee,Guardians,28,SP,172,20.4,4.57,137,22.7,4.17,188,19.0,4.36,4.52,11,30,starter/K%/xwOBA gap,IP load/starter/velo change
-Cade Povich,Orioles,27,SP,90,21.2,4.57,55,23.6,4.14,37,17.5,4.38,4.99,17,17,starter/K%/IP load,starter/K%/velo change
-Cristian Javier,Astros,30,SP,95,20.5,4.58,60,22.8,4.17,63,21.4,5.14,4.72,17,14,starter/BB%/xwOBA gap,starter/K%/velo change
-Steven Matz,Rays,36,RP,108,17.8,4.53,73,18.1,4.58,80,17.8,5.49,5.02,8,17,K%/velo/ERA-FIP,velo change/K%/BB%
-Yuki Matsui,Padres,31,RP,98,22.6,4.49,63,23.0,4.58,64,26.2,1.83,4.18,10,10,BB%/whiff/IP load,ERA-FIP/whiff/velo
-Tom Cosgrove,Nationals,31,RP,69,20.0,4.52,34,20.4,4.59,16,18.9,7.71,5.24,10,9,xwOBA gap/velo change/IP load,velo/K%/xwOBA gap
-Ryan Borucki,Giants,33,RP,75,19.1,4.52,40,19.5,4.59,24,14.4,4.94,4.87,11,15,K%/IP load/xwOBA gap,K%/velo change/whiff
-Mitch Keller,Pirates,31,SP,136,18.6,4.59,100,20.7,4.21,116,17.7,5.29,4.54,13,22,starter/K%/ERA-FIP,velo change/starter/K%
-Angel Chivilli,Yankees,24,RP,74,19.1,4.52,39,19.4,4.6,17,21.9,3.78,5.74,22,9,velo/velo change/xwOBA gap,ERA-FIP/whiff/K%
-Jonathan Pintaro,Mets,29,RP,75,21.4,4.51,40,21.8,4.6,31,23.1,5.28,5.12,12,8,BB%/xwOBA gap/IP load,xwOBA gap/K%/velo
-Ethan Pecko,Astros,24,SP,77,19.4,4.61,42,21.6,4.23,34,16.4,3.93,5.05,12,14,starter/K%/BB%,K%/ERA-FIP/starter
-Seth Lugo,Royals,37,SP,161,18.3,4.61,126,20.3,4.23,172,17.8,5.17,4.38,13,24,starter/K%/ERA-FIP,starter/IP load/K%
-Shane Bieber,Blue Jays,32,SP,92,20.3,4.61,57,22.6,4.19,56,18.2,4.37,5.15,15,17,starter/BB%/K%,starter/K%/ERA-FIP
-Rhett Lowder,Reds,25,SP,127,18.0,4.61,92,20.0,4.23,133,17.1,5.74,4.7,16,17,starter/K%/BB%,starter/K%/IP load
-Ethan Roberts,Cubs,29,RP,74,18.8,4.53,39,19.1,4.62,26,15.5,4.21,5.28,15,7,velo change/BB%/K%,K%/ERA-FIP/velo
-Daniel Lynch IV,Royals,30,RP,110,16.7,4.55,75,17.0,4.62,86,15.7,4.08,4.51,9,15,K%/velo change/velo,K%/BB%/ERA-FIP
-Danny Coulombe,Red Sox,37,RP,75,19.4,4.54,40,19.7,4.63,22,10.4,4.5,4.96,6,9,BB%/K%/IP load,K%/velo/ERA-FIP
-Grant Holmes,Braves,31,SP,147,19.8,4.63,112,22.0,4.22,152,17.9,3.44,4.75,17,22,starter/K%/BB%,starter/IP load/K%
-Coleman Crow,Brewers,26,SP,69,18.6,4.63,34,20.7,4.26,19,11.8,5.3,4.55,11,18,starter/K%/IP load,K%/starter/velo
-Connor Thomas,Royals,29,RP,73,18.5,4.57,38,18.8,4.64,26,15.3,7.01,5.01,13,9,velo change/xwOBA gap/K%,K%/velo/BB%
-Gavin Collyer,Rangers,26,RP,72,20.7,4.54,38,21.0,4.64,25,20.4,5.4,5.3,15,5,BB%/IP load/velo,K%/velo change/xwOBA gap
-Brandon Sproat,Brewers,26,SP,111,22.6,4.64,76,25.1,4.2,97,23.9,5.57,5.21,23,12,starter/BB%/velo,starter/velo change/xwOBA gap
-Yunior Marte,Giants,23,SP,72,19.2,4.64,37,21.3,4.24,24,14.6,4.44,5.77,15,15,K%/IP load/starter,K%/ERA-FIP/starter
-Nolan Hoffman,Royals,29,RP,68,20.3,4.56,33,20.7,4.64,15,17.9,3.6,3.3,5,18,xwOBA gap/IP load/K%,velo change/K%/velo
-Tyler Kinley,Tigers,36,RP,96,20.7,4.56,61,21.1,4.65,57,20.7,3.45,5.21,10,13,BB%/velo/whiff,ERA-FIP/velo change/K%
-Matt Waldron,Nationals,30,RP,82,18.8,4.58,47,19.1,4.65,43,17.0,6.54,4.6,10,14,xwOBA gap/K%/velo change,BB%/K%/velo
-Robbie Ray,Padres,35,SP,161,20.8,4.65,126,23.2,4.23,166,19.9,3.59,4.69,17,20,starter/BB%/K%,starter/IP load/velo change
-Ryan Feltner,Rockies,30,SP,125,17.8,4.65,90,19.7,4.25,123,16.8,5.4,5.05,29,14,starter/velo change/xwOBA gap,K%/starter/IP load
-Jake Woodford,Rays,30,RP,78,17.6,4.59,42,17.8,4.65,28,18.7,7.81,4.51,6,12,ERA-FIP/xwOBA gap/IP load,BB%/velo change/K%
-Jalen Beeks,Rangers,33,RP,79,18.8,4.6,44,19.1,4.66,26,18.6,3.81,5.41,5,18,IP load/K%/age,velo change/ERA-FIP/K%
-Nick Lodolo,Reds,29,SP,130,20.4,4.66,95,22.7,4.25,109,17.1,4.97,5.7,21,20,starter/K%/BB%,starter/K%/ERA-FIP
-Max Kranick,Nationals,29,RP,73,17.5,4.58,38,17.8,4.66,18,11.7,9.33,7.03,20,6,BB%/velo/K%,K%/velo change/xwOBA gap
-Kohl Drake,Diamondbacks,26,SP,70,20.3,4.66,35,22.6,4.26,21,17.9,6.53,6.2,15,18,starter/IP load/K%,starter/K%/velo
-Nick Davila,Mariners,28,RP,74,17.2,4.57,39,17.5,4.66,27,10.9,4.94,4.97,10,9,K%/BB%/velo,K%/velo change/ERA-FIP
-Connor Brogdon,Guardians,32,RP,73,21.4,4.61,38,21.8,4.66,16,21.4,5.06,6.04,10,16,xwOBA gap/IP load/velo change,BB%/ERA-FIP/K%
-Jordan Romano,Rockies,34,RP,81,22.3,4.59,46,22.7,4.67,34,25.5,5.61,4.11,11,9,BB%/xwOBA gap/velo,velo change/xwOBA gap/whiff
-Randy Dobnak,Royals,32,SP,98,16.9,4.67,63,18.8,4.32,74,15.3,3.51,4.22,11,21,starter/K%/IP load,K%/starter/velo change
-Jose Franco,Reds,26,RP,70,19.5,4.57,35,19.8,4.67,20,16.1,4.43,5.9,18,6,BB%/velo/xwOBA gap,K%/ERA-FIP/xwOBA gap
-Andrew Abbott,Reds,28,SP,160,19.2,4.67,125,21.3,4.26,166,18.0,4.61,4.93,17,20,starter/BB%/K%,starter/IP load/K%
-Mitchell Parker,Nationals,27,RP,96,17.1,4.61,61,17.4,4.68,40,19.1,6.58,5.47,9,10,velo change/IP load/K%,K%/BB%/velo
-Ronel Blanco,Astros,33,SP,82,21.5,4.68,47,23.9,4.23,34,20.3,6.68,6.37,20,11,BB%/starter/IP load,K%/starter/whiff
-Sean Manaea,Mets,35,SP,141,21.9,4.68,106,24.4,4.26,151,22.1,4.78,4.54,6,26,starter/xwOBA gap/K%,velo change/IP load/BB%
-Jacob Waguespack,Tigers,33,RP,84,19.6,4.59,48,20.0,4.68,47,19.1,2.49,4.55,6,14,BB%/K%/IP load,ERA-FIP/K%/velo
-Javier Assad,Cubs,29,RP,111,17.4,4.61,76,17.7,4.69,94,16.7,3.63,4.92,10,14,velo change/K%/age,K%/ERA-FIP/BB%
-Taylor Rogers,Twins,36,RP,95,20.3,4.61,60,20.6,4.69,60,19.6,4.33,4.18,6,13,xwOBA gap/BB%/K%,velo change/K%/velo
-Anthony Kay,White Sox,32,SP,139,18.3,4.69,104,20.3,4.32,158,18.2,4.44,4.75,18,22,starter/velo/K%,starter/IP load/K%
-Shaun Anderson,Angels,32,RP,71,19.0,4.62,36,19.4,4.69,20,18.3,7.65,5.65,17,7,xwOBA gap/velo change/BB%,K%/xwOBA gap/velo
-Aaron Nola,Phillies,34,SP,157,22.2,4.69,122,24.7,4.22,175,23.8,4.67,4.87,17,23,starter/xwOBA gap/velo change,IP load/starter/velo
-George Soriano,Cardinals,28,RP,97,21.2,4.6,62,21.6,4.69,66,22.8,4.23,4.8,17,7,velo/BB%/velo change,ERA-FIP/K%/whiff
-Matt Gage,Giants,34,RP,77,19.1,4.61,42,19.4,4.7,27,17.5,5.6,6.32,13,9,BB%/xwOBA gap/IP load,K%/ERA-FIP/velo change
-Antonio Senzatela,Brewers,32,RP,110,15.5,4.62,75,15.7,4.7,73,19.3,4.05,3.67,11,11,velo/velo change/K%,K%/xwOBA gap/age
-Colin Rea,Cubs,36,SP,144,17.4,4.7,109,19.4,4.32,137,17.2,4.34,4.8,10,19,K%/starter/velo change,K%/IP load/ERA-FIP
-Clayton Beeter,Nationals,28,RP,86,22.8,4.59,52,23.1,4.7,48,22.5,4.5,5.43,12,8,BB%/velo/IP load,velo change/ERA-FIP/whiff
-Aaron Bummer,Royals,33,RP,74,20.2,4.64,39,20.5,4.71,17,14.8,10.26,9.16,9,10,BB%/xwOBA gap/K%,K%/velo change/velo
-Patrick Corbin,Blue Jays,37,SP,116,17.8,4.71,80,19.8,4.32,80,17.5,5.51,4.64,12,20,starter/K%/ERA-FIP,K%/starter/BB%
-Ryan Yarbrough,Yankees,35,RP,98,18.0,4.64,63,18.3,4.72,63,18.3,3.69,3.45,4,14,velo change/K%/IP load,velo/K%/age
-Merrill Kelly,Diamondbacks,38,SP,159,18.2,4.72,124,20.2,4.32,162,16.1,4.94,5.32,15,20,starter/K%/velo change,starter/K%/IP load
-Trevor Martin,Angels,26,RP,68,18.8,4.64,33,19.1,4.72,15,12.3,4.11,7.08,13,15,xwOBA gap/K%/IP load,K%/ERA-FIP/xwOBA gap
-Hunter Barco,Pirates,26,RP,69,19.7,4.63,34,20.0,4.72,18,16.1,7.64,7.01,16,6,BB%/xwOBA gap/K%,K%/xwOBA gap/velo change
-Jose Cabrera,Diamondbacks,25,SP,74,19.2,4.72,39,21.3,4.33,28,15.5,5.72,5.92,16,15,xwOBA gap/K%/starter,K%/starter/velo
-Seth Halvorsen,Dodgers,27,RP,78,19.5,4.65,44,19.8,4.73,29,16.3,5.9,6.17,18,9,velo/BB%/K%,velo change/K%/ERA-FIP
-Sammy Peralta,Angels,29,RP,73,19.6,4.65,38,20.0,4.73,23,20.5,6.65,5.06,7,12,xwOBA gap/IP load/ERA-FIP,velo/K%/velo change
-Cal Quantrill,Rangers,32,RP,127,16.9,4.66,92,17.2,4.73,110,18.3,2.86,4.01,9,20,velo change/K%/age,BB%/K%/ERA-FIP
-Griffin Canning,Padres,31,RP,112,19.5,4.66,77,19.8,4.75,89,22.3,5.68,4.75,15,11,BB%/velo change/xwOBA gap,K%/xwOBA gap/age
-Blade Tidwell,Giants,26,SP,90,19.5,4.75,55,21.7,4.35,57,19.6,4.45,4.74,12,16,velo/K%/IP load,velo change/K%/ERA-FIP
-Chase Petty,Reds,24,RP,76,16.9,4.67,41,17.2,4.75,32,10.8,4.83,5.75,15,15,velo/K%/velo change,K%/BB%/ERA-FIP
-Mike Burrows,Astros,27,SP,117,20.1,4.75,82,22.4,4.32,95,17.7,5.99,5.63,22,20,starter/velo/xwOBA gap,starter/K%/velo change
-Zac Gallen,Diamondbacks,31,SP,132,18.3,4.75,97,20.4,4.34,105,13.6,6.07,5.34,17,21,starter/K%/ERA-FIP,K%/starter/BB%
-Drew Pomeranz,Cubs,38,RP,80,19.8,4.68,44,20.2,4.76,29,12.6,5.59,6.93,8,12,BB%/K%/IP load,K%/ERA-FIP/velo change
-Kade Morris,Athletics,25,RP,69,18.1,4.7,34,18.4,4.77,17,11.2,10.9,7.43,28,12,xwOBA gap/K%/ERA-FIP,K%/xwOBA gap/BB%
-Joel Kuhnel,Giants,32,RP,82,17.0,4.69,48,17.2,4.77,45,13.9,4.4,5.34,8,13,K%/IP load/BB%,K%/ERA-FIP/velo change
-Trey Gibson,Orioles,25,SP,80,20.7,4.77,45,23.0,4.34,40,20.0,6.13,5.65,24,9,BB%/starter/IP load,starter/K%/velo change
-Tanner Gordon,Rockies,29,SP,119,18.2,4.79,84,20.2,4.36,104,18.0,6.68,4.85,14,18,xwOBA gap/K%/ERA-FIP,BB%/K%/xwOBA gap
-Zach Agnos,Rockies,26,RP,109,15.8,4.72,74,16.1,4.8,91,14.3,5.93,4.57,8,14,K%/ERA-FIP/BB%,K%/velo change/xwOBA gap
-Bryce Elder,Braves,28,SP,150,19.1,4.81,115,21.2,4.39,149,19.1,4.11,4.62,11,27,starter/K%/xwOBA gap,starter/velo change/IP load
-Bryse Wilson,Brewers,29,RP,82,17.8,4.75,47,18.1,4.81,35,20.5,4.33,3.61,4,17,IP load/K%/ERA-FIP,BB%/K%/velo
-Ryan Weiss,Astros,30,RP,73,21.4,4.73,38,21.8,4.82,26,22.9,7.62,7.1,24,6,BB%/xwOBA gap/velo,xwOBA gap/K%/velo change
-Luis Morales,Athletics,24,RP,73,19.8,4.73,38,20.1,4.82,16,14.4,13.5,9.97,33,5,BB%/velo/xwOBA gap,K%/velo change/xwOBA gap
-Carson Seymour,Giants,28,RP,79,18.3,4.74,44,18.6,4.82,32,16.4,4.55,5.72,13,9,velo/BB%/K%,K%/ERA-FIP/age
-Max Scherzer,Blue Jays,42,SP,111,20.3,4.83,76,22.5,4.39,85,18.7,5.74,5.11,17,20,starter/xwOBA gap/K%,starter/velo change/K%
-Luis Gil,Yankees,29,RP,79,19.7,4.71,44,20.0,4.83,27,13.7,4.61,7.12,20,10,BB%/velo/K%,K%/ERA-FIP/velo change
-Simeon Woods Richardson,Blue Jays,26,SP,104,19.1,4.83,69,21.2,4.42,66,13.2,6.68,5.83,16,12,BB%/K%/xwOBA gap,K%/velo change/velo
-Tony Santillan,Reds,30,RP,88,21.6,4.75,53,22.0,4.84,41,18.8,6.42,7.06,9,9,BB%/velo/IP load,velo change/K%/ERA-FIP
-Slade Cecconi,Guardians,28,SP,134,19.1,4.84,99,21.3,4.42,121,18.8,4.91,4.55,8,26,starter/K%/xwOBA gap,velo change/K%/starter
-Mike Paredes,Twins,26,SP,77,17.5,4.85,42,19.4,4.47,34,12.3,4.72,5.66,12,17,K%/IP load/starter,K%/ERA-FIP/velo
-Justin Lawrence,Nationals,32,RP,79,21.4,4.75,44,21.8,4.87,34,24.3,7.34,6.97,21,5,BB%/velo/velo change,xwOBA gap/age/whiff
-Martín Pérez,Braves,36,SP,137,17.3,4.87,102,19.2,4.51,142,17.1,3.04,4.32,8,22,starter/BB%/K%,K%/velo/starter
-Jimmy Herget,Rockies,33,RP,95,20.5,4.79,60,20.8,4.87,54,19.8,5.7,5.39,4,19,xwOBA gap/BB%/K%,velo change/K%/velo
-Mitch Bratt,Diamondbacks,23,SP,82,18.5,4.87,47,20.6,4.49,44,15.5,4.7,5.12,23,12,starter/BB%/xwOBA gap,starter/K%/velo
-Erick Fedde,White Sox,34,RP,145,15.8,4.8,110,16.0,4.88,141,16.3,3.83,5.01,12,16,velo change/K%/BB%,K%/IP load/ERA-FIP
-PJ Poulin,Nationals,30,RP,81,19.4,4.78,46,19.7,4.88,37,16.3,2.7,4.95,6,13,BB%/K%/IP load,velo change/ERA-FIP/K%
-Eli Morgan,Royals,31,RP,70,19.0,4.81,35,19.3,4.88,19,17.6,5.12,6.51,8,14,xwOBA gap/IP load/K%,K%/velo change/ERA-FIP
-JR Ritchie,Braves,24,SP,97,21.0,4.88,62,23.3,4.45,73,20.9,4.91,5.55,18,11,BB%/starter/K%,K%/starter/ERA-FIP
-Kyle Freeland,Rockies,34,SP,144,17.1,4.89,109,19.0,4.49,135,17.6,6.65,5.09,11,28,starter/xwOBA gap/K%,BB%/starter/K%
-Carlos Carrasco,Braves,40,RP,73,17.4,4.83,38,17.7,4.9,17,9.6,5.94,5.5,7,20,K%/xwOBA gap/IP load,BB%/K%/velo
-JP Sears,Padres,31,SP,90,18.5,4.9,55,20.5,4.47,33,17.5,4.68,5.15,18,16,starter/velo change/xwOBA gap,K%/starter/BB%
-Jason Alexander,Astros,34,SP,77,19.0,4.92,42,21.1,4.51,18,16.7,9.33,5.88,14,11,xwOBA gap/ERA-FIP/IP load,K%/velo change/velo
-Osvaldo Bido,White Sox,31,RP,77,18.6,4.82,42,18.9,4.92,19,13.6,6.27,6.26,18,8,velo change/BB%/K%,K%/xwOBA gap/age
-Xzavion Curry,Mets,28,RP,71,18.4,4.85,36,18.7,4.92,21,16.0,5.48,7.37,8,13,xwOBA gap/K%/IP load,K%/ERA-FIP/velo
-Philip Abner,Giants,25,RP,70,18.7,4.85,35,19.0,4.94,19,11.6,7.11,7.89,10,9,BB%/K%/IP load,K%/velo/ERA-FIP
-Mason Black,Royals,27,RP,76,18.0,4.84,41,18.3,4.94,31,13.4,4.31,6.48,13,7,BB%/velo change/K%,K%/ERA-FIP/velo
-Carson Whisenhunt,Giants,26,SP,80,18.4,4.94,45,20.4,4.53,35,15.9,6.49,5.38,30,11,starter/BB%/K%,starter/K%/velo
-Chris Paddack,Rangers,31,SP,104,16.8,4.94,69,18.7,4.53,57,15.0,6.79,4.85,11,18,K%/starter/ERA-FIP,K%/velo change/BB%
-Ron Marinaccio,Reds,31,RP,90,19.7,4.85,55,20.0,4.94,58,18.5,6.09,5.68,8,13,xwOBA gap/BB%/K%,velo change/K%/velo
-Aaron Civale,Cubs,32,RP,126,18.7,4.88,91,19.0,4.94,111,18.5,4.2,4.64,6,24,xwOBA gap/K%/age,velo change/K%/BB%
-Mason Barnett,Athletics,26,RP,87,20.6,4.84,52,20.9,4.94,50,21.8,7.02,6.66,25,7,xwOBA gap/BB%/velo change,xwOBA gap/K%/age
-Spencer Arrighetti,Blue Jays,27,SP,119,22.2,4.95,84,24.6,4.5,111,21.5,4.96,5.44,18,13,BB%/starter/velo change,starter/K%/velo
-Chris Roycroft,Athletics,30,RP,81,17.6,4.87,46,17.9,4.97,38,15.3,6.57,6.86,16,8,velo change/xwOBA gap/BB%,K%/xwOBA gap/ERA-FIP
-Bailey Ober,Twins,31,SP,140,18.9,4.97,105,21.0,4.55,131,17.1,4.47,4.61,7,36,starter/K%/xwOBA gap,velo change/starter/K%
-Logan Allen,Guardians,28,RP,84,18.3,4.9,49,18.6,4.98,17,19.8,5.94,4.96,6,16,IP load/xwOBA gap/K%,velo change/velo/K%
-John King,Marlins,32,RP,90,16.3,4.91,55,16.5,4.98,50,16.8,3.99,4.87,3,20,K%/IP load/BB%,velo change/K%/ERA-FIP
-Brady Singer,Reds,30,SP,156,19.3,4.98,120,21.4,4.56,157,17.4,5.85,5.62,13,25,starter/K%/BB%,starter/IP load/K%
-Sean Sullivan,Rockies,24,SP,71,18.8,4.99,36,20.9,4.59,22,14.0,8.87,6.46,27,16,xwOBA gap/starter/K%,K%/velo/starter
-Alex Lange,Royals,31,RP,90,20.8,4.88,55,21.1,4.99,60,21.8,6.75,5.87,12,11,xwOBA gap/BB%/velo,velo change/K%/xwOBA gap
-Lucas Giolito,Padres,32,SP,89,18.2,5.0,54,20.2,4.61,30,13.0,5.16,6.07,12,14,BB%/starter/K%,velo change/K%/starter
-Jesse Scholtens,Rays,33,RP,85,19.5,4.94,50,19.8,5.0,48,17.7,4.34,5.95,4,25,K%/xwOBA gap/IP load,velo change/K%/ERA-FIP
-Richard Lovelady,Nationals,31,RP,79,18.9,4.9,44,19.2,5.0,35,18.0,4.11,5.59,12,10,BB%/xwOBA gap/K%,K%/ERA-FIP/velo
-Walker Buehler,Padres,32,SP,149,18.2,5.02,114,20.3,4.61,154,20.1,4.63,4.51,16,20,starter/xwOBA gap/K%,starter/IP load/K%
-Sam Aldegheri,Angels,25,SP,78,18.1,5.02,43,20.1,4.62,34,14.6,5.08,5.33,14,13,BB%/starter/K%,K%/starter/velo
-Carson Palmquist,Nationals,26,SP,72,19.2,5.03,37,21.3,4.62,16,19.2,7.71,4.08,19,8,xwOBA gap/velo change/ERA-FIP,velo/K%/xwOBA gap
-Jack Kochanowicz,Angels,26,SP,103,15.7,5.04,68,17.4,4.66,64,15.9,6.19,4.97,32,10,starter/velo/BB%,starter/K%/xwOBA gap
-Tim Hill,Yankees,37,RP,96,13.5,4.99,61,13.8,5.05,59,10.4,4.6,5.93,4,21,K%/IP load/velo change,K%/BB%/velo
-Miles Mikolas,Nationals,38,RP,134,14.0,5.01,99,14.3,5.05,116,11.6,5.82,5.77,9,22,K%/velo change/xwOBA gap,BB%/K%/IP load
-Eric Lauer,Dodgers,32,SP,125,18.5,5.06,90,20.5,4.63,108,15.5,5.23,6.0,11,24,starter/K%/xwOBA gap,K%/starter/velo
-Michael Lorenzen,Blue Jays,35,SP,138,16.7,5.07,103,18.6,4.66,127,14.5,7.21,5.45,18,17,starter/K%/xwOBA gap,K%/starter/IP load
-Jacob Lopez,Athletics,29,SP,131,21.8,5.09,96,24.3,4.63,123,20.3,5.47,5.22,14,22,starter/xwOBA gap/BB%,velo change/starter/velo
-Ryan Johnson,Angels,24,SP,112,19.3,5.11,76,21.4,4.69,100,18.1,5.04,5.33,11,23,starter/BB%/K%,velo change/starter/K%
-Jake Irvin,Nationals,30,SP,131,18.9,5.11,96,21.0,4.66,107,23.4,5.48,5.08,17,13,starter/velo change/BB%,starter/IP load/velo
-Lance McCullers Jr.,Brewers,33,SP,88,21.9,5.12,52,24.4,4.66,44,24.6,6.55,4.96,18,11,BB%/starter/xwOBA gap,velo change/starter/velo
-Brandon Williamson,Reds,29,SP,86,18.1,5.17,51,20.2,4.77,53,15.6,5.3,5.89,15,13,BB%/starter/K%,K%/starter/velo
-Zack Littell,Diamondbacks,31,SP,141,16.2,5.19,106,18.0,4.78,124,13.5,5.21,6.08,8,23,K%/starter/age,K%/BB%/IP load
-Jameson Taillon,Blue Jays,35,SP,116,18.6,5.2,81,20.6,4.75,86,20.5,5.65,6.6,11,23,starter/K%/BB%,starter/velo change/velo
-Jose Quintana,Rockies,38,SP,97,15.9,5.2,62,17.7,4.82,48,11.8,5.44,6.08,12,22,starter/K%/IP load,K%/starter/velo change
-Tomoyuki Sugano,Rockies,37,SP,153,15.2,5.22,118,16.9,4.81,154,14.6,5.37,5.39,11,27,starter/K%/velo change,BB%/K%/starter
-Jeffrey Springs,Athletics,34,SP,148,18.2,5.23,113,20.2,4.78,143,17.8,6.18,6.02,20,19,starter/velo change/xwOBA gap,starter/K%/IP load
-Scott Barlow,Athletics,34,RP,84,21.3,5.21,48,21.7,5.33,33,19.1,6.48,6.43,4,17,BB%/whiff/IP load,velo change/K%/whiff
-Germán Márquez,Padres,32,SP,99,15.7,5.36,64,17.4,4.94,53,15.7,5.26,6.61,21,16,starter/xwOBA gap/K%,K%/ERA-FIP/starter
-Taijuan Walker,Phillies,34,SP,84,16.2,5.49,49,18.0,5.06,23,14.8,9.13,7.78,16,13,starter/K%/xwOBA gap,K%/starter/velo
+player_id,name,team,age_2027,role_2026,IP_SP,K%_SP,FIP_SP,IP_RP,K%_RP,FIP_RP,IP_2026,K%_2026,ERA_2026,FIP_2026,breakout_pct,bust_pct,breakout_tier,bust_tier,breakout_why,bust_why,FIP_main
+695243,Mason Miller,San Diego Padres,28,RP,101.0,39.0,2.2,66.0,39.7,2.23,70.0,47.4,1.67,1.17,21.0,6.0,Elevated,Normal,"fastball_avg_speed 101, whiff_percent 44.4, d_velo_last 0.2","whiff_percent 44.4, age 27, xgap -0.0023",2.23
+694819,Jacob Misiorowski,Milwaukee Brewers,25,SP,154.0,34.4,2.58,119.0,38.3,2.13,174.7,37.9,1.8,2.17,28.0,17.0,High,Elevated,"fastball_avg_speed 99.6, GSshare 1, whiff_percent 35.7","IP_prev 175, GSshare 1, age 24",2.58
+671922,Cade Smith,Cleveland Guardians,28,RP,104.0,31.7,2.61,69.0,32.3,2.63,74.0,36.3,1.95,2.18,14.0,8.0,Normal,Normal,"fastball_avg_speed 96.9, d_velo_last 1.1, whiff_percent 33.7","whiff_percent 33.7, age 27, BBp 0.078",2.63
+661395,Jhoan Duran,Philadelphia Phillies,29,RP,97.0,28.1,2.81,62.0,28.5,2.84,59.3,35.6,1.82,1.41,16.0,11.0,Normal,Normal,"fastball_avg_speed 101, xgap 0.0144, whiff_percent 33.4","BBp 0.0424, whiff_percent 33.4, age 28",2.84
+670970,Adrian Morejon,San Diego Padres,28,RP,110.0,25.8,2.92,75.0,26.3,2.95,86.0,30.4,2.83,2.37,20.0,7.0,Elevated,Normal,"fastball_avg_speed 98.5, d_velo_last 1.9, whiff_percent 30.1","whiff_percent 30.1, age 27, BBp 0.0795",2.95
+669373,Tarik Skubal,Los Angeles Dodgers,30,SP,159.0,28.5,2.96,124.0,31.6,2.56,158.7,30.0,2.72,2.51,19.0,23.0,Elevated,High,"GSshare 1, fastball_avg_speed 97, whiff_percent 32","BBp 0.0435, GSshare 1, IP_prev 159",2.96
+691799,Grant Taylor,Chicago White Sox,25,RP,106.0,29.2,2.97,71.0,29.7,3.01,84.0,31.5,2.25,2.77,15.0,10.0,Normal,Normal,"fastball_avg_speed 98.2, d_velo_last 0.4, whiff_percent 29.7","age 24, whiff_percent 29.7, era_fip -0.516",3.01
+693645,Cam Schlittler,New York Yankees,26,SP,164.0,29.2,3.02,129.0,32.4,2.6,193.7,31.4,1.95,2.56,20.0,20.0,Elevated,Elevated,"GSshare 1, fastball_avg_speed 96.9, d_velo_last 0.5","IP_prev 194, GSshare 1, BBp 0.0644",3.02
+519242,Chris Sale,Atlanta Braves,38,SP,154.0,26.9,3.09,119.0,29.9,2.7,162.7,30.9,2.16,2.29,32.0,14.0,High,Normal,"GSshare 1, d_velo_last 1.2, age 37","BBp 0.0478, GSshare 1, IP_prev 163",3.09
+694973,Paul Skenes,Pittsburgh Pirates,25,SP,166.0,28.6,3.1,131.0,31.8,2.7,174.3,28.1,3.82,3.33,17.0,25.0,Normal,High,"GSshare 1, fastball_avg_speed 97.5, xgap 0.00456","d_velo_last -1.3, IP_prev 174, GSshare 1",3.1
+662253,Andrés Muñoz,Seattle Mariners,28,RP,95.0,30.8,3.08,60.0,31.3,3.13,57.3,37.1,4.24,3.34,22.0,5.0,Elevated,Normal,"fastball_avg_speed 98.9, d_velo_last 1.4, whiff_percent 38.6","whiff_percent 38.6, age 27, xgap -0.01",3.13
+682254,Mason Montgomery,Pittsburgh Pirates,27,RP,99.0,31.3,3.11,64.0,31.8,3.16,68.7,37.8,2.88,2.36,15.0,8.0,Normal,Normal,"fastball_avg_speed 98.6, whiff_percent 34, xgap 0.00695","whiff_percent 34, age 26, d_velo_last -0.1",3.16
+650911,Cristopher Sánchez,Philadelphia Phillies,30,SP,184.0,24.1,3.26,149.0,26.8,2.9,207.0,27.0,2.91,2.8,18.0,25.0,Elevated,High,"GSshare 1, fastball_avg_speed 95.1, whiff_percent 29.9","IP_prev 207, BBp 0.0525, GSshare 1",3.26
+686973,Louis Varland,Toronto Blue Jays,29,RP,106.0,25.5,3.23,71.0,25.9,3.27,78.0,31.6,1.27,1.83,15.0,9.0,Normal,Normal,"fastball_avg_speed 98.1, d_velo_last 0.7, whiff_percent 27.8","BBp 0.0749, era_fip -0.561, whiff_percent 27.8",3.27
+666200,Jesús Luzardo,Philadelphia Phillies,29,SP,168.0,27.2,3.3,133.0,30.3,2.89,179.7,30.3,2.86,2.78,24.0,19.0,High,Elevated,"GSshare 0.967, fastball_avg_speed 96.3, whiff_percent 31.3","IP_prev 180, GSshare 0.967, BBp 0.0712",3.3
+699134,Bradgley Rodriguez,San Diego Padres,23,RP,98.0,25.2,3.27,63.0,25.6,3.31,74.0,26.9,2.19,2.78,17.0,13.0,Normal,Normal,"fastball_avg_speed 97.9, xgap 0.026, d_velo_last 0.8","age 22, BBp 0.0664, whiff_percent 29.7",3.31
+695505,Chase Burns,Cincinnati Reds,24,SP,142.0,29.2,3.31,106.0,32.4,2.87,154.3,29.4,2.86,3.24,22.0,23.0,Elevated,High,"fastball_avg_speed 97.8, GSshare 1, xgap 0.0108","d_velo_last -1.1, age 23, GSshare 1",3.31
+605483,Blake Snell,Los Angeles Dodgers,34,SP,88.0,27.1,3.33,52.0,30.1,2.91,42.7,31.8,1.9,1.72,39.0,9.0,High,Normal,"GSshare 1, d_velo_last 0.9, fastball_avg_speed 95.7","GSshare 1, whiff_percent 35.9, xgap 0.00117",3.33
+800311,Didier Fuentes,Atlanta Braves,22,RP,98.0,26.6,3.3,63.0,27.1,3.34,73.3,31.0,2.45,2.6,14.0,11.0,Normal,Normal,"fastball_avg_speed 97.1, d_velo_last 1.3, xgap 0.00486","age 21, BBp 0.0707, whiff_percent 29.5",3.34
+676979,Garrett Crochet,Boston Red Sox,28,SP,96.0,29.4,3.36,60.0,32.7,2.91,30.0,26.8,6.3,4.3,23.0,13.0,Elevated,Normal,"GSshare 1, fastball_avg_speed 94.6, xgap 0.00783","GSshare 1, age 27, whiff_percent 29.4",3.36
+656730,Trevor Megill,Milwaukee Brewers,33,RP,96.0,25.4,3.33,60.0,25.8,3.36,61.7,28.5,2.63,1.85,8.0,12.0,Normal,Normal,"fastball_avg_speed 98.4, age 32, whiff_percent 30.7","d_velo_last -1.3, BBp 0.062, whiff_percent 30.7",3.36
+805427,Drew Sommers,Detroit Tigers,26,RP,80.0,28.8,3.32,45.0,29.3,3.36,39.7,36.7,3.63,2.57,21.0,7.0,Elevated,Normal,"xgap 0.0656, d_velo_last 1.6, fastball_avg_speed 94.9","age 25, whiff_percent 30.7, xgap 0.0656",3.36
+800048,Parker Messick,Cleveland Guardians,26,SP,157.0,24.7,3.37,122.0,27.4,2.98,186.3,25.8,2.56,3.07,21.0,20.0,Elevated,Elevated,"GSshare 1, d_velo_last 1.3, xgap 0.00439","IP_prev 186, GSshare 1, BBp 0.0656",3.37
+676477,Garrett Whitlock,Boston Red Sox,31,RP,93.0,26.1,3.34,58.0,26.6,3.37,52.3,29.8,1.72,2.11,7.0,16.0,Normal,Elevated,"fastball_avg_speed 95, whiff_percent 31.2, IP_prev 52.3","BBp 0.0455, d_velo_last -0.9, whiff_percent 31.2",3.37
+683618,Edgardo Henriquez,Los Angeles Dodgers,25,RP,92.0,25.8,3.32,57.0,26.2,3.39,60.0,29.3,2.85,2.5,16.0,8.0,Normal,Normal,"fastball_avg_speed 99.6, BBp 0.103, whiff_percent 30","age 24, whiff_percent 30, xgap 0.00323",3.39
+682842,Abner Uribe,Milwaukee Brewers,27,RP,97.0,25.7,3.35,62.0,26.1,3.4,59.3,26.5,1.97,2.68,13.0,11.0,Normal,Normal,"fastball_avg_speed 98.8, whiff_percent 29, IP_prev 59.3","age 26, era_fip -0.706, whiff_percent 29",3.4
+683003,Jared Jones,Pittsburgh Pirates,25,SP,111.0,27.4,3.43,76.0,30.5,3.0,101.7,29.6,3.72,3.22,26.0,17.0,High,Elevated,"fastball_avg_speed 97.9, GSshare 1, whiff_percent 31.9","GSshare 1, age 24, whiff_percent 31.9",3.43
+623352,Josh Hader,Houston Astros,33,RP,88.0,29.4,3.38,53.0,29.9,3.43,44.7,32.9,1.01,1.94,13.0,11.0,Normal,Normal,"fastball_avg_speed 95.5, whiff_percent 37.8, age 32","whiff_percent 37.8, era_fip -0.928, d_velo_last -0.4",3.43
+808967,Yoshinobu Yamamoto,Los Angeles Dodgers,28,SP,170.0,26.1,3.44,135.0,29.0,3.04,185.0,25.7,2.53,3.33,17.0,24.0,Elevated,High,"GSshare 1, fastball_avg_speed 94.6, d_velo_last 0.3","IP_prev 185, BBp 0.0593, GSshare 1",3.44
+656302,Dylan Cease,Toronto Blue Jays,31,SP,161.0,29.4,3.45,126.0,32.7,3.0,169.0,34.9,2.4,2.56,27.0,13.0,High,Normal,"GSshare 1, fastball_avg_speed 96.8, BBp 0.114","IP_prev 169, GSshare 1, whiff_percent 33.2",3.45
+696519,Samy Natera Jr.,Los Angeles Angels,27,RP,76.0,28.4,3.4,41.0,28.8,3.45,31.7,36.6,3.13,1.9,11.0,8.0,Normal,Normal,"whiff_percent 35.7, fastball_avg_speed 94.9, xgap 0.01","whiff_percent 35.7, age 26, d_velo_last nan",3.45
+676879,Aaron Ashby,Milwaukee Brewers,29,RP,111.0,26.7,3.4,76.0,27.1,3.46,89.3,30.3,3.12,3.11,17.0,8.0,Normal,Normal,"fastball_avg_speed 97.5, BBp 0.107, xgap 0.0116","whiff_percent 30.2, age 28, xgap 0.0116",3.46
+677952,Braxton Ashcraft,Pittsburgh Pirates,27,SP,150.0,24.6,3.47,115.0,27.4,3.08,165.3,25.9,3.65,3.5,24.0,20.0,High,Elevated,"GSshare 1, fastball_avg_speed 97.1, d_velo_last 0.4","BBp 0.0525, GSshare 1, IP_prev 165",3.47
+547973,Aroldis Chapman,Boston Red Sox,39,RP,92.0,28.5,3.41,57.0,29.0,3.47,51.7,33.3,1.92,2.5,15.0,7.0,Normal,Normal,"fastball_avg_speed 98.1, age 38, BBp 0.108","d_velo_last -1.4, whiff_percent 32.6, era_fip -0.584",3.47
+693433,Bryan Woo,Seattle Mariners,27,SP,165.0,24.4,3.47,130.0,27.1,3.08,173.0,24.6,4.01,3.24,19.0,20.0,Elevated,Elevated,"GSshare 1, fastball_avg_speed 95.7, d_velo_last 0.4","BBp 0.0549, IP_prev 173, GSshare 1",3.47
+687396,Brent Headrick,New York Yankees,29,RP,102.0,27.0,3.46,66.0,27.5,3.5,78.3,30.1,2.18,2.46,11.0,13.0,Normal,Normal,"xgap 0.0179, whiff_percent 32.2, fastball_avg_speed 94","whiff_percent 32.2, age 28, era_fip -0.278",3.5
+656945,Tanner Scott,Los Angeles Dodgers,32,RP,98.0,26.0,3.48,62.0,26.4,3.52,63.7,32.7,2.69,2.09,13.0,9.0,Normal,Normal,"fastball_avg_speed 96.8, whiff_percent 33.1, d_velo_last 0.4","BBp 0.0598, whiff_percent 33.1, xgap -0.0112",3.52
+693686,Spencer Miles,Toronto Blue Jays,26,RP,108.0,22.8,3.5,73.0,23.2,3.54,95.7,24.0,2.73,2.65,8.0,14.0,Normal,Normal,"fastball_avg_speed 96.2, Kp 0.24, IP_prev 95.7","BBp 0.0644, age 25, d_velo_last nan",3.54
+676962,Ben Brown,Chicago Cubs,27,RP,105.0,24.1,3.49,70.0,24.5,3.54,68.0,24.5,1.85,2.5,15.0,14.0,Normal,Normal,"fastball_avg_speed 96.1, d_velo_last 0.6, whiff_percent 28.2","age 26, BBp 0.0717, era_fip -0.644",3.54
+701656,Logan Henderson,Milwaukee Brewers,25,SP,112.0,28.1,3.55,77.0,31.3,3.12,98.3,29.6,2.47,3.32,10.0,27.0,Normal,High,"GSshare 1, era_fip -0.852, whiff_percent 26.7","BBp 0.0512, GSshare 1, age 24",3.55
+668881,Hunter Greene,Cincinnati Reds,27,SP,85.0,27.6,3.57,50.0,30.6,3.13,27.7,27.3,6.83,3.57,22.0,13.0,Elevated,Normal,"fastball_avg_speed 98.6, GSshare 1, IP_prev 27.7","d_velo_last -1.2, GSshare 1, age 26",3.57
+805299,Brandyn Garcia,Arizona Diamondbacks,27,RP,87.0,25.9,3.52,52.0,26.3,3.57,51.3,31.2,1.93,2.57,8.0,14.0,Normal,Normal,"fastball_avg_speed 96.4, IP_prev 51.3, xgap -0.000797","BBp 0.0573, d_velo_last -0.6, age 26",3.57
+621242,Edwin Díaz,Los Angeles Dodgers,33,RP,76.0,29.2,3.52,41.0,29.6,3.58,18.7,29.2,8.68,4.44,17.0,5.0,Elevated,Normal,"fastball_avg_speed 97.1, whiff_percent 36.1, xgap 0.018","whiff_percent 36.1, d_velo_last -0.7, xgap 0.018",3.58
+682982,Daniel Espino,Cleveland Guardians,26,RP,68.0,26.7,3.52,33.0,27.1,3.58,15.3,38.5,4.11,3.75,24.0,8.0,High,Normal,"fastball_avg_speed 98.8, xgap 0.035, whiff_percent 36.8","whiff_percent 36.8, age 25, xgap 0.035",3.58
+669093,Jeremiah Estrada,San Diego Padres,28,RP,83.0,30.0,3.54,48.0,30.5,3.59,31.0,30.2,3.48,3.04,11.0,10.0,Normal,Normal,"fastball_avg_speed 97.1, BBp 0.127, whiff_percent 34.1","d_velo_last -2, whiff_percent 34.1, age 27",3.59
+670280,David Bednar,New York Yankees,32,RP,101.0,25.3,3.55,66.0,25.7,3.59,69.3,27.1,2.47,2.61,9.0,13.0,Normal,Normal,"fastball_avg_speed 96.6, age 31, whiff_percent 30.4","d_velo_last -1, BBp 0.0714, whiff_percent 30.4",3.59
+801139,Payton Tolle,Boston Red Sox,24,SP,136.0,27.1,3.6,101.0,30.1,3.18,148.7,28.4,3.03,3.04,15.0,29.0,Normal,High,"GSshare 1, xgap 0.0311, fastball_avg_speed 94.2","d_velo_last -1.3, age 23, GSshare 1",3.6
+607192,Tyler Glasnow,Los Angeles Dodgers,33,SP,106.0,28.1,3.61,71.0,31.3,3.17,74.0,34.0,3.53,2.73,24.0,11.0,High,Normal,"GSshare 1, fastball_avg_speed 95.8, age 32","GSshare 1, whiff_percent 30.5, d_velo_last -0.2",3.61
+669276,Dylan Lee,Atlanta Braves,32,RP,100.0,25.9,3.59,65.0,26.4,3.61,67.0,29.4,3.09,2.14,8.0,14.0,Normal,Normal,"whiff_percent 35.3, age 31, xgap 0.00513","d_velo_last -0.8, whiff_percent 35.3, BBp 0.0649",3.61
+668909,Gavin Williams,Cleveland Guardians,27,SP,169.0,28.2,3.64,134.0,31.3,3.16,184.3,33.2,3.76,3.47,27.0,13.0,High,Normal,"GSshare 1, d_velo_last 1.5, fastball_avg_speed 96.1","IP_prev 184, GSshare 1, age 26",3.64
+681870,Erik Sabrowski,Cleveland Guardians,29,RP,87.0,30.7,3.55,52.0,31.2,3.64,48.3,37.4,2.61,2.81,13.0,6.0,Normal,Normal,"BBp 0.153, whiff_percent 32.7, fastball_avg_speed 94","whiff_percent 32.7, age 28, era_fip -0.203",3.64
+673380,Dedniel Núñez,New York Mets,31,RP,70.0,24.6,3.6,36.0,25.0,3.64,19.0,27.8,3.32,3.73,10.0,17.0,Normal,Elevated,"fastball_avg_speed 96.4, whiff_percent 35, d_velo_last 0.4","BBp 0, whiff_percent 35, era_fip -0.415",3.64
+676263,Jack Dreyer,Los Angeles Dodgers,28,RP,100.0,24.3,3.6,65.0,24.7,3.64,64.7,28.0,3.2,3.41,11.0,9.0,Normal,Normal,"d_velo_last 1.3, IP_prev 64.7, BBp 0.0881","age 27, whiff_percent 27.4, era_fip -0.208",3.64
+594027,Tyron Guerrero,Boston Red Sox,36,RP,80.0,21.9,3.59,45.0,22.3,3.64,40.7,24.7,3.1,2.46,19.0,8.0,Elevated,Normal,"fastball_avg_speed 100, age 35, xgap 0.009","BBp 0.0482, d_velo_last nan, xgap 0.009",3.64
+666661,Juan Morillo,Arizona Diamondbacks,28,RP,96.0,24.5,3.57,61.0,25.0,3.64,64.3,28.0,2.24,2.71,16.0,11.0,Normal,Normal,"fastball_avg_speed 98.7, xgap 0.0251, whiff_percent 28.6","d_velo_last -0.4, age 27, era_fip -0.473",3.64
+680742,Jonathan Bowlan,Philadelphia Phillies,30,RP,93.0,25.9,3.59,58.0,26.4,3.64,56.3,31.9,3.36,3.37,19.0,8.0,Elevated,Normal,"d_velo_last 1.4, fastball_avg_speed 96.6, xgap 0.0137","BBp 0.0655, whiff_percent 32.1, xgap 0.0137",3.64
+690997,Nolan McLean,New York Mets,25,SP,155.0,25.8,3.65,120.0,28.7,3.24,179.7,26.0,3.16,3.59,20.0,18.0,Elevated,Elevated,"GSshare 1, fastball_avg_speed 94.8, d_velo_last 0.5","IP_prev 180, GSshare 1, age 24",3.65
+656876,Drew Rasmussen,Tampa Bay Rays,31,SP,161.0,23.0,3.65,126.0,25.6,3.28,172.0,26.0,2.67,2.81,13.0,23.0,Normal,High,"GSshare 1, age 30, fastball_avg_speed 93.7","BBp 0.0478, IP_prev 172, GSshare 1",3.65
+672282,Reid Detmers,Los Angeles Angels,27,SP,159.0,27.5,3.65,124.0,30.5,3.22,185.0,28.5,3.36,3.01,11.0,30.0,Normal,High,"GSshare 1, fastball_avg_speed 94.3, whiff_percent 29.7","d_velo_last -1.8, IP_prev 185, GSshare 1",3.65
+642100,Gabe Speier,Seattle Mariners,32,RP,89.0,25.0,3.62,54.0,25.5,3.67,46.0,23.7,2.93,3.86,13.0,10.0,Normal,Normal,"fastball_avg_speed 94.9, d_velo_last 0.5, age 31","era_fip -0.926, BBp 0.0789, whiff_percent 27.8",3.67
+642207,Devin Williams,New York Mets,32,RP,86.0,27.6,3.61,52.0,28.0,3.67,40.7,28.3,4.43,3.05,14.0,8.0,Normal,Normal,"xgap 0.0224, whiff_percent 36.3, BBp 0.114","whiff_percent 36.3, d_velo_last -0.4, xgap 0.0224",3.67
+643377,Griffin Jax,Tampa Bay Rays,32,SP,123.0,26.2,3.67,88.0,29.2,3.24,112.3,25.3,3.53,3.76,16.0,19.0,Normal,Elevated,"fastball_avg_speed 95.9, GSshare 0.676, whiff_percent 32.8","d_velo_last -1, whiff_percent 32.8, GSshare 0.676",3.67
+696146,Hagen Smith,Chicago White Sox,23,RP,74.0,28.4,3.62,39.0,28.9,3.68,28.0,37.3,1.29,2.35,7.0,10.0,Normal,Normal,"BBp 0.145, whiff_percent 36.2, IP_prev 28","age 22, whiff_percent 36.2, era_fip -1.06",3.68
+676917,Cade Cavalli,Washington Nationals,28,SP,150.0,25.3,3.69,115.0,28.1,3.28,169.7,28.3,3.02,3.25,21.0,21.0,Elevated,Elevated,"GSshare 1, fastball_avg_speed 96.4, xgap 0.00217","IP_prev 170, GSshare 1, BBp 0.068",3.69
+623465,Evan Phillips,Los Angeles Dodgers,32,RP,74.0,24.8,3.65,39.0,25.2,3.69,26.0,31.1,3.46,3.87,13.0,8.0,Normal,Normal,"d_velo_last 1.1, fastball_avg_speed 95.7, IP_prev 26","BBp 0.0566, era_fip -0.407, whiff_percent 27.3",3.69
+681320,Nate Lavender,New York Mets,27,RP,71.0,25.3,3.67,36.0,25.7,3.71,21.7,32.9,1.66,1.85,5.0,14.0,Normal,Normal,"IP_prev 21.7, whiff_percent 26.6, era_fip -0.192","BBp 0.0506, age 26, fastball_avg_speed 92.4",3.71
+656546,Jeff Hoffman,Minnesota Twins,34,RP,100.0,28.2,3.65,65.0,28.6,3.71,66.0,34.9,3.55,2.48,16.0,7.0,Normal,Normal,"fastball_avg_speed 96.4, whiff_percent 35.4, age 33","whiff_percent 35.4, d_velo_last -0.1, xgap 0.0102",3.71
+691587,Eury Pérez,Miami Marlins,24,SP,149.0,25.7,3.71,114.0,28.6,3.29,159.0,25.8,3.91,4.07,27.0,15.0,High,Normal,"fastball_avg_speed 97.9, GSshare 0.967, d_velo_last 0.4","age 23, GSshare 0.967, IP_prev 159",3.71
+666374,Matt Brash,Seattle Mariners,29,RP,73.0,24.0,3.66,38.0,24.4,3.72,16.7,23.4,0.54,2.92,16.0,10.0,Normal,Normal,"fastball_avg_speed 96.6, d_velo_last 0.9, IP_prev 16.7","era_fip -2.38, whiff_percent 31.3, age 28",3.72
+594798,Jacob deGrom,Texas Rangers,39,SP,159.0,25.9,3.73,124.0,28.7,3.28,162.7,30.1,4.2,3.11,30.0,12.0,High,Normal,"GSshare 1, fastball_avg_speed 97.4, age 38","GSshare 1, IP_prev 163, BBp 0.0689",3.73
+669302,Logan Gilbert,Seattle Mariners,30,SP,166.0,26.6,3.74,131.0,29.6,3.29,186.0,27.3,3.73,3.83,25.0,20.0,High,Elevated,"GSshare 1, fastball_avg_speed 95.6, d_velo_last 0.4","IP_prev 186, GSshare 1, BBp 0.0653",3.74
+657277,Logan Webb,San Francisco Giants,30,SP,161.0,21.2,3.74,126.0,23.6,3.4,160.7,20.1,4.31,3.45,11.0,25.0,Normal,High,"GSshare 1, Kp 0.201, age 29","BBp 0.0614, GSshare 1, d_velo_last -0.8",3.74
+656464,Kevin Ginkel,Arizona Diamondbacks,33,RP,96.0,23.1,3.69,61.0,23.5,3.74,67.7,26.2,4.12,3.5,15.0,9.0,Normal,Normal,"fastball_avg_speed 95.6, d_velo_last 0.8, age 32","BBp 0.0618, whiff_percent 28.9, xgap 0.00689",3.74
+694037,Daniel Palencia,Chicago Cubs,27,RP,80.0,24.1,3.7,45.0,24.5,3.75,29.7,24.4,3.64,4.04,15.0,10.0,Normal,Normal,"fastball_avg_speed 99.3, IP_prev 29.7, BBp 0.0894","age 26, d_velo_last -0.4, era_fip -0.403",3.75
+686613,Hunter Brown,Houston Astros,28,SP,132.0,26.1,3.75,97.0,29.0,3.33,107.3,27.5,3.19,3.77,26.0,13.0,High,Normal,"GSshare 1, fastball_avg_speed 95.9, BBp 0.122","GSshare 1, age 27, era_fip -0.584",3.75
+686580,Justin Slaten,Boston Red Sox,29,RP,79.0,22.8,3.72,44.0,23.1,3.76,31.3,28.5,4.6,3.04,10.0,10.0,Normal,Normal,"fastball_avg_speed 94.7, d_velo_last 0.4, IP_prev 31.3","BBp 0.0584, age 28, whiff_percent 27",3.76
+663158,Robert Suarez,Atlanta Braves,36,RP,84.0,20.9,3.73,49.0,21.3,3.77,34.0,20.0,1.06,2.48,10.0,12.0,Normal,Normal,"fastball_avg_speed 98.5, age 35, IP_prev 34","BBp 0.0462, era_fip -1.42, d_velo_last -0.5",3.77
+608331,Max Fried,New York Yankees,33,SP,136.0,21.8,3.77,101.0,24.2,3.43,112.7,24.0,2.8,2.65,15.0,20.0,Normal,Elevated,"GSshare 1, age 32, fastball_avg_speed 93.6","d_velo_last -1.1, GSshare 1, BBp 0.076",3.77
+690829,Ben Joyce,Los Angeles Angels,26,RP,68.0,22.6,3.71,33.0,23.0,3.78,15.3,29.5,4.11,3.56,22.0,4.0,Elevated,Normal,"fastball_avg_speed 99.5, d_velo_last 1.3, BBp 0.148","age 25, whiff_percent 29.5, xgap -0.0334",3.78
+664991,Grant Wolfram,Baltimore Orioles,30,RP,89.0,23.5,3.73,54.0,23.9,3.78,52.3,27.0,4.3,2.66,13.0,10.0,Normal,Normal,"xgap 0.0372, fastball_avg_speed 95.8, IP_prev 52.3","BBp 0.0708, d_velo_last -0.2, xgap 0.0372",3.78
+641329,Bryan Baker,Tampa Bay Rays,32,RP,98.0,24.5,3.75,63.0,24.9,3.8,62.3,25.8,1.44,3.07,11.0,11.0,Normal,Normal,"fastball_avg_speed 96.5, age 31, IP_prev 62.3","era_fip -1.62, d_velo_last -0.4, whiff_percent 27.7",3.8
+669432,Trevor Rogers,Baltimore Orioles,29,SP,156.0,21.2,3.81,121.0,23.6,3.44,169.7,22.5,4.03,3.45,18.0,19.0,Elevated,Elevated,"GSshare 1, d_velo_last 1.5, Kp 0.225","BBp 0.0558, IP_prev 170, GSshare 1",3.81
+694361,Will Klein,Los Angeles Dodgers,27,RP,82.0,24.0,3.73,47.0,24.4,3.81,41.7,25.9,3.67,3.41,21.0,7.0,Elevated,Normal,"fastball_avg_speed 97.3, d_velo_last 0.8, xgap 0.0222","age 26, xgap 0.0222, whiff_percent 24.4",3.81
+656848,Michael Petersen,Miami Marlins,33,RP,95.0,24.4,3.74,60.0,24.8,3.81,65.7,30.1,3.02,3.13,17.0,6.0,Normal,Normal,"fastball_avg_speed 97.8, d_velo_last 0.5, BBp 0.108","whiff_percent 28.3, era_fip -0.115, xgap -0.0185",3.81
+656794,Sean Newcomb,Chicago White Sox,34,RP,114.0,20.8,3.76,79.0,21.1,3.83,90.3,22.6,3.09,3.21,17.0,7.0,Normal,Normal,"d_velo_last 2.2, age 33, BBp 0.0914","Kp 0.226, era_fip -0.122, fastball_avg_speed 93.5",3.83
+700712,Walbert Ureña,Los Angeles Angels,23,SP,134.0,22.6,3.83,99.0,25.1,3.46,148.3,22.7,2.97,3.62,26.0,17.0,High,Elevated,"fastball_avg_speed 98.1, GSshare 0.931, BBp 0.109","age 22, GSshare 0.931, IP_prev 148",3.83
+805345,Trent Harris,San Francisco Giants,28,RP,72.0,24.0,3.78,37.0,24.4,3.84,23.3,28.7,2.31,2.24,11.0,11.0,Normal,Normal,"xgap 0.04, IP_prev 23.3, fastball_avg_speed 94","BBp 0.0745, age 27, xgap 0.04",3.84
+690986,Kyle Harrison,Milwaukee Brewers,25,SP,121.0,25.5,3.84,86.0,28.4,3.4,115.7,27.9,4.2,4.02,20.0,17.0,Elevated,Elevated,"GSshare 0.857, d_velo_last 0.7, xgap 0.0154","age 24, GSshare 0.857, BBp 0.0713",3.84
+596133,Luke Weaver,Pittsburgh Pirates,33,RP,97.0,24.7,3.79,62.0,25.1,3.84,60.3,27.3,2.69,2.97,9.0,13.0,Normal,Normal,"age 32, fastball_avg_speed 94.4, whiff_percent 31.2","BBp 0.0672, whiff_percent 31.2, d_velo_last -0.3",3.84
+669923,George Kirby,Seattle Mariners,29,SP,160.0,21.3,3.84,125.0,23.6,3.45,174.7,20.0,4.33,3.9,26.0,19.0,High,Elevated,"GSshare 1, fastball_avg_speed 96.3, xgap 0.0121","IP_prev 175, GSshare 1, BBp 0.0634",3.84
+686934,Alex McFarlane,Philadelphia Phillies,26,RP,70.0,22.6,3.78,34.0,23.0,3.84,19.0,25.3,2.84,3.47,13.0,10.0,Normal,Normal,"fastball_avg_speed 99.3, IP_prev 19, whiff_percent 27.9","age 25, era_fip -0.626, whiff_percent 27.9",3.84
+669165,Kyle Hurt,Los Angeles Dodgers,29,RP,83.0,24.8,3.79,48.0,25.3,3.86,45.7,29.3,4.14,3.56,15.0,8.0,Normal,Normal,"fastball_avg_speed 96.5, BBp 0.116, whiff_percent 34.2","whiff_percent 34.2, age 28, d_velo_last nan",3.86
+666142,Cole Ragans,Kansas City Royals,29,SP,84.0,28.9,3.86,49.0,32.1,3.38,35.3,29.8,4.84,6.18,32.0,11.0,High,Normal,"GSshare 1, BBp 0.152, fastball_avg_speed 94.5","GSshare 1, era_fip -1.34, whiff_percent 32.8",3.86
+676684,Will Vest,Detroit Tigers,32,RP,80.0,22.0,3.8,45.0,22.4,3.86,26.7,23.3,6.07,3.4,10.0,8.0,Normal,Normal,"fastball_avg_speed 96.1, age 31, IP_prev 26.7","d_velo_last -0.8, Kp 0.233, whiff_percent 26.4",3.86
+624133,Ranger Suarez,Boston Red Sox,31,SP,150.0,21.6,3.86,115.0,24.0,3.5,148.3,22.9,3.22,3.16,16.0,18.0,Normal,Elevated,"GSshare 1, d_velo_last 0.8, age 30","fastball_avg_speed 89.9, GSshare 1, IP_prev 148",3.86
+605540,Brandon Woodruff,Milwaukee Brewers,34,SP,89.0,25.8,3.86,54.0,28.6,3.44,45.3,27.0,2.98,3.19,15.0,19.0,Normal,Elevated,"GSshare 1, age 33, IP_prev 45.3","BBp 0.0575, GSshare 1, d_velo_last -0.8",3.86
+669622,Anthony Bender,Miami Marlins,32,RP,82.0,22.6,3.8,47.0,23.0,3.87,34.3,29.3,2.62,2.4,9.0,8.0,Normal,Normal,"fastball_avg_speed 96.3, age 31, IP_prev 34.3","d_velo_last -0.2, xgap -0.029, BBp 0.0857",3.87
+703725,Luis Gastelum,St. Louis Cardinals,25,RP,78.0,25.1,3.82,43.0,25.5,3.87,36.7,28.9,4.42,3.97,8.0,14.0,Normal,Normal,"whiff_percent 34.7, IP_prev 36.7, fastball_avg_speed 93.9","age 24, whiff_percent 34.7, BBp 0.0789",3.87
+686218,Emmet Sheehan,Los Angeles Dodgers,27,SP,124.0,27.1,3.89,88.0,30.1,3.44,112.3,28.0,4.57,4.27,17.0,24.0,Normal,High,"GSshare 0.957, fastball_avg_speed 94.7, xgap 0.014","d_velo_last -1.2, GSshare 0.957, BBp 0.0699",3.89
+663460,Kris Bubic,Los Angeles Dodgers,29,SP,99.0,23.6,3.89,64.0,26.2,3.5,55.0,24.8,3.76,3.54,14.0,13.0,Normal,Normal,"BBp 0.115, GSshare 0.643, IP_prev 55","fastball_avg_speed 92, d_velo_last -0.3, GSshare 0.643",3.89
+656641,Jacob Latz,Texas Rangers,31,RP,105.0,23.5,3.84,70.0,23.9,3.9,72.0,30.6,2.12,2.84,10.0,10.0,Normal,Normal,"d_velo_last 0.6, fastball_avg_speed 94.6, whiff_percent 30.3","whiff_percent 30.3, era_fip -0.711, BBp 0.0849",3.9
+689296,Anthony Nunez,Baltimore Orioles,25,RP,90.0,24.0,3.83,55.0,24.4,3.9,59.7,25.9,4.07,3.49,10.0,11.0,Normal,Normal,"fastball_avg_speed 95.3, whiff_percent 32.8, BBp 0.102","age 24, whiff_percent 32.8, d_velo_last nan",3.9
+678606,José A. Ferrer,Seattle Mariners,27,RP,100.0,19.6,3.84,65.0,19.9,3.9,64.7,18.3,4.18,4.09,13.0,13.0,Normal,Normal,"fastball_avg_speed 97.7, xgap 0.0166, Kp 0.183","BBp 0.0678, Kp 0.183, age 26",3.9
+689266,Dylan Dodd,Atlanta Braves,29,RP,88.0,23.3,3.86,53.0,23.7,3.9,49.7,27.3,2.54,3.82,10.0,11.0,Normal,Normal,"d_velo_last 1.8, whiff_percent 29.8, IP_prev 49.7","era_fip -1.29, fastball_avg_speed 90.8, BBp 0.0722",3.9
+665622,Luis Medina,Athletics,28,RP,96.0,25.1,3.84,62.0,25.5,3.91,73.0,29.3,3.08,3.57,16.0,8.0,Normal,Normal,"fastball_avg_speed 97.2, BBp 0.123, xgap 0.00689","whiff_percent 30.3, age 27, era_fip -0.483",3.91
+683769,Hunter Gaddis,Cleveland Guardians,29,RP,97.0,22.4,3.85,62.0,22.7,3.91,60.3,22.2,2.98,3.96,12.0,12.0,Normal,Normal,"fastball_avg_speed 95, d_velo_last 0.4, whiff_percent 29.6","era_fip -0.978, whiff_percent 29.6, Kp 0.222",3.91
+628452,Raisel Iglesias,Atlanta Braves,37,RP,97.0,22.7,3.87,62.0,23.0,3.91,60.0,26.8,2.55,3.17,11.0,11.0,Normal,Normal,"age 36, fastball_avg_speed 94.7, whiff_percent 30.6","BBp 0.0711, d_velo_last -0.4, whiff_percent 30.6",3.91
+687570,Connor Prielipp,Minnesota Twins,26,SP,123.0,23.2,3.92,88.0,25.8,3.52,125.7,23.9,4.87,3.73,19.0,16.0,Elevated,Elevated,"GSshare 0.917, fastball_avg_speed 95.4, xgap 0.007","GSshare 0.917, age 25, IP_prev 126",3.92
+696062,Wilber Dotel,Pittsburgh Pirates,24,RP,81.0,21.9,3.86,46.0,22.2,3.92,42.3,22.5,4.46,3.22,11.0,11.0,Normal,Normal,"fastball_avg_speed 96.3, IP_prev 42.3, BBp 0.0879","age 23, Kp 0.225, d_velo_last nan",3.92
+601713,Nick Pivetta,San Diego Padres,34,SP,96.0,24.5,3.92,60.0,27.2,3.49,34.7,30.0,2.86,2.21,17.0,13.0,Normal,Normal,"GSshare 1, age 33, IP_prev 34.7","BBp 0.0571, GSshare 1, fastball_avg_speed 93.3",3.92
+695380,Alex Hoppe,Baltimore Orioles,28,RP,81.0,22.6,3.86,46.0,23.0,3.93,42.7,24.5,4.43,3.43,15.0,7.0,Normal,Normal,"fastball_avg_speed 98.4, BBp 0.104, IP_prev 42.7","age 27, d_velo_last nan, xgap 0.002",3.93
+642397,Gregory Soto,Pittsburgh Pirates,32,RP,100.0,24.0,3.86,64.0,24.4,3.94,67.0,27.7,3.63,3.32,15.0,8.0,Normal,Normal,"fastball_avg_speed 96.8, xgap 0.0108, BBp 0.102","d_velo_last -0.3, whiff_percent 28.7, xgap 0.0108",3.94
+674841,Andrew Alvarez,Washington Nationals,28,SP,119.0,22.8,3.94,84.0,25.3,3.56,112.7,24.1,3.43,3.32,15.0,12.0,Normal,Normal,"d_velo_last 0.9, GSshare 0.68, BBp 0.108","fastball_avg_speed 92, GSshare 0.68, age 27",3.94
+642528,Jonathan Loáisiga,Arizona Diamondbacks,32,RP,96.0,18.3,3.9,62.0,18.6,3.94,67.0,18.4,2.42,2.88,18.0,11.0,Elevated,Normal,"fastball_avg_speed 97.4, d_velo_last 1, xgap 0.00948","BBp 0.0498, Kp 0.184, era_fip -0.458",3.94
+664854,Ryan Helsley,Baltimore Orioles,32,RP,73.0,24.0,3.88,38.0,24.4,3.95,15.3,30.9,4.11,4.66,25.0,6.0,High,Normal,"fastball_avg_speed 99.2, BBp 0.132, xgap 0.0198","whiff_percent 33.1, d_velo_last -0.4, era_fip -0.556",3.95
+677053,Andrew Nardi,Miami Marlins,28,RP,71.0,25.4,3.89,36.0,25.8,3.95,22.7,27.3,5.16,4.6,13.0,9.0,Normal,Normal,"xgap 0.0165, BBp 0.111, fastball_avg_speed 94.4","whiff_percent 30.7, age 27, d_velo_last nan",3.95
+702193,Andrew Morris,Minnesota Twins,25,RP,97.0,21.1,3.89,62.0,21.5,3.95,73.7,21.5,4.4,3.29,11.0,12.0,Normal,Normal,"fastball_avg_speed 95.6, xgap 0.019, Kp 0.215","age 24, Kp 0.215, d_velo_last nan",3.95
+554430,Zack Wheeler,Philadelphia Phillies,37,SP,156.0,26.2,3.95,121.0,29.1,3.51,162.0,29.9,3.0,3.35,22.0,19.0,Elevated,Elevated,"GSshare 1, age 36, fastball_avg_speed 94.7","d_velo_last -1, GSshare 1, IP_prev 162",3.95
+657746,Joe Ryan,Minnesota Twins,31,SP,149.0,24.9,3.96,114.0,27.6,3.53,144.7,25.9,3.79,3.7,18.0,22.0,Elevated,High,"GSshare 1, xgap 0.00825, age 30","BBp 0.0505, GSshare 1, IP_prev 145",3.96
+693855,Ian Seymour,Tampa Bay Rays,28,RP,132.0,26.1,3.93,97.0,26.5,3.96,132.7,28.7,4.21,4.09,9.0,18.0,Normal,Elevated,"d_velo_last 0.5, xgap 0.00545, whiff_percent 28.9","BBp 0.0653, fastball_avg_speed 90.7, IP_prev 133",3.96
+663556,Shane McClanahan,Tampa Bay Rays,30,SP,119.0,21.0,3.97,84.0,23.4,3.6,118.0,21.8,3.36,3.5,18.0,17.0,Elevated,Elevated,"GSshare 1, fastball_avg_speed 95.6, Kp 0.218","GSshare 1, IP_prev 118, Kp 0.218",3.97
+681035,Christian Scott,New York Mets,28,SP,115.0,25.6,3.97,80.0,28.4,3.54,110.0,28.3,3.85,3.61,21.0,15.0,Elevated,Normal,"GSshare 1, BBp 0.0992, xgap 0.00403","GSshare 1, age 27, IP_prev 110",3.97
+681911,Alex Vesia,Los Angeles Dodgers,31,RP,95.0,28.0,3.9,60.0,28.4,3.97,58.0,31.2,2.64,3.1,9.0,9.0,Normal,Normal,"BBp 0.135, whiff_percent 32.2, age 30","d_velo_last -0.6, whiff_percent 32.2, fastball_avg_speed 92.5",3.97
+689147,Orion Kerkering,Philadelphia Phillies,26,RP,95.0,23.6,3.89,60.0,24.0,3.97,58.0,23.5,4.97,4.17,13.0,8.0,Normal,Normal,"fastball_avg_speed 97, BBp 0.127, xgap 0.00629","age 25, d_velo_last -0.3, xgap 0.00629",3.97
+666171,Ryan Zeferjahn,Chicago Cubs,29,RP,100.0,26.8,3.88,66.0,27.3,3.97,69.7,30.9,3.88,3.82,27.0,4.0,High,Normal,"d_velo_last 2.3, fastball_avg_speed 96.1, BBp 0.132","whiff_percent 31.4, age 28, xgap 0.0146",3.97
+671737,Taj Bradley,Minnesota Twins,26,SP,163.0,24.8,3.98,128.0,27.6,3.54,178.3,27.4,3.73,3.82,20.0,16.0,Elevated,Elevated,"GSshare 1, d_velo_last 0.5, fastball_avg_speed 94.4","IP_prev 178, GSshare 1, age 25",3.98
+681217,Chase Silseth,Texas Rangers,27,RP,91.0,25.0,3.91,56.0,25.4,3.99,60.0,27.3,3.6,3.93,18.0,8.0,Elevated,Normal,"fastball_avg_speed 95.7, BBp 0.129, d_velo_last 0.6","whiff_percent 33, age 26, era_fip -0.333",3.99
+676534,Calvin Faucher,Miami Marlins,31,RP,100.0,22.4,3.9,65.0,22.8,3.99,68.3,24.8,3.56,2.95,13.0,6.0,Normal,Normal,"d_velo_last 0.8, BBp 0.126, fastball_avg_speed 94.2","xgap -0.0167, whiff_percent 25.6, Kp 0.248",3.99
+695611,Gage Jump,Athletics,24,SP,109.0,24.0,3.99,74.0,26.7,3.57,98.7,24.7,5.47,4.01,25.0,13.0,High,Normal,"GSshare 1, fastball_avg_speed 96.1, xgap 0.014","age 23, GSshare 1, d_velo_last nan",3.99
+687562,Jake Bennett,Boston Red Sox,26,SP,117.0,20.2,3.99,82.0,22.4,3.63,113.3,20.0,3.65,3.51,13.0,27.0,Normal,High,"GSshare 0.95, Kp 0.2, xgap 0","BBp 0.0462, GSshare 0.95, age 25",3.99
+681517,Kyle Leahy,St. Louis Cardinals,30,SP,139.0,20.8,4.01,104.0,23.1,3.64,140.0,22.1,3.66,3.59,13.0,23.0,Normal,High,"GSshare 1, fastball_avg_speed 94.6, Kp 0.221","d_velo_last -1.2, GSshare 1, BBp 0.0688",4.01
+670329,Rico Garcia,Baltimore Orioles,33,RP,97.0,23.3,3.96,62.0,23.7,4.01,67.0,25.7,3.09,3.89,13.0,11.0,Normal,Normal,"fastball_avg_speed 95.4, age 32, whiff_percent 31.6","whiff_percent 31.6, era_fip -0.801, d_velo_last -0.1",4.01
+669330,Tyler Wells,Tampa Bay Rays,32,RP,98.0,22.8,3.97,63.0,23.1,4.01,72.0,26.0,2.38,3.38,6.0,16.0,Normal,Elevated,"age 31, whiff_percent 29.3, IP_prev 72","BBp 0.065, era_fip -1, d_velo_last -0.4",4.01
+670036,Matt Festa,Cleveland Guardians,34,RP,99.0,21.9,3.95,64.0,22.2,4.01,66.7,23.9,3.78,3.61,11.0,10.0,Normal,Normal,"d_velo_last 0.7, age 33, IP_prev 66.7","BBp 0.0727, fastball_avg_speed 92.3, whiff_percent 27.4",4.01
+675660,Shane Drohan,Milwaukee Brewers,28,SP,122.0,22.8,4.01,87.0,25.3,3.61,124.7,23.7,4.19,3.73,16.0,16.0,Normal,Elevated,"xgap 0.021, fastball_avg_speed 94.1, GSshare 0.576","IP_prev 125, age 27, GSshare 0.576",4.01
+681544,Wyatt Olds,Boston Red Sox,27,RP,68.0,23.8,3.94,33.0,24.2,4.01,15.7,29.4,1.15,4.12,14.0,12.0,Normal,Normal,"fastball_avg_speed 95.1, BBp 0.118, whiff_percent 33.1","era_fip -2.97, whiff_percent 33.1, age 26",4.01
+665660,Elvis Alvarado,Athletics,28,RP,92.0,25.3,3.95,57.0,25.7,4.02,55.3,28.4,3.9,4.56,17.0,9.0,Normal,Normal,"fastball_avg_speed 98.5, BBp 0.109, whiff_percent 32.2","whiff_percent 32.2, era_fip -0.66, age 27",4.02
+687330,Kevin Kelly,Tampa Bay Rays,29,RP,101.0,21.0,3.99,66.0,21.3,4.02,73.7,22.6,2.44,3.02,5.0,17.0,Normal,Elevated,"d_velo_last 0.6, IP_prev 73.7, Kp 0.226","BBp 0.0394, fastball_avg_speed 91.2, era_fip -0.575",4.02
+669062,Erik Miller,Boston Red Sox,29,RP,89.0,25.8,3.92,54.0,26.3,4.02,51.3,32.6,2.98,3.26,17.0,6.0,Normal,Normal,"fastball_avg_speed 96.9, BBp 0.15, whiff_percent 33.1","whiff_percent 33.1, d_velo_last -0.4, age 28",4.02
+807739,Kade Anderson,Seattle Mariners,22,SP,78.0,21.9,4.02,43.0,24.3,3.64,35.7,21.9,3.79,3.52,15.0,22.0,Normal,High,"GSshare 1, IP_prev 35.7, xgap 0.001","age 21, BBp 0.0616, GSshare 1",4.02
+670990,Yohan Ramírez,Pittsburgh Pirates,32,RP,106.0,24.7,3.93,71.0,25.1,4.02,85.0,28.2,2.86,3.36,15.0,7.0,Normal,Normal,"fastball_avg_speed 96.1, BBp 0.122, age 31","era_fip -0.5, whiff_percent 27.1, xgap -0.00495",4.02
+668933,Graham Ashcraft,Cincinnati Reds,29,RP,84.0,21.1,3.95,49.0,21.4,4.03,35.3,26.5,4.08,3.69,22.0,4.0,Elevated,Normal,"fastball_avg_speed 96.9, BBp 0.159, d_velo_last 0.6","whiff_percent 28.1, age 28, xgap 0.00642",4.03
+699044,Miguel Ullola,Houston Astros,25,RP,68.0,22.7,3.97,33.0,23.0,4.03,16.7,25.8,2.16,4.0,10.0,15.0,Normal,Normal,"fastball_avg_speed 94.8, IP_prev 16.7, era_fip -1.84","era_fip -1.84, age 24, whiff_percent 27.4",4.03
+650960,Daniel Duarte,New York Mets,30,RP,75.0,23.1,3.98,40.0,23.5,4.03,29.7,26.8,2.12,3.2,5.0,14.0,Normal,Normal,"IP_prev 29.7, era_fip -1.08, age 29","BBp 0.0625, era_fip -1.08, fastball_avg_speed 92",4.03
+669022,MacKenzie Gore,Texas Rangers,28,SP,162.0,23.8,4.03,128.0,26.5,3.61,173.0,23.2,4.58,3.87,20.0,18.0,Elevated,Elevated,"GSshare 1, fastball_avg_speed 94.7, BBp 0.0947","IP_prev 173, GSshare 1, age 27",4.03
+666808,Camilo Doval,San Francisco Giants,29,RP,97.0,23.5,3.93,62.0,23.9,4.03,60.7,24.2,4.15,4.2,23.0,7.0,Elevated,Normal,"fastball_avg_speed 98.2, BBp 0.121, d_velo_last 0.6","whiff_percent 29.4, age 28, xgap 0.0138",4.03
+667297,Tommy Nance,Minnesota Twins,36,RP,93.0,22.4,3.97,58.0,22.8,4.03,59.7,26.4,3.92,3.82,10.0,8.0,Normal,Normal,"age 35, fastball_avg_speed 94.5, BBp 0.093","whiff_percent 26.1, d_velo_last 0, xgap -0.0279",4.03
+680899,Erik Tolman,Washington Nationals,28,RP,68.0,22.4,3.97,33.0,22.8,4.04,15.3,25.4,2.93,3.49,17.0,7.0,Normal,Normal,"fastball_avg_speed 96.8, BBp 0.134, IP_prev 15.3","age 27, era_fip -0.556, whiff_percent 29.1",4.04
+595345,Steven Okert,Houston Astros,35,RP,101.0,23.5,3.99,66.0,23.9,4.04,67.7,26.1,2.13,3.23,6.0,19.0,Normal,Elevated,"age 34, whiff_percent 30.8, IP_prev 67.7","BBp 0.0536, d_velo_last -1, era_fip -1.1",4.04
+805123,AJ Blubaugh,Houston Astros,26,RP,111.0,23.1,3.99,76.0,23.5,4.05,96.0,23.4,3.66,4.31,12.0,10.0,Normal,Normal,"d_velo_last 0.9, fastball_avg_speed 95.1, BBp 0.105","age 25, era_fip -0.652, whiff_percent 28.4",4.05
+690978,Dax Fulton,Miami Marlins,25,RP,74.0,22.3,3.98,39.0,22.7,4.05,28.7,23.8,3.77,3.2,11.0,9.0,Normal,Normal,"BBp 0.123, fastball_avg_speed 95, IP_prev 28.7","age 24, d_velo_last nan, whiff_percent 26.8",4.05
+680736,Justin Wrobleski,Los Angeles Dodgers,26,SP,137.0,21.5,4.05,102.0,23.9,3.66,140.0,20.4,3.66,4.14,11.0,24.0,Normal,High,"GSshare 0.786, fastball_avg_speed 94.6, Kp 0.204","BBp 0.0536, age 25, IP_prev 140",4.05
+677960,Ryan Weathers,New York Yankees,27,SP,132.0,23.5,4.05,98.0,26.2,3.64,137.3,25.2,3.6,3.62,12.0,28.0,Normal,High,"GSshare 1, fastball_avg_speed 95.3, whiff_percent 27.1","d_velo_last -1.8, GSshare 1, BBp 0.0669",4.05
+668873,Caleb Kilian,Philadelphia Phillies,30,RP,84.0,23.3,4.0,49.0,23.7,4.06,47.7,26.8,4.91,3.83,13.0,8.0,Normal,Normal,"fastball_avg_speed 96.1, BBp 0.105, xgap 0.00751","whiff_percent 27.4, d_velo_last nan, xgap 0.00751",4.06
+688158,David Morgan,San Diego Padres,27,RP,81.0,23.2,3.98,46.0,23.6,4.06,33.3,24.1,3.78,3.88,19.0,7.0,Elevated,Normal,"fastball_avg_speed 97.4, BBp 0.136, xgap 0.0206","age 26, whiff_percent 28.3, xgap 0.0206",4.06
+813349,Connelly Early,Washington Nationals,25,SP,109.0,24.2,4.06,74.0,26.9,3.64,94.7,23.5,3.33,4.54,17.0,22.0,Normal,High,"GSshare 1, era_fip -1.21, BBp 0.085","GSshare 1, age 24, era_fip -1.21",4.06
+689254,Mason Fluharty,Toronto Blue Jays,25,RP,97.0,23.9,4.0,62.0,24.3,4.06,62.7,24.7,3.3,3.66,9.0,13.0,Normal,Normal,"d_velo_last 0.6, BBp 0.106, xgap 0.00836","age 24, fastball_avg_speed 90.6, whiff_percent 29.8",4.06
+621074,Michael Rucker,Seattle Mariners,33,RP,82.0,23.5,4.0,47.0,23.9,4.06,43.7,26.9,5.56,3.9,10.0,8.0,Normal,Normal,"age 32, fastball_avg_speed 94, IP_prev 43.7","d_velo_last nan, xgap 0.002, whiff_percent 25.9",4.06
+682825,Luis Mey,Cincinnati Reds,26,RP,79.0,25.1,3.97,44.0,25.5,4.06,34.7,30.3,6.23,3.59,12.0,6.0,Normal,Normal,"fastball_avg_speed 98.2, BBp 0.133, IP_prev 34.7","d_velo_last -1, age 25, whiff_percent 29.5",4.06
+694477,Chad Patrick,Milwaukee Brewers,28,RP,125.0,21.8,3.99,90.0,22.2,4.06,106.0,21.1,3.4,4.17,13.0,10.0,Normal,Normal,"d_velo_last 1.8, BBp 0.107, Kp 0.211","era_fip -0.769, age 27, fastball_avg_speed 92.2",4.06
+694335,Matt Svanson,St. Louis Cardinals,28,RP,88.0,22.4,4.0,53.0,22.8,4.07,43.3,19.8,7.27,4.3,7.0,8.0,Normal,Normal,"fastball_avg_speed 95.2, BBp 0.101, IP_prev 43.3","d_velo_last -0.8, Kp 0.198, age 27",4.07
+680916,Franco Aleman,Cleveland Guardians,27,RP,71.0,23.6,4.0,36.0,23.9,4.07,22.3,27.2,4.43,4.8,16.0,10.0,Normal,Normal,"xgap 0.04, fastball_avg_speed 96.1, IP_prev 22.3","age 26, era_fip -0.368, xgap 0.04",4.07
+642048,Tayler Saucedo,Los Angeles Angels,34,RP,72.0,22.1,4.0,37.0,22.5,4.07,21.3,29.9,2.53,2.68,16.0,7.0,Normal,Normal,"d_velo_last 1.6, age 33, xgap 0.0128","whiff_percent 31.2, fastball_avg_speed 91.8, BBp 0.0805",4.07
+681916,Dylan Smith,San Francisco Giants,27,RP,81.0,21.8,3.99,46.0,22.2,4.07,39.7,25.4,3.86,3.63,14.0,6.0,Normal,Normal,"d_velo_last 1, fastball_avg_speed 95.4, BBp 0.124","age 26, xgap -0.018, whiff_percent 24.9",4.07
+650556,Bryan Abreu,Houston Astros,30,RP,98.0,28.3,4.0,63.0,28.7,4.08,62.7,29.9,3.73,4.62,11.0,11.0,Normal,Normal,"BBp 0.153, fastball_avg_speed 96.2, whiff_percent 36.4","d_velo_last -2.2, whiff_percent 36.4, era_fip -0.882",4.08
+663893,Brendon Little,Toronto Blue Jays,30,RP,81.0,26.0,3.99,46.0,26.4,4.08,28.3,33.3,6.35,4.93,30.0,3.0,High,Normal,"BBp 0.189, d_velo_last 1.6, whiff_percent 40.6","whiff_percent 40.6, xgap 0.0241, age 29",4.08
+664076,Garrett Cleavinger,Tampa Bay Rays,33,RP,87.0,26.3,4.01,52.0,26.8,4.08,41.3,29.8,4.79,4.12,13.0,7.0,Normal,Normal,"fastball_avg_speed 95.6, BBp 0.122, age 32","d_velo_last -0.6, whiff_percent 31.6, xgap -0.00331",4.08
+681810,Austin Warren,New York Mets,31,RP,86.0,22.7,4.0,51.0,23.1,4.08,50.3,25.5,4.11,4.07,15.0,6.0,Normal,Normal,"d_velo_last 1.4, BBp 0.111, IP_prev 50.3","whiff_percent 26, xgap -0.0105, era_fip 0.0394",4.08
+669084,DL Hall,Milwaukee Brewers,28,RP,94.0,22.3,3.99,60.0,22.7,4.08,61.3,26.6,1.91,3.88,16.0,6.0,Normal,Normal,"d_velo_last 1.8, BBp 0.145, fastball_avg_speed 94.6","era_fip -1.97, age 27, whiff_percent 25.2",4.08
+543037,Gerrit Cole,New York Yankees,36,SP,124.0,22.6,4.08,88.0,25.1,3.66,127.0,25.2,3.61,3.93,25.0,16.0,High,Elevated,"GSshare 1, fastball_avg_speed 96.3, age 35","BBp 0.0482, GSshare 1, IP_prev 127",4.08
+689818,David Sandlin,Chicago White Sox,26,SP,80.0,22.8,4.09,45.0,25.4,3.68,40.3,24.0,5.58,4.41,17.0,14.0,Elevated,Normal,"GSshare 0.75, fastball_avg_speed 94.7, xgap 0.01","age 25, GSshare 0.75, BBp 0.0778",4.09
+804636,Jonah Tong,New York Mets,24,SP,77.0,24.0,4.09,42.0,26.7,3.68,30.7,25.4,3.82,3.3,11.0,17.0,Normal,Elevated,"BBp 0.104, xgap 0.00957, fastball_avg_speed 94.2","d_velo_last -1.5, age 23, whiff_percent 27.8",4.09
+676974,Max Meyer,Miami Marlins,28,SP,122.0,23.7,4.09,87.0,26.3,3.67,111.0,26.2,2.68,3.51,21.0,18.0,Elevated,Elevated,"GSshare 1, fastball_avg_speed 94.6, BBp 0.0887","GSshare 1, era_fip -0.829, age 27",4.09
+695549,Jackson Jobe,Detroit Tigers,24,SP,88.0,22.5,4.09,53.0,25.0,3.68,46.0,26.4,3.91,4.16,27.0,14.0,High,Normal,"GSshare 1, fastball_avg_speed 96.5, d_velo_last 0.6","age 23, GSshare 1, era_fip -0.252",4.09
+666974,Yennier Cano,Baltimore Orioles,33,RP,91.0,20.6,4.02,56.0,21.0,4.09,49.7,22.1,2.9,2.78,11.0,11.0,Normal,Normal,"fastball_avg_speed 95.1, age 32, IP_prev 49.7","BBp 0.0637, Kp 0.221, d_velo_last -0.1",4.09
+663542,Bryan Hudson,Chicago White Sox,30,RP,95.0,21.1,4.03,60.0,21.5,4.09,67.3,20.9,3.74,3.29,11.0,11.0,Normal,Normal,"d_velo_last 1.5, xgap 0.0119, IP_prev 67.3","BBp 0.0638, fastball_avg_speed 91, Kp 0.209",4.09
+696070,Kendry Rojas,Minnesota Twins,24,RP,75.0,23.6,4.01,40.0,24.0,4.1,29.7,26.2,3.34,4.01,24.0,8.0,High,Normal,"BBp 0.169, xgap 0.033, fastball_avg_speed 95.7","age 23, era_fip -0.673, whiff_percent 28.1",4.1
+641745,Brad Keller,Philadelphia Phillies,31,RP,83.0,22.0,4.03,48.0,22.4,4.1,31.3,23.7,4.02,4.15,13.0,9.0,Normal,Normal,"fastball_avg_speed 96.5, IP_prev 31.3, BBp 0.0963","d_velo_last -0.2, era_fip -0.132, xgap 0.00127",4.1
+686751,Seth Johnson,Athletics,28,RP,78.0,23.3,4.02,43.0,23.7,4.1,33.7,25.3,5.88,4.61,24.0,6.0,High,Normal,"fastball_avg_speed 97.3, xgap 0.048, BBp 0.127","age 27, xgap 0.048, whiff_percent 27.7",4.1
+696149,Bubba Chandler,Pittsburgh Pirates,24,SP,140.0,21.4,4.1,105.0,23.7,3.72,154.0,20.8,4.5,4.24,23.0,16.0,High,Elevated,"fastball_avg_speed 98.3, GSshare 0.968, BBp 0.119","age 23, GSshare 0.968, d_velo_last -0.7",4.1
+702056,Trey Yesavage,Toronto Blue Jays,23,SP,110.0,23.8,4.11,75.0,26.5,3.7,97.7,24.2,3.69,4.22,20.0,19.0,Elevated,Elevated,"GSshare 1, BBp 0.117, fastball_avg_speed 94.2","age 22, GSshare 1, d_velo_last -0.5",4.11
+676742,Cam Sanders,Baltimore Orioles,30,RP,75.0,24.0,4.02,40.0,24.4,4.11,29.3,30.5,4.6,3.27,18.0,5.0,Elevated,Normal,"BBp 0.153, fastball_avg_speed 95.9, whiff_percent 35.6","whiff_percent 35.6, xgap -0.00739, age 29",4.11
+683627,Anthony Molina,San Francisco Giants,25,SP,80.0,19.4,4.11,46.0,21.6,3.73,34.0,22.8,3.97,3.04,16.0,13.0,Normal,Normal,"d_velo_last 1, fastball_avg_speed 95.6, IP_prev 34","BBp 0.0515, age 24, GSshare 0.556",4.11
+702021,Will Dion,Washington Nationals,27,RP,85.0,24.4,4.06,50.0,24.8,4.11,49.7,27.4,3.62,4.07,7.0,15.0,Normal,Normal,"xgap 0.028, IP_prev 49.7, BBp 0.0846","fastball_avg_speed 90.4, age 26, era_fip -0.442",4.11
+667755,José Soriano,Toronto Blue Jays,28,SP,166.0,21.3,4.11,131.0,23.7,3.73,177.3,22.7,3.91,3.9,21.0,19.0,Elevated,Elevated,"GSshare 1, fastball_avg_speed 97, BBp 0.098","IP_prev 177, GSshare 1, d_velo_last -0.7",4.11
+642376,Jefry Yan,New York Mets,30,RP,70.0,23.2,4.04,35.0,23.6,4.12,20.3,27.1,4.87,4.82,27.0,6.0,High,Normal,"fastball_avg_speed 97.5, BBp 0.156, xgap 0.026","whiff_percent 35.3, xgap 0.026, d_velo_last nan",4.12
+680744,Ty Madden,Detroit Tigers,27,RP,84.0,22.1,4.06,48.0,22.4,4.12,47.0,24.3,3.26,3.55,6.0,15.0,Normal,Normal,"IP_prev 47, xgap -0.00215, era_fip -0.291","age 26, fastball_avg_speed 91.6, BBp 0.0741",4.12
+676395,Robert Garcia,Texas Rangers,31,RP,76.0,21.9,4.05,41.0,22.3,4.12,18.7,15.5,2.41,4.06,13.0,11.0,Normal,Normal,"BBp 0.127, fastball_avg_speed 94.3, Kp 0.155","era_fip -1.65, Kp 0.155, d_velo_last -0.5",4.12
+681895,Evan Sisk,Pittsburgh Pirates,30,RP,84.0,23.7,4.03,49.0,24.1,4.12,44.7,25.4,3.02,3.73,17.0,7.0,Normal,Normal,"d_velo_last 1.6, xgap 0.0262, BBp 0.127","fastball_avg_speed 91, era_fip -0.704, whiff_percent 28.2",4.12
+641835,Tim Mayza,Philadelphia Phillies,35,RP,95.0,19.9,4.08,60.0,20.3,4.13,67.3,23.6,3.48,3.4,14.0,9.0,Normal,Normal,"d_velo_last 0.7, age 34, xgap 0.00811","BBp 0.0664, xgap 0.00811, Kp 0.236",4.13
+675848,Juan Mejia,Colorado Rockies,26,RP,101.0,21.7,4.04,66.0,22.1,4.13,70.0,20.4,5.27,4.17,17.0,8.0,Normal,Normal,"fastball_avg_speed 96.7, BBp 0.124, xgap 0.0211","age 25, Kp 0.204, xgap 0.0211",4.13
+672442,Yovanny Cruz,Washington Nationals,27,RP,68.0,21.2,4.05,33.0,21.6,4.13,16.0,21.4,5.06,4.91,21.0,6.0,Elevated,Normal,"fastball_avg_speed 99.9, BBp 0.129, IP_prev 16","age 26, Kp 0.214, d_velo_last nan",4.13
+660825,Eduard Bazardo,Seattle Mariners,31,RP,102.0,22.8,4.09,66.0,23.2,4.14,67.3,23.6,4.01,4.73,12.0,10.0,Normal,Normal,"fastball_avg_speed 95.5, d_velo_last 0.4, age 30","era_fip -0.723, Kp 0.236, xgap -0.00705",4.14
+677955,Jaden Hill,Colorado Rockies,27,RP,83.0,21.5,4.06,48.0,21.8,4.14,39.7,22.1,5.22,4.03,18.0,7.0,Elevated,Normal,"fastball_avg_speed 97, BBp 0.127, xgap 0.0155","age 26, Kp 0.221, whiff_percent 27.9",4.14
+681676,Ryan Fernandez,St. Louis Cardinals,29,RP,74.0,23.4,4.07,40.0,23.8,4.14,23.0,28.0,3.52,3.23,14.0,9.0,Normal,Normal,"xgap 0.0227, BBp 0.11, fastball_avg_speed 94.5","whiff_percent 32.4, age 28, xgap 0.0227",4.14
+700669,Gordon Graceffo,St. Louis Cardinals,27,RP,105.0,19.6,4.06,70.0,19.9,4.14,81.0,19.3,2.67,3.79,7.0,12.0,Normal,Normal,"BBp 0.11, d_velo_last 0.2, Kp 0.193","era_fip -1.12, age 26, Kp 0.193",4.14
+820862,José Fermin,Los Angeles Angels,25,RP,90.0,24.3,4.07,55.0,24.7,4.14,53.7,26.1,3.86,3.86,11.0,11.0,Normal,Normal,"fastball_avg_speed 96.5, BBp 0.105, whiff_percent 30.8","age 24, d_velo_last -0.4, whiff_percent 30.8",4.14
+670059,Colin Holderman,Cleveland Guardians,31,RP,89.0,20.1,4.06,54.0,20.4,4.15,52.7,22.5,2.73,3.16,18.0,7.0,Elevated,Normal,"d_velo_last 1.8, fastball_avg_speed 95.9, IP_prev 52.7","era_fip -0.422, Kp 0.225, whiff_percent 27.2",4.15
+663687,Hogan Harris,Athletics,30,RP,102.0,23.3,4.06,67.0,23.6,4.15,70.3,28.3,3.33,4.08,19.0,5.0,Elevated,Normal,"d_velo_last 1.9, BBp 0.135, fastball_avg_speed 94.2","era_fip -0.754, xgap -0.00121, age 29",4.15
+671212,Joe Boyle,Tampa Bay Rays,27,SP,75.0,24.1,4.15,40.0,26.8,3.73,19.0,25.9,5.21,2.99,20.0,10.0,Elevated,Normal,"fastball_avg_speed 98, GSshare 0.75, BBp 0.111","d_velo_last -1.2, age 26, GSshare 0.75",4.15
+808963,Roki Sasaki,Los Angeles Dodgers,25,SP,125.0,22.3,4.15,90.0,24.8,3.71,122.3,23.6,4.49,4.73,39.0,12.0,High,Normal,"d_velo_last 1.8, fastball_avg_speed 97.6, GSshare 0.885","age 24, GSshare 0.885, IP_prev 122",4.15
+641816,Tyler Mahle,Atlanta Braves,32,SP,143.0,20.4,4.15,108.0,22.7,3.77,149.0,22.3,3.99,3.99,19.0,17.0,Elevated,Elevated,"GSshare 1, d_velo_last 1, age 31","GSshare 1, IP_prev 149, fastball_avg_speed 91.3",4.15
+592779,Brock Stewart,Los Angeles Dodgers,35,RP,77.0,22.6,4.1,42.0,23.0,4.16,26.7,24.3,2.7,3.81,15.0,11.0,Normal,Normal,"fastball_avg_speed 95.5, age 34, xgap 0.0175","d_velo_last -0.8, era_fip -1.11, whiff_percent 29.7",4.16
+696147,Sam Bachman,Los Angeles Angels,27,RP,86.0,21.2,4.07,51.0,21.5,4.16,48.7,22.6,4.81,4.99,28.0,6.0,High,Normal,"fastball_avg_speed 98.3, d_velo_last 1.4, BBp 0.134","age 26, whiff_percent 31.8, Kp 0.226",4.16
+693308,Nick Frasso,Colorado Rockies,28,RP,71.0,21.4,4.1,36.0,21.8,4.16,21.7,22.2,5.82,4.12,11.0,11.0,Normal,Normal,"xgap 0.033, fastball_avg_speed 94.7, IP_prev 21.7","BBp 0.0707, age 27, Kp 0.222",4.16
+669387,Carmen Mlodzinski,Pittsburgh Pirates,28,RP,131.0,18.9,4.1,96.0,19.2,4.16,123.0,18.1,3.95,3.75,7.0,19.0,Normal,Elevated,"fastball_avg_speed 95, Kp 0.181, BBp 0.0819","d_velo_last -1.5, Kp 0.181, IP_prev 123",4.16
+656986,Bennett Sousa,Houston Astros,32,RP,80.0,23.2,4.09,45.0,23.6,4.16,30.0,22.7,6.0,4.93,15.0,9.0,Normal,Normal,"xgap 0.0275, BBp 0.128, whiff_percent 33.8","d_velo_last -1.1, whiff_percent 33.8, Kp 0.227",4.16
+664353,José Urquidy,Philadelphia Phillies,32,RP,78.0,19.1,4.1,43.0,19.4,4.16,36.3,18.3,4.95,3.62,16.0,12.0,Normal,Normal,"xgap 0.0562, d_velo_last 1, age 31","BBp 0.0427, Kp 0.183, fastball_avg_speed 92.5",4.16
+677020,Josh Walker,Baltimore Orioles,32,RP,76.0,21.7,4.1,41.0,22.1,4.16,30.3,23.0,2.08,3.33,11.0,11.0,Normal,Normal,"xgap 0.0206, age 31, IP_prev 30.3","era_fip -1.25, d_velo_last -0.2, fastball_avg_speed 92.9",4.16
+676083,Janson Junk,Miami Marlins,31,SP,133.0,16.9,4.17,98.0,18.8,3.84,123.7,17.0,4.22,4.13,19.0,17.0,Elevated,Elevated,"GSshare 0.962, d_velo_last 0.4, Kp 0.17","BBp 0.0631, GSshare 0.962, Kp 0.17",4.17
+663558,Jovani Morán,Boston Red Sox,30,RP,93.0,24.0,4.1,58.0,24.4,4.17,65.7,26.8,3.15,4.26,14.0,9.0,Normal,Normal,"d_velo_last 1.4, BBp 0.121, whiff_percent 32.3","era_fip -1.1, fastball_avg_speed 91.2, whiff_percent 32.3",4.17
+656529,Sam Hentges,San Francisco Giants,30,RP,78.0,22.4,4.08,43.0,22.8,4.17,36.7,23.7,3.19,3.24,15.0,7.0,Normal,Normal,"BBp 0.145, fastball_avg_speed 94.4, xgap 0.00924","whiff_percent 27.5, d_velo_last nan, xgap 0.00924",4.17
+701542,Will Warren,New York Yankees,28,SP,154.0,22.9,4.17,119.0,25.5,3.74,156.0,23.3,3.92,3.94,18.0,18.0,Elevated,Elevated,"GSshare 0.906, d_velo_last 0.3, xgap 0.00459","IP_prev 156, GSshare 0.906, age 27",4.17
+606996,Kyle Hart,San Diego Padres,34,RP,96.0,20.2,4.1,61.0,20.5,4.17,64.0,22.0,4.92,3.63,20.0,5.0,Elevated,Normal,"d_velo_last 2.3, age 33, BBp 0.097","Kp 0.22, fastball_avg_speed 93.1, xgap 0.00578",4.17
+682608,Peyton Gray,Texas Rangers,32,RP,88.0,22.2,4.12,53.0,22.6,4.17,56.0,24.1,3.86,4.12,10.0,13.0,Normal,Normal,"xgap 0.025, age 31, IP_prev 56","BBp 0.0683, era_fip -0.26, xgap 0.025",4.17
+680732,Sean Burke,Chicago White Sox,27,SP,160.0,24.0,4.17,125.0,26.6,3.75,172.3,25.8,3.34,3.62,14.0,21.0,Normal,High,"GSshare 0.844, fastball_avg_speed 94.1, xgap -0.00027","IP_prev 172, GSshare 0.844, d_velo_last -0.5",4.17
+669160,Dustin May,Milwaukee Brewers,29,SP,146.0,21.5,4.17,111.0,23.9,3.77,145.7,23.2,4.7,3.63,26.0,12.0,High,Normal,"GSshare 1, d_velo_last 1.3, fastball_avg_speed 95.1","GSshare 1, IP_prev 146, age 28",4.17
+646241,Enmanuel De Jesus,Detroit Tigers,30,RP,81.0,21.0,4.12,46.0,21.3,4.18,42.3,21.9,3.83,3.38,7.0,11.0,Normal,Normal,"IP_prev 42.3, Kp 0.219, age 29","fastball_avg_speed 92.3, Kp 0.219, d_velo_last nan",4.18
+657097,Jacob Webb,Chicago Cubs,33,RP,100.0,22.0,4.12,65.0,22.3,4.18,67.0,25.7,3.36,4.03,12.0,9.0,Normal,Normal,"d_velo_last 0.8, age 32, whiff_percent 30.6","whiff_percent 30.6, era_fip -0.667, xgap -0.0197",4.18
+573204,Caleb Thielbar,Chicago Cubs,40,RP,91.0,23.3,4.13,56.0,23.7,4.18,50.0,28.3,4.86,4.7,14.0,7.0,Normal,Normal,"age 39, d_velo_last 0.5, IP_prev 50","whiff_percent 27.5, fastball_avg_speed 93.1, xgap -0.0024",4.18
+682989,Victor Mederos,Atlanta Braves,26,RP,79.0,21.0,4.09,44.0,21.4,4.18,34.3,23.0,3.41,3.07,15.0,9.0,Normal,Normal,"d_velo_last 1.5, xgap 0.00964, IP_prev 34.3","age 25, whiff_percent 27.8, Kp 0.23",4.18
+687273,Quinn Mathews,St. Louis Cardinals,26,SP,85.0,21.6,4.18,50.0,24.0,3.79,49.3,21.8,3.83,3.83,22.0,17.0,Elevated,Elevated,"GSshare 1, xgap 0.015, BBp 0.0948","GSshare 1, age 25, Kp 0.218",4.18
+702070,Noah Cameron,Kansas City Royals,27,SP,162.0,20.7,4.19,128.0,23.0,3.81,177.3,21.2,4.11,3.92,15.0,22.0,Normal,High,"GSshare 0.968, d_velo_last 0.8, Kp 0.212","IP_prev 177, GSshare 0.968, fastball_avg_speed 91",4.19
+815081,Mark Manfredi,Colorado Rockies,27,RP,69.0,21.2,4.12,34.0,21.5,4.19,17.7,21.3,3.06,3.55,9.0,9.0,Normal,Normal,"BBp 0.12, IP_prev 17.7, fastball_avg_speed 94.2","age 26, Kp 0.213, era_fip -0.496",4.19
+676282,Joey Cantillo,Cleveland Guardians,27,SP,149.0,24.7,4.2,114.0,27.4,3.77,159.0,24.9,3.62,3.98,16.0,20.0,Normal,Elevated,"GSshare 0.909, BBp 0.118, xgap 0.00895","IP_prev 159, GSshare 0.909, d_velo_last -0.5",4.2
+663855,Jordan Hicks,Chicago White Sox,30,RP,91.0,21.4,4.1,56.0,21.7,4.2,48.0,29.6,3.94,3.64,32.0,3.0,High,Normal,"d_velo_last 1.7, fastball_avg_speed 97.3, BBp 0.153","xgap 0.0292, whiff_percent 25.4, age 29",4.2
+647336,Michael Soroka,Arizona Diamondbacks,29,SP,127.0,23.2,4.2,92.0,25.7,3.81,116.0,24.1,3.41,3.19,11.0,24.0,Normal,High,"GSshare 0.955, Kp 0.241, era_fip 0.228","d_velo_last -1.1, BBp 0.0613, GSshare 0.955",4.2
+672629,Gerardo Carrillo,Arizona Diamondbacks,28,RP,69.0,22.8,4.11,34.0,23.1,4.2,17.3,25.9,4.15,3.62,21.0,4.0,Elevated,Normal,"BBp 0.198, xgap 0.024, fastball_avg_speed 95","age 27, whiff_percent 28.8, xgap 0.024",4.2
+622088,Tejay Antone,Cincinnati Reds,33,RP,88.0,22.2,4.13,52.0,22.5,4.2,55.0,24.4,3.11,3.75,8.0,13.0,Normal,Normal,"age 32, IP_prev 55, whiff_percent 28","BBp 0.0726, fastball_avg_speed 92.1, era_fip -0.645",4.2
+674444,Steven Cruz,Kansas City Royals,28,RP,94.0,22.7,4.14,59.0,23.1,4.2,58.7,26.4,4.3,5.16,14.0,11.0,Normal,Normal,"fastball_avg_speed 96.8, xgap 0.0119, d_velo_last 0.2","era_fip -0.867, age 27, whiff_percent 27.1",4.2
+669711,Greg Weissert,Boston Red Sox,32,RP,97.0,20.6,4.15,62.0,21.0,4.2,60.7,23.5,3.26,3.97,10.0,11.0,Normal,Normal,"age 31, xgap 0.00621, fastball_avg_speed 94","era_fip -0.71, BBp 0.0784, xgap 0.00621",4.2
+552640,Andrew Kittredge,Baltimore Orioles,37,RP,90.0,20.2,4.16,54.0,20.5,4.2,48.3,18.7,3.54,3.74,11.0,13.0,Normal,Normal,"age 36, fastball_avg_speed 94.8, Kp 0.187","BBp 0.0514, Kp 0.187, d_velo_last -0.3",4.2
+837227,Tatsuya Imai,Houston Astros,29,SP,98.0,26.0,4.21,63.0,28.9,3.76,76.7,28.7,4.93,4.25,21.0,8.0,Elevated,Normal,"BBp 0.151, fastball_avg_speed 94.8, GSshare 0.652","whiff_percent 32.7, GSshare 0.652, age 28",4.21
+680755,Braydon Fisher,Toronto Blue Jays,26,RP,103.0,24.4,4.13,68.0,24.8,4.21,75.7,23.9,3.21,4.38,8.0,13.0,Normal,Normal,"BBp 0.142, fastball_avg_speed 94.4, whiff_percent 28.8","d_velo_last -1.1, age 25, era_fip -1.17",4.21
+656427,Jack Flaherty,Detroit Tigers,31,SP,120.0,25.2,4.21,85.0,27.9,3.76,88.3,26.0,4.48,4.05,21.0,14.0,Elevated,Normal,"GSshare 0.95, BBp 0.106, age 30","GSshare 0.95, d_velo_last -0.2, whiff_percent 28.2",4.21
+684049,Brandan Bidois,Pittsburgh Pirates,26,RP,68.0,22.5,4.13,33.0,22.9,4.21,15.7,25.0,6.32,7.18,26.0,8.0,High,Normal,"fastball_avg_speed 96.9, xgap 0.044, BBp 0.15","whiff_percent 37.7, age 25, era_fip -0.866",4.21
+607074,Carlos Rodón,New York Yankees,34,SP,122.0,23.6,4.21,87.0,26.3,3.79,84.3,26.8,2.67,3.44,28.0,11.0,High,Normal,"GSshare 1, age 33, BBp 0.112","GSshare 1, era_fip -0.776, whiff_percent 30.2",4.21
+642121,Cole Sulser,Tampa Bay Rays,37,RP,90.0,21.0,4.17,55.0,21.4,4.22,56.3,23.7,4.31,3.63,8.0,10.0,Normal,Normal,"age 36, IP_prev 56.3, d_velo_last 0.1","fastball_avg_speed 91.2, BBp 0.072, whiff_percent 27.3",4.22
+678061,Ray Kerr,Atlanta Braves,32,RP,69.0,20.1,4.16,34.0,20.4,4.22,18.3,16.7,1.47,3.97,9.0,21.0,Normal,High,"fastball_avg_speed 94.6, IP_prev 18.3, age 31","BBp 0.0303, era_fip -2.5, Kp 0.167",4.22
+680604,Blas Castaño,Colorado Rockies,28,RP,74.0,19.4,4.15,39.0,19.7,4.22,27.3,18.9,3.62,4.67,13.0,8.0,Normal,Normal,"d_velo_last 2.5, IP_prev 27.3, Kp 0.189","era_fip -1.05, Kp 0.189, age 27",4.22
+690953,Mick Abel,Minnesota Twins,25,SP,74.0,22.8,4.22,39.0,25.4,3.81,20.3,24.7,3.98,2.76,14.0,14.0,Normal,Normal,"GSshare 0.75, fastball_avg_speed 95.5, BBp 0.108","d_velo_last -1.5, age 24, GSshare 0.75",4.22
+676604,Tyler Zuber,Miami Marlins,32,RP,81.0,22.0,4.16,46.0,22.4,4.22,39.7,24.0,5.67,5.24,20.0,9.0,Elevated,Normal,"xgap 0.0605, d_velo_last 1, fastball_avg_speed 95.1","BBp 0.0629, xgap 0.0605, Kp 0.24",4.22
+623454,Drew Anderson,Detroit Tigers,33,RP,114.0,22.8,4.15,79.0,23.2,4.22,108.0,25.0,3.67,4.28,16.0,11.0,Normal,Normal,"fastball_avg_speed 95.3, age 32, xgap 0.011","era_fip -0.609, IP_prev 108, d_velo_last nan",4.22
+687941,Alec Gamboa,Boston Red Sox,30,RP,76.0,19.0,4.15,42.0,19.3,4.22,33.0,17.4,1.91,3.19,13.0,12.0,Normal,Normal,"fastball_avg_speed 95, xgap 0.015, IP_prev 33","era_fip -1.28, Kp 0.174, d_velo_last nan",4.22
+686790,Trevor McDonald,San Francisco Giants,26,SP,97.0,19.5,4.23,62.0,21.7,3.87,70.3,18.4,5.12,4.27,22.0,16.0,Elevated,Elevated,"GSshare 1, d_velo_last 0.8, xgap 0.00519","GSshare 1, age 25, Kp 0.184",4.23
+670245,Ryan Watson,Los Angeles Angels,29,RP,96.0,20.5,4.17,61.0,20.8,4.23,72.0,21.2,4.0,3.82,6.0,14.0,Normal,Normal,"Kp 0.212, IP_prev 72, era_fip 0.178","BBp 0.0749, fastball_avg_speed 92.3, Kp 0.212",4.23
+622554,Seranthony Domínguez,Seattle Mariners,32,RP,97.0,24.1,4.15,62.0,24.5,4.23,62.0,25.0,3.63,4.54,17.0,8.0,Elevated,Normal,"fastball_avg_speed 97.6, BBp 0.119, age 31","era_fip -0.906, d_velo_last -0.3, whiff_percent 29.5",4.23
+676755,Isaac Mattson,Pittsburgh Pirates,31,RP,84.0,20.4,4.15,49.0,20.7,4.23,38.7,20.5,5.35,3.72,9.0,7.0,Normal,Normal,"BBp 0.102, d_velo_last 0.3, fastball_avg_speed 94.1","Kp 0.205, xgap -0.0253, fastball_avg_speed 94.1",4.23
+680723,Drew Rom,Athletics,27,RP,69.0,20.8,4.17,34.0,21.2,4.23,17.7,20.5,5.6,3.1,6.0,10.0,Normal,Normal,"IP_prev 17.7, xgap 0.003, Kp 0.205","age 26, fastball_avg_speed 91.6, Kp 0.205",4.23
+694738,Landen Roupp,San Francisco Giants,28,SP,148.0,21.1,4.23,113.0,23.5,3.85,155.0,21.8,4.01,3.73,18.0,17.0,Elevated,Elevated,"GSshare 1, BBp 0.114, Kp 0.218","GSshare 1, IP_prev 155, age 27",4.23
+802408,Brycen Mautz,St. Louis Cardinals,25,RP,68.0,22.7,4.15,33.0,23.0,4.23,15.3,25.3,5.87,4.86,16.0,8.0,Normal,Normal,"BBp 0.147, xgap 0.034, whiff_percent 32.6","age 24, whiff_percent 32.6, xgap 0.034",4.23
+680767,Victor Vodnik,Miami Marlins,27,RP,94.0,19.1,4.13,59.0,19.4,4.23,58.7,16.5,4.91,4.11,18.0,7.0,Elevated,Normal,"fastball_avg_speed 98.2, BBp 0.124, d_velo_last 0.3","Kp 0.165, age 26, xgap -0.00148",4.23
+669684,Chris Murphy,Chicago White Sox,29,RP,80.0,21.1,4.13,45.0,21.4,4.23,33.7,23.3,4.81,4.35,24.0,6.0,High,Normal,"d_velo_last 2.1, fastball_avg_speed 95.3, BBp 0.107","whiff_percent 28.7, age 28, Kp 0.233",4.23
+676617,Riley O'Brien,St. Louis Cardinals,32,RP,97.0,21.4,4.15,62.0,21.7,4.24,64.0,23.2,4.08,3.94,13.0,8.0,Normal,Normal,"fastball_avg_speed 97.8, BBp 0.105, age 31","d_velo_last -0.3, Kp 0.232, whiff_percent 26.1",4.24
+664199,Taylor Clarke,Arizona Diamondbacks,34,RP,102.0,17.3,4.2,67.0,17.5,4.24,73.0,15.6,2.96,3.85,8.0,15.0,Normal,Normal,"age 33, fastball_avg_speed 94.8, Kp 0.156","BBp 0.0486, Kp 0.156, era_fip -0.894",4.24
+677961,Cole Wilcox,Seattle Mariners,27,RP,74.0,21.3,4.16,39.0,21.7,4.24,27.0,22.8,4.0,4.1,14.0,7.0,Normal,Normal,"fastball_avg_speed 96.6, BBp 0.138, IP_prev 27","age 26, whiff_percent 29.8, Kp 0.228",4.24
+699823,Tyler Davis,Chicago White Sox,28,RP,76.0,20.9,4.17,41.0,21.2,4.24,32.0,21.1,3.66,4.13,12.0,8.0,Normal,Normal,"fastball_avg_speed 96.3, BBp 0.125, IP_prev 32","age 27, Kp 0.211, era_fip -0.475",4.24
+680694,Kyle Bradish,Baltimore Orioles,30,SP,141.0,22.4,4.24,106.0,24.9,3.82,155.0,21.2,4.12,4.36,25.0,17.0,High,Elevated,"GSshare 1, fastball_avg_speed 94.6, xgap 0.0114","GSshare 1, IP_prev 155, Kp 0.212",4.24
+664285,Framber Valdez,Detroit Tigers,33,SP,166.0,19.3,4.24,131.0,21.5,3.88,174.0,17.8,4.03,4.14,20.0,19.0,Elevated,Elevated,"GSshare 1, age 32, fastball_avg_speed 94","IP_prev 174, GSshare 1, Kp 0.178",4.24
+656849,David Peterson,Chicago Cubs,31,SP,151.0,19.5,4.24,116.0,21.7,3.88,148.3,20.7,4.79,3.96,15.0,13.0,Normal,Normal,"GSshare 0.719, d_velo_last 0.6, BBp 0.098","IP_prev 148, GSshare 0.719, fastball_avg_speed 92.1",4.24
+592332,Kevin Gausman,Chicago Cubs,36,SP,168.0,21.3,4.25,133.0,23.6,3.84,177.7,24.5,4.51,3.74,17.0,19.0,Normal,Elevated,"GSshare 1, age 35, fastball_avg_speed 94.1","IP_prev 178, GSshare 1, BBp 0.0627",4.25
+679883,Luinder Avila,Kansas City Royals,25,SP,96.0,20.9,4.25,61.0,23.3,3.85,70.0,19.7,5.53,4.54,25.0,8.0,High,Normal,"fastball_avg_speed 96.2, BBp 0.136, d_velo_last 0.5","age 24, Kp 0.197, GSshare 0.571",4.25
+683000,Riley Cornelio,Washington Nationals,27,RP,78.0,22.9,4.16,43.0,23.3,4.25,36.7,25.0,3.68,4.0,18.0,7.0,Elevated,Normal,"BBp 0.181, whiff_percent 34.5, fastball_avg_speed 94.7","whiff_percent 34.5, age 26, era_fip -0.318",4.25
+694297,Brandon Pfaadt,Arizona Diamondbacks,28,SP,146.0,18.9,4.25,111.0,21.0,3.88,136.0,16.7,3.77,3.89,11.0,24.0,Normal,High,"GSshare 0.655, Kp 0.167, era_fip -0.122","BBp 0.0569, Kp 0.167, IP_prev 136",4.25
+668941,JoJo Romero,Milwaukee Brewers,30,RP,94.0,20.7,4.18,59.0,21.0,4.25,56.3,22.7,3.36,3.97,7.0,13.0,Normal,Normal,"fastball_avg_speed 93.8, IP_prev 56.3, age 29","era_fip -0.614, BBp 0.0756, Kp 0.227",4.25
+684665,Luke Murphy,Los Angeles Angels,27,RP,70.0,21.6,4.17,35.0,21.9,4.25,20.0,22.5,6.75,4.2,13.0,6.0,Normal,Normal,"xgap 0.035, BBp 0.124, IP_prev 20","age 26, Kp 0.225, xgap 0.035",4.25
+543243,Sonny Gray,Boston Red Sox,37,SP,163.0,21.5,4.25,128.0,23.9,3.84,169.0,21.8,2.72,3.47,16.0,23.0,Normal,High,"GSshare 1, age 36, Kp 0.218","IP_prev 169, GSshare 1, fastball_avg_speed 90.8",4.25
+687377,Orlando Ribalta,Washington Nationals,29,RP,84.0,21.3,4.17,49.0,21.7,4.25,43.0,23.6,3.77,3.91,17.0,8.0,Normal,Normal,"fastball_avg_speed 96.7, d_velo_last 0.7, BBp 0.101","age 28, era_fip -0.146, whiff_percent 26.6",4.25
+676428,Brant Hurter,Detroit Tigers,28,RP,84.0,20.6,4.18,49.0,20.9,4.25,35.3,16.8,3.06,3.47,7.0,13.0,Normal,Normal,"BBp 0.105, Kp 0.168, IP_prev 35.3","Kp 0.168, d_velo_last -0.4, fastball_avg_speed 92.1",4.25
+621237,José Alvarado,Philadelphia Phillies,32,RP,92.0,23.3,4.18,57.0,23.7,4.26,58.3,25.6,5.86,3.82,11.0,8.0,Normal,Normal,"fastball_avg_speed 96, xgap 0.0216, BBp 0.114","d_velo_last -1.5, xgap 0.0216, whiff_percent 26.8",4.26
+663776,Patrick Sandoval,Boston Red Sox,30,SP,95.0,21.7,4.26,60.0,24.1,3.85,70.3,22.7,5.12,3.77,23.0,12.0,Elevated,Normal,"GSshare 0.867, xgap 0.0176, BBp 0.0997","GSshare 0.867, Kp 0.227, d_velo_last nan",4.26
+684974,Craig Yoho,Cleveland Guardians,27,RP,80.0,22.4,4.18,45.0,22.8,4.26,38.3,25.0,4.93,4.64,13.0,8.0,Normal,Normal,"d_velo_last 1.2, BBp 0.11, IP_prev 38.3","age 26, whiff_percent 27.8, fastball_avg_speed 93.2",4.26
+669358,Shane Baz,Baltimore Orioles,28,SP,166.0,21.2,4.27,132.0,23.6,3.88,179.7,20.0,4.11,3.62,15.0,24.0,Normal,High,"GSshare 1, fastball_avg_speed 94.6, xgap 0.00461","d_velo_last -1.2, IP_prev 180, GSshare 1",4.27
+656271,Brock Burke,Cincinnati Reds,30,RP,103.0,21.3,4.2,68.0,21.7,4.27,74.3,23.6,2.3,3.76,14.0,10.0,Normal,Normal,"fastball_avg_speed 95.6, BBp 0.127, era_fip -1.46","era_fip -1.46, d_velo_last -0.2, whiff_percent 27",4.27
+690279,Mason Adams,Colorado Rockies,27,SP,74.0,23.1,4.27,40.0,25.7,3.84,29.0,25.0,4.03,5.0,22.0,16.0,Elevated,Elevated,"GSshare 1, xgap 0.029, IP_prev 29","GSshare 1, age 26, era_fip -0.962",4.27
+699008,Antwone Kelly,Pittsburgh Pirates,23,RP,69.0,19.8,4.2,34.0,20.2,4.27,18.7,17.3,4.82,5.83,16.0,11.0,Normal,Normal,"fastball_avg_speed 98.5, xgap 0.036, IP_prev 18.7","age 22, Kp 0.173, era_fip -1.01",4.27
+621112,Paul Blackburn,New York Yankees,33,RP,106.0,18.9,4.19,71.0,19.2,4.27,85.0,20.5,1.59,3.75,15.0,9.0,Normal,Normal,"d_velo_last 1.9, age 32, BBp 0.0982","era_fip -2.16, Kp 0.205, fastball_avg_speed 92.5",4.27
+670103,Raymond Burgos,Boston Red Sox,28,RP,71.0,20.4,4.23,36.0,20.7,4.27,21.3,19.5,4.22,3.57,3.0,21.0,Normal,High,"IP_prev 21.3, Kp 0.195, d_velo_last nan","BBp 0.0122, fastball_avg_speed 89.6, Kp 0.195",4.27
+691725,Andrew Painter,Philadelphia Phillies,24,SP,123.0,21.0,4.27,88.0,23.3,3.86,126.7,20.8,5.4,4.67,23.0,18.0,High,Elevated,"GSshare 0.92, fastball_avg_speed 96.3, xgap 0.017","age 23, GSshare 0.92, IP_prev 127",4.27
+801403,Chase Dollander,Colorado Rockies,25,RP,92.0,20.9,4.19,57.0,21.2,4.27,44.0,24.9,3.89,4.17,22.0,9.0,Elevated,Normal,"fastball_avg_speed 98.1, d_velo_last 0.8, xgap 0.00935","age 24, era_fip -0.281, xgap 0.00935",4.27
+664126,Pete Fairbanks,Miami Marlins,33,RP,87.0,24.0,4.21,52.0,24.4,4.28,41.3,31.1,6.31,4.6,8.0,8.0,Normal,Normal,"fastball_avg_speed 96, BBp 0.115, age 32","d_velo_last -2, whiff_percent 28.1, xgap -0.00742",4.28
+683232,Nick Mears,Kansas City Royals,30,RP,75.0,20.9,4.22,40.0,21.2,4.28,19.3,18.1,5.12,4.6,10.0,8.0,Normal,Normal,"BBp 0.133, fastball_avg_speed 95.5, IP_prev 19.3","d_velo_last -0.9, Kp 0.181, age 29",4.28
+668390,Cole Winn,Texas Rangers,27,RP,88.0,21.4,4.22,53.0,21.7,4.28,48.0,22.8,5.62,4.02,5.0,14.0,Normal,Normal,"fastball_avg_speed 93.9, IP_prev 48, Kp 0.228","d_velo_last -1.2, age 26, BBp 0.0744",4.28
+676775,Keaton Winn,San Francisco Giants,29,RP,82.0,19.3,4.21,48.0,19.6,4.28,43.0,18.8,3.35,3.87,13.0,10.0,Normal,Normal,"fastball_avg_speed 95.6, d_velo_last 0.3, BBp 0.0966","Kp 0.188, era_fip -0.518, age 28",4.28
+682243,Bryce Miller,Seattle Mariners,28,SP,128.0,22.3,4.28,93.0,24.7,3.84,118.7,24.5,4.17,4.41,23.0,16.0,High,Normal,"GSshare 0.955, fastball_avg_speed 95, d_velo_last 0.6","GSshare 0.955, age 27, IP_prev 119",4.28
+669461,Matthew Liberatore,St. Louis Cardinals,27,SP,153.0,21.0,4.29,118.0,23.3,3.87,155.0,22.8,5.23,4.62,20.0,17.0,Elevated,Elevated,"GSshare 1, d_velo_last 0.7, fastball_avg_speed 93.7","GSshare 1, IP_prev 155, age 26",4.29
+685126,Brandon Eisert,Pittsburgh Pirates,29,RP,89.0,22.8,4.24,54.0,23.2,4.29,44.0,25.9,5.52,3.67,9.0,12.0,Normal,Normal,"xgap 0.0319, d_velo_last 0.4, whiff_percent 31","fastball_avg_speed 89.7, whiff_percent 31, BBp 0.0741",4.29
+596001,Jakob Junis,Texas Rangers,34,RP,94.0,17.5,4.24,59.0,17.8,4.3,54.3,16.2,3.64,3.93,10.0,10.0,Normal,Normal,"d_velo_last 1.1, age 33, Kp 0.162","Kp 0.162, fastball_avg_speed 91.8, BBp 0.0769",4.3
+676620,Blake Weiman,Los Angeles Angels,31,RP,69.0,20.6,4.25,34.0,20.9,4.3,17.7,20.3,2.55,4.01,9.0,20.0,Normal,Elevated,"xgap 0.062, IP_prev 17.7, age 30","BBp 0.038, fastball_avg_speed 90.3, era_fip -1.46",4.3
+663567,Peter Lambert,Houston Astros,30,SP,138.0,21.5,4.3,103.0,23.9,3.9,155.7,23.2,3.82,3.91,21.0,19.0,Elevated,Elevated,"GSshare 1, xgap 0.00782, BBp 0.0889","GSshare 1, IP_prev 156, d_velo_last nan",4.3
+669467,Andre Pallante,St. Louis Cardinals,28,SP,157.0,16.3,4.3,122.0,18.2,3.96,162.0,16.2,3.83,3.74,24.0,19.0,High,Elevated,"GSshare 1, d_velo_last 0.7, fastball_avg_speed 95","GSshare 1, IP_prev 162, Kp 0.162",4.3
+701519,Travis Adams,Minnesota Twins,27,RP,93.0,22.3,4.23,58.0,22.7,4.3,59.0,25.1,4.58,4.03,9.0,11.0,Normal,Normal,"BBp 0.101, IP_prev 59, xgap 0.00253","age 26, d_velo_last -0.1, whiff_percent 26.9",4.3
+656492,Foster Griffin,Cleveland Guardians,31,SP,146.0,21.0,4.3,111.0,23.3,3.91,172.7,21.9,3.6,3.96,11.0,26.0,Normal,High,"GSshare 1, age 30, Kp 0.219","fastball_avg_speed 89.8, IP_prev 173, GSshare 1",4.3
+650633,Michael King,San Diego Padres,32,SP,160.0,21.5,4.3,125.0,23.9,3.9,185.0,21.0,3.21,4.13,21.0,18.0,Elevated,Elevated,"GSshare 1, d_velo_last 0.5, age 31","IP_prev 185, GSshare 1, era_fip -0.921",4.3
+641941,Emilio Pagán,Cincinnati Reds,36,RP,88.0,23.5,4.25,53.0,23.9,4.3,42.7,25.9,3.38,4.18,8.0,14.0,Normal,Normal,"age 35, IP_prev 42.7, whiff_percent 27.8","d_velo_last -0.9, BBp 0.0632, era_fip -0.803",4.3
+687312,Gabriel Hughes,Colorado Rockies,25,SP,92.0,20.3,4.3,57.0,22.6,3.92,64.0,19.8,6.33,4.04,18.0,15.0,Elevated,Normal,"GSshare 0.929, xgap 0.031, Kp 0.198","age 24, GSshare 0.929, Kp 0.198",4.3
+518585,Fernando Cruz,New York Yankees,37,RP,92.0,26.3,4.22,57.0,26.8,4.31,54.7,28.6,3.13,4.18,17.0,9.0,Elevated,Normal,"BBp 0.137, age 36, whiff_percent 41","whiff_percent 41, era_fip -1.05, d_velo_last -0.4",4.31
+669194,Ryne Nelson,Arizona Diamondbacks,29,SP,119.0,19.2,4.31,84.0,21.3,3.92,87.3,17.6,4.95,5.26,21.0,15.0,Elevated,Normal,"GSshare 0.789, d_velo_last 0.9, fastball_avg_speed 95.2","BBp 0.0642, Kp 0.176, GSshare 0.789",4.31
+671936,Adam Macko,Texas Rangers,26,RP,76.0,21.4,4.25,40.0,21.8,4.31,31.0,22.1,5.23,4.87,12.0,12.0,Normal,Normal,"xgap 0.021, fastball_avg_speed 94.6, IP_prev 31","age 25, whiff_percent 28.2, Kp 0.221",4.31
+592866,Trevor Williams,Texas Rangers,35,RP,83.0,19.3,4.25,48.0,19.7,4.31,28.7,28.3,3.14,3.8,11.0,8.0,Normal,Normal,"d_velo_last 1.8, age 34, IP_prev 28.7","fastball_avg_speed 88.3, era_fip -0.658, xgap 0.00437",4.31
+676254,Ryan Walker,San Francisco Giants,31,RP,82.0,20.4,4.24,48.0,20.8,4.31,32.7,14.8,7.16,5.52,13.0,8.0,Normal,Normal,"fastball_avg_speed 95.6, BBp 0.123, xgap 0.0142","d_velo_last -0.9, Kp 0.148, xgap 0.0142",4.31
+572143,Burch Smith,Detroit Tigers,37,RP,68.0,20.4,4.26,34.0,20.8,4.32,17.0,27.4,3.18,3.51,14.0,8.0,Normal,Normal,"xgap 0.0319, age 36, IP_prev 17","fastball_avg_speed 92.3, era_fip -0.335, xgap 0.0319",4.32
+592155,Cam Booser,Tampa Bay Rays,35,RP,84.0,23.1,4.26,49.0,23.5,4.32,41.0,29.6,1.98,2.93,6.0,17.0,Normal,Elevated,"age 34, IP_prev 41, whiff_percent 29.1","BBp 0.0395, d_velo_last -0.9, era_fip -0.953",4.32
+675512,Troy Melton,Detroit Tigers,26,SP,122.0,20.1,4.32,87.0,22.4,3.95,114.3,20.0,2.76,4.09,15.0,26.0,Normal,High,"GSshare 1, fastball_avg_speed 95, Kp 0.2","d_velo_last -1, GSshare 1, era_fip -1.33",4.32
+672456,Keider Montero,Detroit Tigers,26,SP,147.0,18.0,4.32,112.0,20.0,3.96,155.0,17.1,3.48,3.98,15.0,21.0,Normal,High,"GSshare 0.781, d_velo_last 0.6, fastball_avg_speed 94.3","BBp 0.0592, IP_prev 155, age 25",4.32
+690928,Hunter Dobbins,St. Louis Cardinals,27,SP,93.0,20.5,4.32,58.0,22.8,3.93,54.0,22.5,3.67,4.3,17.0,16.0,Normal,Normal,"GSshare 0.727, fastball_avg_speed 95, BBp 0.104","d_velo_last -0.9, age 26, GSshare 0.727",4.32
+643410,Mark Leiter Jr.,Athletics,36,RP,82.0,23.0,4.25,47.0,23.4,4.32,33.7,26.4,4.28,2.95,7.0,14.0,Normal,Normal,"age 35, xgap 0.0156, whiff_percent 31.7","d_velo_last -1.9, whiff_percent 31.7, fastball_avg_speed 92.3",4.32
+701719,Tyler Samaniego,Boston Red Sox,28,RP,70.0,20.1,4.25,35.0,20.5,4.32,20.3,18.9,2.66,3.54,8.0,13.0,Normal,Normal,"IP_prev 20.3, Kp 0.189, BBp 0.0889","Kp 0.189, era_fip -0.887, age 27",4.32
+608650,Dietrich Enns,Baltimore Orioles,36,RP,73.0,20.2,4.25,38.0,20.6,4.32,16.0,18.6,3.94,3.54,22.0,5.0,Elevated,Normal,"BBp 0.157, d_velo_last 0.9, age 35","Kp 0.186, fastball_avg_speed 92, xgap 0.0217",4.32
+657756,Connor Seabold,Kansas City Royals,31,RP,73.0,19.1,4.25,38.0,19.4,4.33,24.0,17.4,5.25,4.27,18.0,7.0,Elevated,Normal,"d_velo_last 1.7, xgap 0.0373, IP_prev 24","Kp 0.174, fastball_avg_speed 92.1, xgap 0.0373",4.33
+489446,Kirby Yates,Pittsburgh Pirates,40,RP,85.0,25.1,4.25,50.0,25.5,4.33,42.3,27.5,3.19,3.19,8.0,12.0,Normal,Normal,"age 39, whiff_percent 31.5, xgap 0.00833","d_velo_last -2, whiff_percent 31.5, fastball_avg_speed 91.9",4.33
+641302,Tyler Alexander,Texas Rangers,32,RP,106.0,18.3,4.28,71.0,18.6,4.33,73.0,19.2,3.7,3.1,8.0,12.0,Normal,Normal,"d_velo_last 0.8, age 31, Kp 0.192","fastball_avg_speed 89.5, Kp 0.192, BBp 0.0737",4.33
+694360,Beck Way,Kansas City Royals,27,RP,72.0,20.5,4.27,37.0,20.9,4.34,23.3,20.0,3.86,4.94,11.0,13.0,Normal,Normal,"xgap 0.009, IP_prev 23.3, fastball_avg_speed 94","era_fip -1.09, age 26, Kp 0.2",4.34
+695001,Alimber Santa,Houston Astros,24,RP,68.0,19.5,4.27,33.0,19.8,4.34,15.3,15.3,1.17,3.95,6.0,15.0,Normal,Normal,"fastball_avg_speed 94.3, IP_prev 15.3, Kp 0.153","era_fip -2.77, age 23, Kp 0.153",4.34
+688883,Peyton Pallette,Cleveland Guardians,26,RP,70.0,21.7,4.25,35.0,22.1,4.34,20.7,22.7,5.23,4.99,13.0,6.0,Normal,Normal,"BBp 0.165, fastball_avg_speed 95.4, IP_prev 20.7","age 25, whiff_percent 28.4, Kp 0.227",4.34
+672335,Cionel Pérez,New York Mets,31,RP,85.0,19.9,4.24,50.0,20.2,4.34,45.3,22.2,4.76,4.42,20.0,7.0,Elevated,Normal,"fastball_avg_speed 96.3, d_velo_last 1.1, xgap 0.00975","Kp 0.222, xgap 0.00975, whiff_percent 24.1",4.34
+681402,Gus Varland,Washington Nationals,30,RP,76.0,20.5,4.28,42.0,20.8,4.34,33.0,20.6,6.55,5.28,12.0,8.0,Normal,Normal,"fastball_avg_speed 95.1, xgap 0.0136, IP_prev 33","Kp 0.206, d_velo_last nan, xgap 0.0136",4.34
+592094,Jason Adam,San Diego Padres,35,RP,84.0,20.4,4.27,49.0,20.7,4.34,34.3,15.5,2.62,4.85,10.0,19.0,Normal,Elevated,"age 34, whiff_percent 32.8, fastball_avg_speed 94.3","era_fip -2.23, d_velo_last -1, Kp 0.155",4.34
+669713,Hayden Wesneski,Houston Astros,29,SP,94.0,20.2,4.34,59.0,22.4,3.96,61.0,18.7,3.25,3.53,17.0,19.0,Normal,Elevated,"GSshare 1, Kp 0.187, IP_prev 61","GSshare 1, Kp 0.187, fastball_avg_speed 92.5",4.34
+543135,Nathan Eovaldi,Texas Rangers,37,SP,146.0,21.2,4.34,111.0,23.5,3.94,145.7,23.5,4.2,4.19,16.0,19.0,Normal,Elevated,"GSshare 0.852, age 36, whiff_percent 28.4","BBp 0.0571, GSshare 0.852, IP_prev 146",4.34
+695418,Brad Lord,Washington Nationals,27,RP,115.0,20.2,4.27,80.0,20.5,4.34,83.3,21.6,3.78,4.29,9.0,13.0,Normal,Normal,"fastball_avg_speed 94.6, BBp 0.0924, Kp 0.216","age 26, era_fip -0.508, Kp 0.216",4.34
+669199,Lake Bachar,Pittsburgh Pirates,32,RP,110.0,23.4,4.28,75.0,23.8,4.35,86.7,26.0,3.43,4.32,12.0,13.0,Normal,Normal,"fastball_avg_speed 94.5, BBp 0.101, age 31","d_velo_last -0.5, era_fip -0.896, whiff_percent 30.1",4.35
+667652,Jack Ralston,Miami Marlins,29,RP,69.0,22.2,4.28,34.0,22.6,4.35,17.3,24.7,5.71,6.39,13.0,8.0,Normal,Normal,"xgap 0.032, BBp 0.117, IP_prev 17.3","era_fip -0.677, age 28, xgap 0.032",4.35
+681892,Kody Funderburk,Minnesota Twins,30,RP,90.0,20.5,4.27,55.0,20.9,4.35,51.0,22.1,3.71,3.65,10.0,9.0,Normal,Normal,"BBp 0.122, xgap 0.00427, IP_prev 51","fastball_avg_speed 92.7, Kp 0.221, d_velo_last -0.1",4.35
+476594,Robert Stock,New York Mets,37,SP,75.0,19.3,4.35,40.0,21.5,3.97,30.3,19.7,5.93,3.92,40.0,6.0,High,Normal,"d_velo_last 2, GSshare 0.875, age 36","GSshare 0.875, Kp 0.197, xgap 0.00875",4.35
+815083,Mitch Farris,Los Angeles Angels,26,RP,92.0,22.8,4.28,57.0,23.1,4.35,60.0,24.4,4.05,4.67,9.0,12.0,Normal,Normal,"d_velo_last 0.6, BBp 0.112, xgap 0.0102","age 25, fastball_avg_speed 90.8, era_fip -0.616",4.35
+645261,Sandy Alcantara,Miami Marlins,31,SP,184.0,17.2,4.35,150.0,19.1,3.99,214.0,17.1,3.87,4.08,21.0,20.0,Elevated,Elevated,"GSshare 0.917, fastball_avg_speed 95.4, d_velo_last 0.4","IP_prev 214, GSshare 0.917, BBp 0.066",4.35
+700363,AJ Smith-Shawver,Atlanta Braves,24,SP,80.0,20.9,4.35,45.0,23.2,3.94,31.3,18.8,6.61,6.0,16.0,12.0,Normal,Normal,"fastball_avg_speed 95.6, BBp 0.111, IP_prev 31.3","age 23, Kp 0.188, GSshare 0.556",4.35
+595014,Blake Treinen,Los Angeles Dodgers,39,RP,78.0,22.4,4.29,42.0,22.8,4.36,29.7,23.8,3.64,3.74,15.0,7.0,Normal,Normal,"age 38, xgap 0.0143, fastball_avg_speed 94.3","d_velo_last -0.4, xgap 0.0143, era_fip -0.0997",4.36
+572955,Pierce Johnson,Cincinnati Reds,36,RP,90.0,20.3,4.29,55.0,20.7,4.36,48.7,19.9,4.62,4.68,18.0,7.0,Elevated,Normal,"d_velo_last 0.9, age 35, fastball_avg_speed 95.2","Kp 0.199, xgap -0.0044, era_fip -0.0586",4.36
+621345,A.J. Minter,Minnesota Twins,33,RP,84.0,21.7,4.32,49.0,22.1,4.36,45.7,22.0,2.56,4.46,5.0,23.0,Normal,High,"age 32, IP_prev 45.7, era_fip -1.9","BBp 0.043, d_velo_last -1.2, era_fip -1.9",4.36
+689225,Beau Brieske,Detroit Tigers,29,RP,75.0,20.8,4.29,40.0,21.2,4.36,25.3,23.5,4.97,4.6,12.0,11.0,Normal,Normal,"fastball_avg_speed 95.7, xgap 0.0204, IP_prev 25.3","BBp 0.0686, age 28, xgap 0.0204",4.36
+673929,Jordan Leasure,Chicago White Sox,28,RP,76.0,24.1,4.3,41.0,24.5,4.37,18.7,23.1,6.27,6.64,14.0,11.0,Normal,Normal,"fastball_avg_speed 96.1, BBp 0.103, IP_prev 18.7","d_velo_last -0.4, age 27, whiff_percent 29.7",4.37
+642547,Freddy Peralta,Tampa Bay Rays,31,SP,162.0,22.9,4.37,127.0,25.5,3.94,169.0,21.4,4.42,4.28,21.0,20.0,Elevated,Elevated,"GSshare 1, fastball_avg_speed 94.5, xgap 0.00391","IP_prev 169, GSshare 1, d_velo_last -0.5",4.37
+694795,Josh Ekness,Miami Marlins,25,RP,75.0,19.5,4.28,40.0,19.8,4.37,30.7,17.9,3.23,4.53,16.0,7.0,Normal,Normal,"fastball_avg_speed 98.1, BBp 0.149, IP_prev 30.7","age 24, era_fip -1.31, Kp 0.179",4.37
+678022,Jack Perkins,Athletics,27,RP,124.0,24.0,4.3,89.0,24.4,4.37,121.0,25.9,6.1,4.77,15.0,14.0,Normal,Normal,"xgap 0.0301, fastball_avg_speed 94.8, BBp 0.0943","d_velo_last -0.6, age 26, IP_prev 121",4.37
+678394,Brayan Bello,Boston Red Sox,28,RP,135.0,18.3,4.29,100.0,18.6,4.37,116.3,18.3,4.33,3.97,10.0,17.0,Normal,Elevated,"fastball_avg_speed 94, Kp 0.183, d_velo_last 0.1","Kp 0.183, BBp 0.0716, age 27",4.37
+660604,Alan Rangel,Philadelphia Phillies,29,RP,74.0,21.3,4.29,39.0,21.7,4.37,26.0,23.6,5.88,4.6,18.0,9.0,Elevated,Normal,"xgap 0.042, BBp 0.106, IP_prev 26","xgap 0.042, fastball_avg_speed 92.9, age 28",4.37
+683175,Connor Phillips,Cincinnati Reds,26,RP,78.0,22.6,4.25,42.0,23.0,4.37,30.0,20.0,5.4,5.87,21.0,4.0,Elevated,Normal,"BBp 0.214, fastball_avg_speed 98.3, IP_prev 30","age 25, Kp 0.2, whiff_percent 28.9",4.37
+663767,Chase Shugart,Philadelphia Phillies,30,RP,91.0,21.6,4.3,56.0,22.0,4.37,53.7,26.5,4.02,4.66,10.0,9.0,Normal,Normal,"d_velo_last 0.8, IP_prev 53.7, BBp 0.0897","era_fip -0.64, fastball_avg_speed 93.4, xgap -0.00676",4.37
+691946,George Klassen,Los Angeles Angels,25,SP,74.0,20.5,4.38,38.0,22.8,3.99,27.0,19.2,3.67,4.73,30.0,10.0,High,Normal,"GSshare 1, BBp 0.168, fastball_avg_speed 96.4","GSshare 1, age 24, era_fip -1.06",4.38
+681151,Jayden Murray,Chicago Cubs,30,RP,69.0,19.2,4.3,34.0,19.5,4.38,16.3,17.7,9.37,5.43,14.0,7.0,Normal,Normal,"xgap 0.0338, fastball_avg_speed 95.2, BBp 0.114","d_velo_last -0.7, Kp 0.177, xgap 0.0338",4.38
+656234,Jake Bird,Washington Nationals,31,RP,85.0,21.8,4.3,50.0,22.2,4.38,38.7,23.8,5.35,4.39,13.0,10.0,Normal,Normal,"xgap 0.0293, fastball_avg_speed 94.4, IP_prev 38.7","BBp 0.0756, xgap 0.0293, whiff_percent 26.8",4.38
+623211,Huascar Brazobán,Chicago White Sox,37,RP,100.0,19.1,4.29,65.0,19.4,4.38,67.0,21.0,2.96,3.74,18.0,7.0,Elevated,Normal,"age 36, fastball_avg_speed 95.6, BBp 0.109","era_fip -0.786, Kp 0.21, whiff_percent 25.6",4.38
+683363,Matt Wilkinson,San Francisco Giants,24,SP,74.0,20.2,4.39,39.0,22.4,4.01,27.7,18.2,3.58,4.55,9.0,27.0,Normal,High,"GSshare 0.75, xgap 0.01, IP_prev 27.7","BBp 0.0455, age 23, fastball_avg_speed 89.8",4.39
+669620,Brady Basso,Athletics,29,RP,83.0,17.2,4.33,48.0,17.5,4.39,43.0,15.5,6.07,3.63,12.0,14.0,Normal,Normal,"xgap 0.0486, Kp 0.155, d_velo_last 0.3","BBp 0.05, Kp 0.155, fastball_avg_speed 91.8",4.39
+680570,Grayson Rodriguez,Los Angeles Angels,27,SP,109.0,21.0,4.39,74.0,23.3,3.98,98.7,19.1,6.02,5.01,26.0,15.0,High,Normal,"GSshare 1, fastball_avg_speed 96.1, BBp 0.0968","GSshare 1, age 26, Kp 0.191",4.39
+621053,Tyler Ferguson,Chicago Cubs,33,RP,75.0,22.2,4.3,40.0,22.6,4.39,18.7,26.9,5.3,6.15,11.0,11.0,Normal,Normal,"d_velo_last 0.5, age 32, IP_prev 18.7","BBp 0.0513, era_fip -0.85, whiff_percent 26.8",4.39
+687606,Paxton Schultz,Washington Nationals,29,RP,79.0,21.3,4.34,44.0,21.6,4.4,32.3,20.9,6.4,4.34,7.0,12.0,Normal,Normal,"xgap 0.0345, IP_prev 32.3, Kp 0.209","d_velo_last -0.7, fastball_avg_speed 91.1, Kp 0.209",4.4
+689520,Cody Laweryson,Minnesota Twins,29,RP,69.0,21.9,4.34,34.0,22.3,4.4,16.7,23.1,4.86,5.08,4.0,13.0,Normal,Normal,"BBp 0.103, IP_prev 16.7, Kp 0.231","d_velo_last -1.2, fastball_avg_speed 91.1, age 28",4.4
+642701,Dennis Santana,Arizona Diamondbacks,31,RP,95.0,19.9,4.33,60.0,20.3,4.4,56.7,19.6,5.56,5.15,8.0,12.0,Normal,Normal,"BBp 0.1, age 30, Kp 0.196","d_velo_last -0.7, Kp 0.196, whiff_percent 26.8",4.4
+805673,Zebby Matthews,Minnesota Twins,27,SP,133.0,22.0,4.4,98.0,24.5,3.96,130.3,21.3,4.9,4.7,16.0,24.0,Normal,High,"GSshare 1, fastball_avg_speed 94.5, xgap 0.00712","d_velo_last -1, GSshare 1, age 26",4.4
+625643,Reynaldo López,Atlanta Braves,33,SP,100.0,21.0,4.4,65.0,23.4,4.0,79.3,21.1,4.54,4.39,11.0,14.0,Normal,Normal,"fastball_avg_speed 94.6, age 32, BBp 0.0983","d_velo_last -1.5, Kp 0.211, GSshare 0.5",4.4
+542888,Shawn Armstrong,Cleveland Guardians,36,RP,85.0,20.7,4.32,50.0,21.1,4.4,35.3,22.1,4.58,4.43,9.0,7.0,Normal,Normal,"age 35, BBp 0.123, IP_prev 35.3","d_velo_last -0.5, fastball_avg_speed 92.6, Kp 0.221",4.4
+593974,Wandy Peralta,San Diego Padres,35,RP,106.0,16.3,4.33,71.0,16.6,4.4,77.3,15.6,3.61,3.99,17.0,10.0,Normal,Normal,"fastball_avg_speed 95.8, d_velo_last 0.7, age 34","Kp 0.156, BBp 0.0717, era_fip -0.384",4.4
+670062,Julian Garcia,Cincinnati Reds,32,RP,83.0,21.5,4.33,48.0,21.9,4.4,46.0,22.9,3.13,4.6,12.0,12.0,Normal,Normal,"xgap 0.013, BBp 0.106, age 31","era_fip -1.47, fastball_avg_speed 92.4, whiff_percent 27.7",4.4
+663554,Casey Mize,San Diego Padres,30,SP,141.0,19.6,4.41,106.0,21.8,4.02,131.3,20.0,4.32,4.14,16.0,25.0,Normal,High,"GSshare 1, xgap 0.0148, fastball_avg_speed 94.1","d_velo_last -1.3, GSshare 1, BBp 0.0692",4.41
+806188,Cade Gibson,Miami Marlins,29,RP,91.0,19.2,4.33,56.0,19.5,4.41,50.3,19.9,5.36,3.99,9.0,10.0,Normal,Normal,"d_velo_last 0.4, xgap 0.00806, BBp 0.095","Kp 0.199, fastball_avg_speed 91.9, age 28",4.41
+687911,Bryan King,Houston Astros,30,RP,97.0,20.4,4.35,62.0,20.7,4.41,60.7,18.3,5.19,4.78,9.0,13.0,Normal,Normal,"xgap 0.0232, Kp 0.183, IP_prev 60.7","Kp 0.183, fastball_avg_speed 91.9, xgap 0.0232",4.41
+672782,Yoendrys Gómez,Minnesota Twins,27,RP,100.0,20.8,4.33,65.0,21.2,4.42,67.0,21.9,4.3,4.4,14.0,6.0,Normal,Normal,"d_velo_last 1.6, BBp 0.131, fastball_avg_speed 94.1","age 26, Kp 0.219, era_fip -0.0997",4.42
+660787,Yerry De los Santos,New York Yankees,29,RP,75.0,18.6,4.34,40.0,19.0,4.42,22.0,18.1,2.05,5.01,9.0,14.0,Normal,Normal,"fastball_avg_speed 95.4, IP_prev 22, era_fip -2.96","era_fip -2.96, Kp 0.181, d_velo_last -0.3",4.42
+675911,Spencer Strider,Atlanta Braves,28,SP,92.0,24.2,4.42,57.0,26.9,3.96,39.0,27.9,5.31,5.36,31.0,12.0,High,Normal,"GSshare 1, fastball_avg_speed 95.4, xgap 0.0238","GSshare 1, d_velo_last -0.4, whiff_percent 30.7",4.42
+669211,Keegan Akin,Baltimore Orioles,32,RP,79.0,20.5,4.35,44.0,20.9,4.42,25.3,14.9,5.68,4.36,12.0,11.0,Normal,Normal,"Kp 0.149, IP_prev 25.3, age 31","Kp 0.149, BBp 0.0789, xgap 0.00629",4.42
+804267,Zac Thornton,New York Mets,25,SP,102.0,19.5,4.42,67.0,21.7,4.04,84.3,18.7,3.42,4.51,10.0,28.0,Normal,High,"GSshare 1, Kp 0.187, era_fip -1.1","BBp 0.0534, GSshare 1, age 24",4.42
+702273,Noah Schultz,Chicago White Sox,23,SP,97.0,21.1,4.43,62.0,23.4,4.04,74.3,20.7,5.57,4.84,11.0,16.0,Normal,Normal,"GSshare 0.737, BBp 0.0957, Kp 0.207","age 22, GSshare 0.737, Kp 0.207",4.43
+695239,Robby Ahlstrom,Texas Rangers,28,RP,78.0,20.6,4.36,44.0,20.9,4.43,37.0,20.7,6.08,5.18,12.0,11.0,Normal,Normal,"xgap 0.029, fastball_avg_speed 94.4, IP_prev 37","age 27, Kp 0.207, xgap 0.029",4.43
+683004,Jack Leiter,Texas Rangers,27,SP,115.0,22.3,4.43,80.0,24.7,4.0,80.0,23.4,5.29,4.76,19.0,16.0,Elevated,Elevated,"GSshare 1, fastball_avg_speed 96.5, BBp 0.0986","d_velo_last -1.1, GSshare 1, age 26",4.43
+663568,Stephen Kolek,Kansas City Royals,30,SP,98.0,16.6,4.43,63.0,18.4,4.09,54.0,15.2,4.5,4.54,18.0,19.0,Elevated,Elevated,"GSshare 1, Kp 0.152, d_velo_last 0.3","BBp 0.0536, GSshare 1, Kp 0.152",4.43
+548384,Brooks Raley,Philadelphia Phillies,39,RP,89.0,21.3,4.36,54.0,21.6,4.43,52.7,22.8,3.25,3.95,5.0,13.0,Normal,Normal,"age 38, IP_prev 52.7, BBp 0.0893","fastball_avg_speed 88.4, d_velo_last -0.9, era_fip -0.707",4.43
+687239,Ben Peoples,Texas Rangers,26,RP,68.0,19.1,4.36,33.0,19.4,4.43,16.3,14.7,2.76,5.92,18.0,13.0,Elevated,Normal,"fastball_avg_speed 96, xgap 0.028, BBp 0.118","era_fip -3.16, Kp 0.147, age 25",4.43
+621016,Jose Cuas,Kansas City Royals,33,RP,72.0,21.1,4.34,37.0,21.5,4.43,23.3,23.1,2.31,2.89,10.0,8.0,Normal,Normal,"BBp 0.139, age 32, IP_prev 23.3","fastball_avg_speed 91.8, era_fip -0.571, whiff_percent 27.5",4.43
+687064,Brandon Young,Baltimore Orioles,28,SP,144.0,19.4,4.43,109.0,21.6,4.02,156.7,19.9,3.56,4.47,33.0,15.0,High,Normal,"d_velo_last 1.8, GSshare 1, xgap 0.0138","GSshare 1, IP_prev 157, era_fip -0.91",4.43
+682120,Tim Herrin,Cleveland Guardians,30,RP,93.0,21.7,4.33,58.0,22.1,4.43,56.7,22.5,3.02,4.09,12.0,11.0,Normal,Normal,"BBp 0.117, fastball_avg_speed 94.3, whiff_percent 30.1","era_fip -1.07, whiff_percent 30.1, Kp 0.225",4.43
+660853,Enyel De Los Santos,Houston Astros,31,RP,102.0,20.8,4.37,67.0,21.2,4.43,71.3,22.3,4.79,4.11,10.0,15.0,Normal,Normal,"fastball_avg_speed 95.5, xgap 0.0205, age 30","d_velo_last -1.1, BBp 0.0664, whiff_percent 28.4",4.43
+683409,Angel Chivilli,New York Yankees,24,RP,74.0,19.0,4.37,39.0,19.3,4.44,16.7,21.9,3.78,5.74,21.0,11.0,Elevated,Normal,"fastball_avg_speed 97.2, d_velo_last 0.9, xgap 0.0218","age 23, era_fip -1.96, whiff_percent 31.5",4.44
+695684,Elmer Rodríguez,New York Yankees,23,SP,73.0,19.4,4.44,38.0,21.6,4.06,26.7,16.8,5.4,4.86,25.0,14.0,High,Normal,"GSshare 1, fastball_avg_speed 95.6, BBp 0.128","age 22, GSshare 1, Kp 0.168",4.44
+445276,Kenley Jansen,Detroit Tigers,39,RP,88.0,22.9,4.37,53.0,23.2,4.44,45.0,28.3,3.2,4.46,10.0,7.0,Normal,Normal,"age 38, BBp 0.128, IP_prev 45","era_fip -1.26, fastball_avg_speed 92.6, d_velo_last -0.2",4.44
+669438,Mason Englert,Tampa Bay Rays,27,RP,84.0,21.2,4.4,49.0,21.5,4.44,39.3,21.2,5.95,6.23,6.0,22.0,Normal,High,"IP_prev 39.3, xgap 0.00188, Kp 0.212","BBp 0.0503, d_velo_last -0.6, fastball_avg_speed 91.2",4.44
+663878,Nate Pearson,Kansas City Royals,30,RP,84.0,19.7,4.34,50.0,20.0,4.44,46.0,20.5,4.11,3.97,17.0,7.0,Normal,Normal,"fastball_avg_speed 97.6, BBp 0.13, IP_prev 46","Kp 0.205, d_velo_last -0.1, xgap -0.00294",4.44
+679775,Kyle Backhus,Philadelphia Phillies,29,RP,72.0,20.2,4.38,38.0,20.5,4.44,20.0,21.3,4.95,4.25,7.0,14.0,Normal,Normal,"xgap 0.0329, IP_prev 20, Kp 0.213","BBp 0.0638, fastball_avg_speed 90.8, d_velo_last -0.3",4.44
+605280,Clay Holmes,Chicago Cubs,34,SP,127.0,18.0,4.45,92.0,20.0,4.11,101.3,18.6,3.29,3.63,20.0,15.0,Elevated,Normal,"GSshare 1, age 33, BBp 0.1","GSshare 1, Kp 0.186, d_velo_last -0.3",4.45
+670950,Trevor Richards,Chicago White Sox,34,RP,102.0,19.8,4.38,67.0,20.2,4.45,83.0,21.2,3.69,4.2,8.0,12.0,Normal,Normal,"age 33, d_velo_last 0.4, Kp 0.212","fastball_avg_speed 91.9, BBp 0.0754, Kp 0.212",4.45
+669724,Brenan Hanifee,Detroit Tigers,29,RP,77.0,16.0,4.39,42.0,16.3,4.45,21.3,10.8,5.06,6.33,10.0,14.0,Normal,Normal,"fastball_avg_speed 95.3, Kp 0.108, IP_prev 21.3","Kp 0.108, era_fip -1.27, BBp 0.0753",4.45
+685801,Hunter Bigge,Tampa Bay Rays,29,RP,71.0,20.1,4.36,36.0,20.5,4.45,19.3,16.5,6.98,4.5,13.0,5.0,Normal,Normal,"BBp 0.165, fastball_avg_speed 96.9, IP_prev 19.3","d_velo_last -0.9, Kp 0.165, whiff_percent 27.8",4.45
+681982,Grant Anderson,Milwaukee Brewers,30,RP,96.0,21.7,4.39,62.0,22.1,4.45,59.0,22.1,3.36,4.32,11.0,12.0,Normal,Normal,"xgap 0.0104, BBp 0.0979, IP_prev 59","era_fip -0.964, Kp 0.221, whiff_percent 27.7",4.45
+677958,Kumar Rocker,Texas Rangers,27,SP,140.0,20.8,4.45,105.0,23.1,4.04,148.0,21.4,4.38,4.31,17.0,20.0,Normal,Elevated,"GSshare 0.9, BBp 0.0946, xgap 0.00236","GSshare 0.9, IP_prev 148, age 26",4.45
+687473,Ryan Gusto,Miami Marlins,28,SP,114.0,19.8,4.45,79.0,22.0,4.05,88.0,18.9,4.09,4.17,15.0,19.0,Normal,Elevated,"GSshare 0.783, xgap 0.00627, Kp 0.189","GSshare 0.783, Kp 0.189, BBp 0.0714",4.45
+808825,Andrew Sears,Detroit Tigers,24,SP,70.0,19.6,4.45,34.0,21.8,4.07,19.0,16.3,7.11,5.47,23.0,15.0,High,Normal,"xgap 0.076, IP_prev 19, Kp 0.163","age 23, Kp 0.163, xgap 0.076",4.45
+675989,Cody Bolton,Houston Astros,29,RP,70.0,21.1,4.38,35.0,21.5,4.46,20.0,23.2,5.4,5.1,15.0,7.0,Normal,Normal,"BBp 0.147, IP_prev 20, xgap -0.00192","age 28, fastball_avg_speed 93, d_velo_last -0.1",4.46
+663941,Tristan Beck,San Francisco Giants,31,RP,75.0,16.8,4.39,40.0,17.1,4.46,19.0,10.8,5.21,4.47,9.0,12.0,Normal,Normal,"Kp 0.108, fastball_avg_speed 94.6, IP_prev 19","Kp 0.108, BBp 0.0602, xgap -0.0219",4.46
+668674,Lucas Erceg,Kansas City Royals,32,RP,90.0,18.1,4.37,55.0,18.4,4.46,48.3,14.9,5.59,5.4,20.0,7.0,Elevated,Normal,"fastball_avg_speed 97.5, BBp 0.14, xgap 0.0104","Kp 0.149, d_velo_last -0.4, xgap 0.0104",4.46
+671345,Jason Foley,San Francisco Giants,31,RP,73.0,16.9,4.39,38.0,17.2,4.46,26.0,12.8,4.15,4.22,12.0,9.0,Normal,Normal,"fastball_avg_speed 96.2, Kp 0.128, IP_prev 26","Kp 0.128, d_velo_last nan, era_fip -0.0612",4.46
+679358,Eric Orze,Minnesota Twins,29,RP,85.0,19.8,4.37,50.0,20.1,4.46,41.3,19.0,5.66,3.34,8.0,10.0,Normal,Normal,"BBp 0.111, xgap 0.0127, IP_prev 41.3","d_velo_last -1.1, Kp 0.19, age 28",4.46
+660761,José Suarez,Athletics,29,RP,93.0,20.9,4.38,58.0,21.3,4.46,61.3,22.0,5.87,3.85,9.0,12.0,Normal,Normal,"xgap 0.0282, BBp 0.0975, IP_prev 61.3","d_velo_last -1, fastball_avg_speed 92.6, Kp 0.22",4.46
+677161,Zack Kelly,Boston Red Sox,32,RP,72.0,21.0,4.39,37.0,21.3,4.46,16.3,19.7,3.31,3.65,7.0,12.0,Normal,Normal,"IP_prev 16.3, age 31, BBp 0.0986","d_velo_last -1.3, Kp 0.197, era_fip -0.345",4.46
+622663,Luis Severino,Athletics,33,SP,108.0,19.0,4.46,73.0,21.1,4.08,62.7,24.0,4.16,4.47,34.0,8.0,High,Normal,"GSshare 1, fastball_avg_speed 95.5, d_velo_last 0.7","GSshare 1, era_fip -0.307, xgap -0.000622",4.46
+668964,Tobias Myers,New York Mets,28,RP,92.0,18.9,4.42,57.0,19.2,4.47,53.7,17.8,5.53,4.65,6.0,16.0,Normal,Normal,"Kp 0.178, IP_prev 53.7, xgap 0.00234","Kp 0.178, BBp 0.0696, fastball_avg_speed 91.5",4.47
+694753,Khristian Curtis,Pittsburgh Pirates,25,RP,70.0,18.8,4.38,36.0,19.1,4.47,21.0,14.9,4.71,4.34,10.0,9.0,Normal,Normal,"BBp 0.138, Kp 0.149, IP_prev 21","age 24, Kp 0.149, d_velo_last nan",4.47
+669020,Ryan Rolison,Chicago Cubs,29,RP,96.0,18.6,4.4,61.0,18.9,4.48,63.0,21.5,3.14,3.93,18.0,7.0,Elevated,Normal,"d_velo_last 1.9, BBp 0.109, xgap 0.0104","era_fip -0.782, Kp 0.215, age 28",4.48
+702752,Jonathan Pintaro,New York Mets,29,RP,75.0,21.6,4.4,40.0,22.0,4.48,30.7,23.1,5.28,5.12,12.0,9.0,Normal,Normal,"xgap 0.023, BBp 0.123, IP_prev 30.7","fastball_avg_speed 92.8, age 28, xgap 0.023",4.48
+664208,Phil Maton,Chicago Cubs,34,RP,80.0,23.4,4.39,45.0,23.8,4.48,27.7,22.8,6.18,5.49,8.0,10.0,Normal,Normal,"BBp 0.118, age 33, IP_prev 27.7","fastball_avg_speed 89.7, d_velo_last -0.6, whiff_percent 30.4",4.48
+686993,Justin Sterner,Athletics,30,RP,88.0,22.1,4.42,53.0,22.4,4.48,42.7,21.7,6.12,5.49,10.0,14.0,Normal,Normal,"xgap 0.0322, whiff_percent 30.4, IP_prev 42.7","fastball_avg_speed 91.3, BBp 0.0707, whiff_percent 30.4",4.48
+687849,Zak Kent,Washington Nationals,29,RP,70.0,19.2,4.41,35.0,19.5,4.48,16.3,15.6,5.51,5.49,12.0,10.0,Normal,Normal,"xgap 0.0258, BBp 0.104, IP_prev 16.3","Kp 0.156, fastball_avg_speed 92.9, age 28",4.48
+571510,Matthew Boyd,Chicago Cubs,36,SP,141.0,18.4,4.48,106.0,20.5,4.12,126.7,18.5,3.91,4.21,18.0,18.0,Elevated,Elevated,"GSshare 1, age 35, Kp 0.185","GSshare 1, Kp 0.185, d_velo_last -0.4",4.48
+608379,Michael Wacha,Kansas City Royals,35,SP,178.0,17.6,4.48,143.0,19.6,4.12,200.7,19.5,3.32,4.38,19.0,21.0,Elevated,High,"GSshare 1, age 34, d_velo_last 0.5","IP_prev 201, GSshare 1, BBp 0.0665",4.48
+665665,Reiver Sanmartin,San Francisco Giants,31,RP,71.0,19.4,4.43,36.0,19.7,4.49,21.3,17.2,4.22,4.41,7.0,16.0,Normal,Normal,"xgap 0.0171, IP_prev 21.3, Kp 0.172","d_velo_last -1, Kp 0.172, fastball_avg_speed 91.9",4.49
+688107,Robert Gasser,Milwaukee Brewers,28,SP,115.0,21.1,4.49,80.0,23.4,4.11,109.3,22.2,3.87,4.23,10.0,26.0,Normal,High,"GSshare 0.952, Kp 0.222, era_fip -0.365","d_velo_last -1.3, GSshare 0.952, fastball_avg_speed 91.7",4.49
+702885,Cesar Perdomo,San Francisco Giants,25,SP,72.0,18.1,4.49,37.0,20.1,4.12,24.7,13.5,3.65,4.92,16.0,23.0,Normal,High,"GSshare 0.8, xgap 0.013, Kp 0.135","Kp 0.135, age 24, era_fip -1.28",4.49
+642546,Jonathan Hernández,Los Angeles Dodgers,30,RP,73.0,20.0,4.41,38.0,20.3,4.49,25.3,20.2,5.68,4.95,15.0,7.0,Normal,Normal,"fastball_avg_speed 97, BBp 0.119, IP_prev 25.3","Kp 0.202, d_velo_last nan, xgap -0.00701",4.49
+621383,Tanner Banks,Philadelphia Phillies,35,RP,85.0,20.4,4.44,50.0,20.7,4.49,36.3,21.6,6.19,5.19,10.0,11.0,Normal,Normal,"xgap 0.0241, age 34, IP_prev 36.3","d_velo_last -0.8, fastball_avg_speed 92.4, Kp 0.216",4.49
+684007,Shota Imanaga,Chicago Cubs,33,SP,162.0,21.8,4.5,127.0,24.3,4.05,174.3,24.6,3.77,4.47,18.0,23.0,Elevated,High,"GSshare 1, d_velo_last 0.6, age 32","BBp 0.0524, IP_prev 174, GSshare 1",4.5
+805326,Tyler Schweitzer,Chicago White Sox,26,RP,79.0,16.0,4.43,44.0,16.3,4.5,37.3,11.7,3.13,4.14,6.0,16.0,Normal,Elevated,"Kp 0.117, IP_prev 37.3, fastball_avg_speed 93.9","Kp 0.117, age 25, era_fip -1.01",4.5
+678906,Kai-Wei Teng,Houston Astros,28,RP,100.0,21.9,4.4,65.0,22.3,4.5,73.7,22.2,4.76,4.76,14.0,13.0,Normal,Normal,"BBp 0.1, xgap 0.00792, d_velo_last 0.2","age 27, Kp 0.222, xgap 0.00792",4.5
+800600,Jackson Kent,Washington Nationals,24,SP,78.0,19.5,4.5,43.0,21.7,4.12,36.3,17.6,5.94,4.23,20.0,10.0,Elevated,Normal,"GSshare 0.875, BBp 0.147, IP_prev 36.3","age 23, GSshare 0.875, Kp 0.176",4.5
+665795,Edward Cabrera,Chicago Cubs,29,SP,114.0,22.4,4.5,79.0,24.9,4.05,80.0,20.3,5.96,5.35,24.0,13.0,High,Normal,"fastball_avg_speed 96.6, GSshare 0.833, BBp 0.103","GSshare 0.833, d_velo_last -0.4, Kp 0.203",4.5
+592773,Ryne Stanek,St. Louis Cardinals,35,RP,97.0,21.5,4.42,62.0,21.9,4.51,62.7,24.3,4.02,4.52,19.0,8.0,Elevated,Normal,"fastball_avg_speed 98.1, age 34, BBp 0.12","d_velo_last -0.7, whiff_percent 29.6, era_fip -0.499",4.51
+664141,JT Brubaker,San Francisco Giants,33,RP,93.0,16.9,4.42,58.0,17.2,4.51,60.3,15.6,3.58,4.28,9.0,10.0,Normal,Normal,"age 32, BBp 0.104, Kp 0.156","Kp 0.156, era_fip -0.696, fastball_avg_speed 93.6",4.51
+687075,Brandon Sproat,Milwaukee Brewers,26,SP,111.0,22.9,4.51,76.0,25.4,4.08,97.0,23.9,5.57,5.21,21.0,13.0,Elevated,Normal,"GSshare 0.864, fastball_avg_speed 95.5, BBp 0.123","age 25, d_velo_last -0.6, GSshare 0.864",4.51
+672841,Carlos Vargas,Seattle Mariners,27,RP,77.0,18.3,4.45,42.0,18.7,4.51,19.0,21.0,4.74,3.94,6.0,17.0,Normal,Elevated,"fastball_avg_speed 96.7, xgap 0.0178, IP_prev 19","d_velo_last -1.9, BBp 0.0494, age 26",4.51
+579328,Yusei Kikuchi,Los Angeles Angels,36,SP,112.0,20.7,4.52,77.0,23.0,4.09,67.7,22.0,4.92,3.93,31.0,10.0,High,Normal,"GSshare 1, age 35, fastball_avg_speed 95","GSshare 1, Kp 0.22, xgap 0.00257",4.52
+686753,Drey Jameson,Arizona Diamondbacks,29,RP,70.0,18.0,4.44,35.0,18.3,4.52,19.3,15.1,5.12,4.13,11.0,9.0,Normal,Normal,"fastball_avg_speed 96.4, BBp 0.116, Kp 0.151","d_velo_last -0.9, Kp 0.151, age 28",4.52
+641401,Connor Brogdon,Cleveland Guardians,32,RP,73.0,21.4,4.47,38.0,21.8,4.52,16.0,21.4,5.06,6.04,12.0,15.0,Normal,Normal,"xgap 0.0262, d_velo_last 0.4, IP_prev 16","BBp 0.0429, era_fip -0.975, Kp 0.214",4.52
+700249,Cade Povich,Baltimore Orioles,27,SP,90.0,21.3,4.52,55.0,23.6,4.1,37.0,17.5,4.38,4.99,16.0,19.0,Normal,Elevated,"GSshare 0.875, Kp 0.175, IP_prev 37","GSshare 0.875, Kp 0.175, age 26",4.52
+700241,Michael McGreevy,St. Louis Cardinals,26,SP,154.0,16.5,4.52,119.0,18.4,4.18,168.7,16.4,3.95,4.23,7.0,33.0,Normal,High,"GSshare 1, Kp 0.164, era_fip -0.278","d_velo_last -1.1, IP_prev 169, GSshare 1",4.52
+621381,Matt Strahm,Kansas City Royals,35,RP,84.0,21.8,4.47,49.0,22.2,4.53,35.7,18.6,7.32,7.14,10.0,12.0,Normal,Normal,"xgap 0.0253, age 34, IP_prev 35.7","d_velo_last -0.5, fastball_avg_speed 91.4, Kp 0.186",4.53
+657514,Brennan Bernardino,Colorado Rockies,35,RP,97.0,18.2,4.45,62.0,18.5,4.53,64.0,18.4,2.81,3.52,6.0,17.0,Normal,Elevated,"age 34, Kp 0.184, IP_prev 64","BBp 0.0562, fastball_avg_speed 89.7, Kp 0.184",4.53
+518886,Craig Kimbrel,Kansas City Royals,39,RP,84.0,21.4,4.44,49.0,21.8,4.53,46.0,20.4,4.5,4.12,15.0,7.0,Normal,Normal,"age 38, BBp 0.112, IP_prev 46","Kp 0.204, xgap -0.00418, whiff_percent 25.8",4.53
+668984,Casey Legumina,Tampa Bay Rays,30,RP,101.0,19.4,4.47,66.0,19.7,4.54,71.7,18.0,3.77,3.96,7.0,20.0,Normal,Elevated,"xgap 0.0128, Kp 0.18, IP_prev 71.7","d_velo_last -1.3, BBp 0.0623, Kp 0.18",4.54
+669372,J.T. Ginn,Athletics,28,SP,138.0,21.6,4.54,103.0,23.9,4.13,138.3,20.9,3.71,4.38,17.0,22.0,Normal,High,"GSshare 0.889, BBp 0.0983, xgap 0.00624","GSshare 0.889, d_velo_last -0.5, IP_prev 138",4.54
+670167,John Schreiber,New York Yankees,33,RP,97.0,18.5,4.47,62.0,18.8,4.54,60.3,16.3,3.28,4.62,11.0,11.0,Normal,Normal,"age 32, BBp 0.106, d_velo_last 0.3","Kp 0.163, era_fip -1.34, fastball_avg_speed 92.5",4.54
+622491,Luis Castillo,Chicago White Sox,34,SP,143.0,19.4,4.54,108.0,21.5,4.12,130.7,18.9,5.85,5.04,24.0,14.0,High,Normal,"GSshare 0.793, fastball_avg_speed 95.2, age 33","GSshare 0.793, Kp 0.189, IP_prev 131",4.54
+663947,Tyler Holton,Detroit Tigers,31,RP,104.0,18.7,4.49,69.0,19.0,4.54,72.0,18.3,2.75,4.06,5.0,22.0,Normal,High,"Kp 0.183, age 30, era_fip -1.31","fastball_avg_speed 89.8, BBp 0.0631, d_velo_last -0.7",4.54
+623149,Paul Sewald,Toronto Blue Jays,37,RP,89.0,21.3,4.49,54.0,21.7,4.54,53.3,24.2,4.72,5.24,10.0,11.0,Normal,Normal,"age 36, d_velo_last 0.9, IP_prev 53.3","BBp 0.0594, fastball_avg_speed 91.2, era_fip -0.512",4.54
+656240,Scott Blewett,Athletics,31,RP,83.0,19.3,4.49,48.0,19.6,4.55,37.3,21.2,3.13,3.56,7.0,16.0,Normal,Elevated,"xgap 0.01, IP_prev 37.3, age 30","d_velo_last -1, BBp 0.0688, Kp 0.212",4.55
+676680,Tom Cosgrove,Washington Nationals,31,RP,69.0,19.7,4.48,34.0,20.1,4.55,16.3,18.9,7.71,5.24,10.0,9.0,Normal,Normal,"xgap 0.06, d_velo_last 0.7, IP_prev 16.3","fastball_avg_speed 88.8, Kp 0.189, xgap 0.06",4.55
+814490,Ethan Pecko,Houston Astros,24,SP,77.0,19.1,4.55,42.0,21.2,4.17,34.3,16.4,3.93,5.05,10.0,18.0,Normal,Elevated,"GSshare 0.625, BBp 0.1, Kp 0.164","age 23, Kp 0.164, era_fip -1.12",4.55
+663423,Trent Thornton,Chicago Cubs,33,RP,88.0,18.1,4.48,53.0,18.4,4.55,48.3,15.8,3.35,5.21,13.0,10.0,Normal,Normal,"d_velo_last 1, age 32, Kp 0.158","era_fip -1.86, Kp 0.158, xgap -0.0135",4.55
+664129,Geoff Hartlieb,Athletics,33,RP,74.0,18.8,4.46,39.0,19.1,4.55,28.0,17.7,4.82,3.6,15.0,9.0,Normal,Normal,"xgap 0.0318, BBp 0.113, age 32","d_velo_last -0.6, Kp 0.177, xgap 0.0318",4.55
+669456,Shane Bieber,Toronto Blue Jays,32,SP,92.0,20.1,4.55,57.0,22.4,4.15,55.7,18.2,4.37,5.15,17.0,16.0,Normal,Elevated,"GSshare 1, age 31, BBp 0.0992","GSshare 1, fastball_avg_speed 91.2, Kp 0.182",4.55
+690925,Clayton Beeter,Washington Nationals,28,RP,86.0,23.1,4.46,52.0,23.5,4.56,48.0,22.5,4.5,5.43,11.0,9.0,Normal,Normal,"BBp 0.148, fastball_avg_speed 95.9, IP_prev 48","d_velo_last -0.8, era_fip -0.933, age 27",4.56
+684442,Kohl Drake,Arizona Diamondbacks,26,SP,70.0,20.1,4.56,35.0,22.3,4.17,20.7,17.9,6.53,6.2,13.0,20.0,Normal,Elevated,"GSshare 1, IP_prev 20.7, Kp 0.179","GSshare 1, fastball_avg_speed 90.4, age 25",4.56
+657044,Ryan Thompson,Arizona Diamondbacks,35,RP,84.0,17.2,4.5,50.0,17.5,4.56,40.7,15.6,4.43,3.81,7.0,14.0,Normal,Normal,"age 34, xgap 0.0149, Kp 0.156","fastball_avg_speed 90, Kp 0.156, BBp 0.0699",4.56
+805074,Yunior Marte,San Francisco Giants,23,SP,72.0,18.7,4.56,37.0,20.8,4.18,24.3,14.6,4.44,5.77,13.0,18.0,Normal,Elevated,"Kp 0.146, GSshare 0.6, IP_prev 24.3","age 22, Kp 0.146, era_fip -1.33",4.56
+676106,Emerson Hancock,Seattle Mariners,28,SP,138.0,19.7,4.56,103.0,21.9,4.17,138.7,22.3,3.57,4.0,12.0,28.0,Normal,High,"GSshare 1, fastball_avg_speed 93.9, Kp 0.223","d_velo_last -1.1, BBp 0.0565, GSshare 1",4.56
+681190,Randy Vásquez,San Diego Padres,28,SP,144.0,14.8,4.56,109.0,16.5,4.22,140.7,14.8,3.9,4.24,15.0,16.0,Normal,Elevated,"d_velo_last 1.6, GSshare 0.719, Kp 0.148","Kp 0.148, BBp 0.063, IP_prev 141",4.56
+605288,Adrian Houser,San Francisco Giants,34,SP,127.0,16.0,4.56,92.0,17.8,4.21,109.7,16.0,4.02,4.55,19.0,13.0,Elevated,Normal,"d_velo_last 0.6, age 33, fastball_avg_speed 94.7","Kp 0.16, BBp 0.0723, era_fip -0.528",4.56
+607259,Nick Martinez,Tampa Bay Rays,36,SP,167.0,15.2,4.56,132.0,16.9,4.22,180.0,15.1,3.1,3.96,15.0,27.0,Normal,High,"GSshare 1, age 35, Kp 0.151","BBp 0.036, IP_prev 180, GSshare 1",4.56
+664299,Cristian Javier,Houston Astros,30,SP,95.0,20.4,4.56,60.0,22.7,4.16,63.0,21.4,5.14,4.72,17.0,14.0,Elevated,Normal,"GSshare 0.706, BBp 0.101, xgap 0.00658","GSshare 0.706, Kp 0.214, fastball_avg_speed 92.5",4.56
+673540,Kodai Senga,New York Mets,34,RP,102.0,22.2,4.45,67.0,22.6,4.56,61.3,26.5,7.34,5.82,31.0,4.0,High,Normal,"d_velo_last 2.3, BBp 0.145, age 33","whiff_percent 28.2, xgap 0.0124, fastball_avg_speed 93.4",4.56
+686560,Gavin Collyer,Texas Rangers,26,RP,72.0,20.7,4.46,38.0,21.0,4.56,25.0,20.4,5.4,5.3,12.0,7.0,Normal,Normal,"BBp 0.168, IP_prev 25, fastball_avg_speed 94","age 25, Kp 0.204, d_velo_last nan",4.56
+695076,Rhett Lowder,Cincinnati Reds,25,SP,127.0,17.8,4.57,92.0,19.8,4.2,133.3,17.1,5.74,4.7,14.0,18.0,Normal,Elevated,"GSshare 0.897, Kp 0.171, BBp 0.0929","age 24, GSshare 0.897, Kp 0.171",4.57
+673513,Yuki Matsui,San Diego Padres,31,RP,98.0,22.7,4.48,63.0,23.1,4.57,64.0,26.2,1.83,4.18,12.0,11.0,Normal,Normal,"BBp 0.138, whiff_percent 31.9, era_fip -2.35","era_fip -2.35, whiff_percent 31.9, fastball_avg_speed 92",4.57
+663969,Tyler Phillips,Miami Marlins,29,SP,131.0,18.0,4.57,96.0,20.0,4.18,126.7,18.8,3.34,4.65,19.0,14.0,Elevated,Normal,"fastball_avg_speed 95.3, d_velo_last 0.4, BBp 0.104","era_fip -1.31, Kp 0.188, IP_prev 127",4.57
+573009,Joe Mantiply,Toronto Blue Jays,36,RP,74.0,18.5,4.52,40.0,18.8,4.57,27.0,19.8,3.0,3.58,6.0,16.0,Normal,Elevated,"age 35, IP_prev 27, xgap 0.00685","BBp 0.045, fastball_avg_speed 88.5, Kp 0.198",4.57
+683742,Jose Franco,Cincinnati Reds,26,RP,70.0,19.1,4.48,35.0,19.4,4.57,20.3,16.1,4.43,5.9,17.0,7.0,Normal,Normal,"BBp 0.172, fastball_avg_speed 95.1, xgap 0.016","era_fip -1.48, Kp 0.161, age 25",4.57
+666277,George Soriano,St. Louis Cardinals,28,RP,97.0,21.3,4.49,62.0,21.6,4.58,66.0,22.8,4.23,4.8,16.0,8.0,Normal,Normal,"fastball_avg_speed 96.1, d_velo_last 0.8, BBp 0.121","age 27, era_fip -0.569, whiff_percent 27.9",4.58
+681867,Cooper Criswell,Seattle Mariners,30,RP,82.0,17.1,4.52,47.0,17.4,4.59,40.7,18.0,3.32,3.79,9.0,10.0,Normal,Normal,"d_velo_last 1.3, xgap 0.0125, IP_prev 40.7","fastball_avg_speed 88.7, Kp 0.18, era_fip -0.469",4.59
+663436,Davis Martin,Chicago White Sox,30,SP,147.0,18.4,4.59,112.0,20.4,4.22,146.0,19.8,3.95,3.83,12.0,24.0,Normal,High,"GSshare 0.966, Kp 0.198, age 29","d_velo_last -1, GSshare 0.966, IP_prev 146",4.59
+676440,Tanner Bibee,Cleveland Guardians,28,SP,172.0,20.4,4.59,137.0,22.7,4.18,188.0,19.0,4.36,4.52,12.0,30.0,Normal,High,"GSshare 1, Kp 0.19, xgap 0.00266","IP_prev 188, GSshare 1, d_velo_last -0.8",4.59
+681799,Ethan Roberts,Chicago Cubs,29,RP,74.0,18.3,4.5,39.0,18.6,4.59,25.7,15.5,4.21,5.28,16.0,8.0,Normal,Normal,"d_velo_last 1.5, BBp 0.127, Kp 0.155","Kp 0.155, era_fip -1.07, fastball_avg_speed 92.2",4.59
+677865,Justin Bruihl,St. Louis Cardinals,30,RP,100.0,17.1,4.51,65.0,17.4,4.59,77.7,15.3,3.59,3.95,7.0,14.0,Normal,Normal,"d_velo_last 0.4, Kp 0.153, IP_prev 77.7","Kp 0.153, fastball_avg_speed 90.2, era_fip -0.357",4.59
+665152,Dean Kremer,Minnesota Twins,31,SP,122.0,20.4,4.6,87.0,22.7,4.18,90.3,23.6,4.68,4.78,16.0,20.0,Normal,Elevated,"GSshare 1, age 30, IP_prev 90.3","GSshare 1, d_velo_last -0.8, fastball_avg_speed 92.8",4.6
+674003,Cody Bradford,Texas Rangers,29,SP,82.0,16.9,4.6,47.0,18.8,4.25,44.0,11.4,4.3,4.62,10.0,26.0,Normal,High,"GSshare 0.8, Kp 0.114, IP_prev 44","BBp 0.0518, Kp 0.114, fastball_avg_speed 89",4.6
+671162,Connor Thomas,Kansas City Royals,29,RP,73.0,18.0,4.53,38.0,18.3,4.6,25.7,15.3,7.01,5.01,12.0,9.0,Normal,Normal,"d_velo_last 1.6, xgap 0.0385, Kp 0.153","fastball_avg_speed 90.1, Kp 0.153, BBp 0.0763",4.6
+607455,Anthony Banda,Minnesota Twins,33,RP,84.0,20.6,4.51,49.0,20.9,4.6,34.3,21.2,4.46,4.32,10.0,11.0,Normal,Normal,"fastball_avg_speed 95.4, age 32, IP_prev 34.3","d_velo_last -1.3, Kp 0.212, whiff_percent 27.5",4.6
+641312,Shaun Anderson,Los Angeles Angels,32,RP,71.0,18.6,4.53,36.0,18.9,4.6,20.0,18.3,7.65,5.65,17.0,6.0,Normal,Normal,"xgap 0.0312, d_velo_last 0.9, BBp 0.108","Kp 0.183, fastball_avg_speed 92.7, xgap 0.0312",4.6
+594580,Sam Moll,Cincinnati Reds,35,RP,90.0,20.8,4.51,55.0,21.2,4.6,56.3,21.8,4.79,4.18,11.0,8.0,Normal,Normal,"age 34, BBp 0.117, xgap 0.00855","fastball_avg_speed 91.9, Kp 0.218, d_velo_last -0.1",4.6
+682995,Hunter Barco,Pittsburgh Pirates,26,RP,69.0,19.4,4.53,34.0,19.7,4.61,17.7,16.1,7.64,7.01,13.0,7.0,Normal,Normal,"BBp 0.149, xgap 0.0212, IP_prev 17.7","Kp 0.161, age 25, xgap 0.0212",4.61
+640448,Kyle Finnegan,Detroit Tigers,35,RP,96.0,18.6,4.52,61.0,18.9,4.61,60.7,17.4,4.3,5.42,19.0,8.0,Elevated,Normal,"fastball_avg_speed 96.4, BBp 0.126, age 34","Kp 0.174, era_fip -1.12, d_velo_last -0.1",4.61
+696522,Hayden Juenger,Athletics,26,RP,68.0,16.1,4.53,33.0,16.4,4.61,16.0,7.4,9.0,4.04,9.0,8.0,Normal,Normal,"Kp 0.0741, xgap 0.016, IP_prev 16","Kp 0.0741, age 25, d_velo_last nan",4.61
+593958,Eduardo Rodriguez,Arizona Diamondbacks,34,SP,170.0,18.1,4.61,135.0,20.1,4.22,189.7,18.1,2.89,3.89,17.0,23.0,Normal,High,"GSshare 1, age 33, Kp 0.181","IP_prev 190, GSshare 1, Kp 0.181",4.61
+621366,Ryan Borucki,San Francisco Giants,33,RP,75.0,18.7,4.53,40.0,19.0,4.61,23.7,14.4,4.94,4.87,12.0,13.0,Normal,Normal,"age 32, xgap 0.0108, Kp 0.144","Kp 0.144, d_velo_last -0.7, whiff_percent 29.4",4.61
+657571,Caleb Ferguson,St. Louis Cardinals,30,RP,83.0,20.0,4.53,48.0,20.4,4.61,33.0,20.7,5.18,4.92,7.0,11.0,Normal,Normal,"BBp 0.127, IP_prev 33, xgap 0.00471","d_velo_last -1.5, fastball_avg_speed 91.7, Kp 0.207",4.61
+694346,Trey Gibson,Baltimore Orioles,25,SP,80.0,20.7,4.62,45.0,23.0,4.2,39.7,20.0,6.13,5.65,20.0,10.0,Elevated,Normal,"GSshare 0.889, BBp 0.146, IP_prev 39.7","age 24, GSshare 0.889, Kp 0.2",4.62
+806960,Luis Morales,Athletics,24,RP,73.0,19.7,4.54,38.0,20.0,4.62,16.0,14.4,13.5,9.97,23.0,6.0,High,Normal,"fastball_avg_speed 97.2, BBp 0.156, xgap 0.0205","age 23, Kp 0.144, d_velo_last -0.3",4.62
+680802,Ryan Weiss,Houston Astros,30,RP,73.0,21.5,4.53,38.0,21.9,4.62,26.0,22.9,7.62,7.1,23.0,6.0,High,Normal,"xgap 0.047, BBp 0.153, fastball_avg_speed 94.7","xgap 0.047, Kp 0.229, d_velo_last nan",4.62
+678020,Seth Halvorsen,Los Angeles Dodgers,27,RP,78.0,19.3,4.55,44.0,19.6,4.63,29.0,16.3,5.9,6.17,17.0,10.0,Normal,Normal,"fastball_avg_speed 99.4, BBp 0.121, xgap 0.0133","d_velo_last -1.1, Kp 0.163, age 26",4.63
+676510,Nolan Hoffman,Kansas City Royals,29,RP,68.0,20.1,4.56,33.0,20.5,4.63,15.0,17.9,3.6,3.3,5.0,20.0,Normal,Elevated,"xgap 0.0235, IP_prev 15, Kp 0.179","d_velo_last -2.7, Kp 0.179, fastball_avg_speed 91.6",4.63
+608718,Brent Suter,Atlanta Braves,37,RP,112.0,17.8,4.58,77.0,18.1,4.63,91.0,20.7,3.36,3.53,7.0,13.0,Normal,Normal,"age 36, d_velo_last 0.6, Kp 0.207","fastball_avg_speed 88, BBp 0.0665, Kp 0.207",4.63
+643511,Tyler Rogers,Toronto Blue Jays,36,RP,103.0,14.6,4.58,68.0,14.9,4.63,71.0,13.6,1.77,3.35,3.0,20.0,Normal,Elevated,"age 35, Kp 0.136, era_fip -1.58","fastball_avg_speed 83.2, Kp 0.136, era_fip -1.58",4.63
+605447,Jordan Romano,Colorado Rockies,34,RP,81.0,22.3,4.55,46.0,22.7,4.63,33.7,25.5,5.61,4.11,11.0,8.0,Normal,Normal,"xgap 0.0267, BBp 0.124, age 33","d_velo_last -1.8, whiff_percent 28.1, xgap 0.0267",4.63
+703615,Jose Cabrera,Arizona Diamondbacks,25,SP,74.0,18.7,4.64,39.0,20.7,4.26,28.3,15.5,5.72,5.92,14.0,17.0,Normal,Elevated,"xgap 0.021, GSshare 0.625, Kp 0.155","age 24, Kp 0.155, fastball_avg_speed 92.3",4.64
+694680,Trevor Martin,Los Angeles Angels,26,RP,68.0,18.1,4.57,33.0,18.4,4.65,15.3,12.3,4.11,7.08,14.0,18.0,Normal,Elevated,"xgap 0.056, Kp 0.123, IP_prev 15.3","era_fip -2.97, Kp 0.123, age 25",4.65
+668820,Max Kranick,Washington Nationals,29,RP,73.0,16.8,4.57,38.0,17.1,4.65,18.3,11.7,9.33,7.03,16.0,6.0,Normal,Normal,"BBp 0.138, fastball_avg_speed 95.5, xgap 0.0155","Kp 0.117, d_velo_last -0.2, age 28",4.65
+689441,Coleman Crow,Milwaukee Brewers,26,SP,69.0,17.9,4.65,34.0,19.8,4.29,18.7,11.8,5.3,4.55,10.0,20.0,Normal,Elevated,"GSshare 0.8, Kp 0.118, IP_prev 18.7","Kp 0.118, fastball_avg_speed 89.3, age 25",4.65
+656550,Grant Holmes,Atlanta Braves,31,SP,147.0,19.7,4.66,112.0,21.9,4.26,151.7,17.9,3.44,4.75,20.0,21.0,Elevated,Elevated,"GSshare 0.935, BBp 0.0966, Kp 0.179","GSshare 0.935, era_fip -1.31, IP_prev 152",4.66
+621097,Jacob Waguespack,Detroit Tigers,33,RP,84.0,19.3,4.57,48.0,19.6,4.66,47.0,19.1,2.49,4.55,7.0,14.0,Normal,Normal,"age 32, BBp 0.0984, IP_prev 47","era_fip -2.06, fastball_avg_speed 90.3, Kp 0.191",4.66
+623437,Justin Topa,New York Yankees,36,RP,77.0,16.7,4.58,42.0,17.0,4.66,22.0,13.9,6.95,6.01,11.0,7.0,Normal,Normal,"age 35, BBp 0.111, Kp 0.139","Kp 0.139, d_velo_last -0.4, fastball_avg_speed 92.9",4.66
+681347,Mike Burrows,Houston Astros,27,SP,117.0,20.1,4.66,82.0,22.4,4.23,94.7,17.7,5.99,5.63,21.0,20.0,Elevated,Elevated,"GSshare 0.944, fastball_avg_speed 95.1, xgap 0.0176","GSshare 0.944, d_velo_last -0.7, Kp 0.177",4.66
+656756,Jordan Montgomery,Texas Rangers,34,RP,73.0,17.1,4.59,38.0,17.4,4.66,26.0,19.2,4.15,3.87,8.0,13.0,Normal,Normal,"age 33, IP_prev 26, Kp 0.192","BBp 0.0577, fastball_avg_speed 91.4, Kp 0.192",4.66
+680730,Mitchell Parker,Washington Nationals,27,RP,96.0,16.9,4.6,61.0,17.2,4.67,39.7,19.1,6.58,5.47,8.0,11.0,Normal,Normal,"d_velo_last 0.6, IP_prev 39.7, Kp 0.191","age 26, Kp 0.191, BBp 0.073",4.67
+694918,Blade Tidwell,San Francisco Giants,26,SP,90.0,19.3,4.67,55.0,21.4,4.28,56.7,19.6,4.45,4.74,11.0,18.0,Normal,Elevated,"fastball_avg_speed 94.6, Kp 0.196, IP_prev 56.7","d_velo_last -1.1, age 25, Kp 0.196",4.67
+472610,Luis García,Minnesota Twins,40,RP,73.0,17.1,4.59,38.0,17.4,4.67,15.0,8.1,9.0,5.43,12.0,9.0,Normal,Normal,"age 39, fastball_avg_speed 96.2, Kp 0.0811","d_velo_last -1.9, Kp 0.0811, BBp 0.0811",4.67
+663362,Matt Waldron,Washington Nationals,30,RP,82.0,18.5,4.61,47.0,18.8,4.68,42.7,17.0,6.54,4.6,10.0,14.0,Normal,Normal,"xgap 0.0423, d_velo_last 0.3, Kp 0.17","BBp 0.0567, fastball_avg_speed 90, Kp 0.17",4.68
+666157,Nick Lodolo,Cincinnati Reds,29,SP,130.0,20.4,4.68,95.0,22.6,4.28,108.7,17.1,4.97,5.7,22.0,19.0,Elevated,Elevated,"GSshare 1, Kp 0.171, BBp 0.0947","GSshare 1, Kp 0.171, era_fip -0.735",4.68
+663738,Daniel Lynch IV,Kansas City Royals,30,RP,110.0,16.3,4.6,75.0,16.6,4.68,86.0,15.7,4.08,4.51,10.0,15.0,Normal,Normal,"Kp 0.157, d_velo_last 0.2, fastball_avg_speed 93.9","Kp 0.157, BBp 0.073, era_fip -0.425",4.68
+669854,Ronel Blanco,Houston Astros,33,SP,82.0,21.3,4.68,47.0,23.6,4.25,33.7,20.3,6.68,6.37,22.0,10.0,Elevated,Normal,"BBp 0.112, GSshare 0.625, age 32","Kp 0.203, whiff_percent 28.9, GSshare 0.625",4.68
+695534,Chase Petty,Cincinnati Reds,24,RP,76.0,16.1,4.6,41.0,16.3,4.68,31.7,10.8,4.83,5.75,13.0,16.0,Normal,Elevated,"fastball_avg_speed 96.3, Kp 0.108, d_velo_last 0.5","Kp 0.108, age 23, BBp 0.0647",4.68
+663372,Ryan Feltner,Colorado Rockies,30,SP,125.0,17.5,4.69,90.0,19.4,4.29,123.3,16.8,5.4,5.05,30.0,13.0,High,Normal,"GSshare 0.846, d_velo_last 1.1, xgap 0.0164","Kp 0.168, GSshare 0.846, IP_prev 123",4.69
+663765,Jake Woodford,Tampa Bay Rays,30,RP,78.0,17.0,4.63,42.0,17.3,4.69,27.7,18.7,7.81,4.51,6.0,11.0,Normal,Normal,"xgap 0.0143, IP_prev 27.7, Kp 0.187","BBp 0.0597, d_velo_last -0.7, Kp 0.187",4.69
+671096,Andrew Abbott,Cincinnati Reds,28,SP,160.0,19.1,4.69,125.0,21.3,4.27,166.0,18.0,4.61,4.93,17.0,21.0,Normal,Elevated,"GSshare 1, BBp 0.104, Kp 0.18","GSshare 1, IP_prev 166, Kp 0.18",4.69
+656605,Mitch Keller,Pittsburgh Pirates,31,SP,136.0,18.4,4.69,100.0,20.5,4.31,115.7,17.7,5.29,4.54,14.0,20.0,Normal,Elevated,"GSshare 1, Kp 0.177, age 30","d_velo_last -1.2, GSshare 1, Kp 0.177",4.69
+689546,Nick Davila,Seattle Mariners,28,RP,74.0,16.3,4.61,39.0,16.6,4.7,27.3,10.9,4.94,4.97,9.0,10.0,Normal,Normal,"fastball_avg_speed 94.8, Kp 0.109, BBp 0.109","Kp 0.109, age 27, d_velo_last nan",4.7
+544150,Albert Suárez,Baltimore Orioles,37,RP,93.0,16.9,4.63,58.0,17.2,4.7,63.0,17.6,3.86,4.24,10.0,12.0,Normal,Normal,"age 36, Kp 0.176, IP_prev 63","Kp 0.176, fastball_avg_speed 91.7, BBp 0.0763",4.7
+641743,Anthony Kay,Chicago White Sox,32,SP,139.0,18.1,4.7,104.0,20.1,4.33,158.0,18.2,4.44,4.75,21.0,19.0,Elevated,Elevated,"GSshare 0.939, fastball_avg_speed 94.5, age 31","GSshare 0.939, IP_prev 158, Kp 0.182",4.7
+665871,Javier Assad,Chicago Cubs,29,RP,111.0,17.1,4.63,76.0,17.4,4.71,94.3,16.7,3.63,4.92,11.0,14.0,Normal,Normal,"d_velo_last 1.4, Kp 0.167, era_fip -1.3","Kp 0.167, era_fip -1.3, BBp 0.0714",4.71
+671111,Sammy Peralta,Los Angeles Angels,29,RP,73.0,19.4,4.63,38.0,19.7,4.71,23.0,20.5,6.65,5.06,6.0,13.0,Normal,Normal,"xgap 0.0338, IP_prev 23, Kp 0.205","fastball_avg_speed 88.7, d_velo_last -0.4, Kp 0.205",4.71
+657424,Matt Gage,San Francisco Giants,34,RP,77.0,18.5,4.62,42.0,18.9,4.71,27.3,17.5,5.6,6.32,15.0,8.0,Normal,Normal,"xgap 0.032, BBp 0.135, age 33","Kp 0.175, era_fip -0.722, d_velo_last -0.3",4.71
+656222,Jalen Beeks,Texas Rangers,33,RP,79.0,18.3,4.64,44.0,18.6,4.71,26.0,18.6,3.81,5.41,6.0,18.0,Normal,Elevated,"age 32, IP_prev 26, Kp 0.186","d_velo_last -1.2, era_fip -1.6, Kp 0.186",4.71
+695034,Kade Morris,Athletics,25,RP,69.0,17.3,4.63,34.0,17.6,4.71,17.3,11.2,10.9,7.43,22.0,12.0,Elevated,Normal,"xgap 0.106, Kp 0.112, IP_prev 17.3","Kp 0.112, age 24, xgap 0.106",4.71
+571948,Hoby Milner,Seattle Mariners,36,RP,88.0,17.0,4.65,53.0,17.3,4.71,42.0,14.1,3.64,4.39,4.0,19.0,Normal,Elevated,"age 35, Kp 0.141, IP_prev 42","fastball_avg_speed 87.5, BBp 0.0565, Kp 0.141",4.71
+702275,JR Ritchie,Atlanta Braves,24,SP,97.0,21.1,4.71,62.0,23.5,4.29,73.3,20.9,4.91,5.55,15.0,13.0,Normal,Normal,"BBp 0.132, GSshare 0.647, Kp 0.209","age 23, era_fip -0.645, Kp 0.209",4.71
+686930,Mason Barnett,Athletics,26,RP,87.0,20.6,4.64,52.0,20.9,4.73,50.0,21.8,7.02,6.66,22.0,8.0,Elevated,Normal,"xgap 0.0442, BBp 0.131, d_velo_last 0.6","age 25, Kp 0.218, xgap 0.0442",4.73
+677976,Randy Dobnak,Kansas City Royals,32,SP,98.0,16.3,4.73,63.0,18.1,4.38,74.3,15.3,3.51,4.22,13.0,19.0,Normal,Elevated,"GSshare 0.867, Kp 0.153, age 31","Kp 0.153, GSshare 0.867, d_velo_last -0.5",4.73
+693313,Carson Seymour,San Francisco Giants,28,RP,79.0,17.8,4.65,44.0,18.1,4.73,31.7,16.4,4.55,5.72,13.0,10.0,Normal,Normal,"fastball_avg_speed 96, BBp 0.114, Kp 0.164","Kp 0.164, era_fip -1.17, age 27",4.73
+571927,Steven Matz,Tampa Bay Rays,36,RP,108.0,16.9,4.68,73.0,17.2,4.74,80.3,17.8,5.49,5.02,10.0,13.0,Normal,Normal,"age 35, Kp 0.178, fastball_avg_speed 93.9","d_velo_last -0.9, Kp 0.178, BBp 0.0731",4.74
+607481,Aaron Bummer,Kansas City Royals,33,RP,74.0,19.9,4.66,39.0,20.2,4.74,16.7,14.8,10.26,9.16,10.0,10.0,Normal,Normal,"xgap 0.0266, BBp 0.125, age 32","d_velo_last -1.1, Kp 0.148, fastball_avg_speed 91.1",4.74
+605400,Aaron Nola,Philadelphia Phillies,34,SP,157.0,22.0,4.75,122.0,24.4,4.28,175.3,23.8,4.67,4.87,23.0,19.0,Elevated,Elevated,"GSshare 1, xgap 0.0263, age 33","IP_prev 175, GSshare 1, fastball_avg_speed 91.1",4.75
+685299,Tanner Gordon,Colorado Rockies,29,SP,119.0,17.9,4.75,84.0,19.9,4.33,103.7,18.0,6.68,4.85,14.0,17.0,Normal,Elevated,"xgap 0.0453, Kp 0.18, d_velo_last 0.2","BBp 0.0507, Kp 0.18, fastball_avg_speed 92.4",4.75
+663574,Tony Santillan,Cincinnati Reds,30,RP,88.0,21.7,4.68,53.0,22.0,4.77,40.7,18.8,6.42,7.06,9.0,10.0,Normal,Normal,"BBp 0.147, fastball_avg_speed 95.6, IP_prev 40.7","d_velo_last -1.8, Kp 0.188, era_fip -0.641",4.77
+622608,Antonio Senzatela,Milwaukee Brewers,32,RP,110.0,15.0,4.7,75.0,15.3,4.78,73.3,19.3,4.05,3.67,12.0,9.0,Normal,Normal,"fastball_avg_speed 95, d_velo_last 0.3, age 31","Kp 0.193, xgap 0.00597, BBp 0.0836",4.78
+664875,Justin Lawrence,Washington Nationals,32,RP,79.0,21.4,4.67,44.0,21.8,4.78,34.3,24.3,7.34,6.97,21.0,4.0,Elevated,Normal,"BBp 0.158, fastball_avg_speed 95.2, d_velo_last 0.6","xgap 0.0146, whiff_percent 25.7, Kp 0.243",4.78
+669270,Joel Kuhnel,San Francisco Giants,32,RP,82.0,16.2,4.7,48.0,16.5,4.78,45.0,13.9,4.4,5.34,10.0,13.0,Normal,Normal,"Kp 0.139, age 31, IP_prev 45","Kp 0.139, era_fip -0.944, d_velo_last nan",4.78
+680573,Simeon Woods Richardson,Toronto Blue Jays,26,SP,104.0,19.0,4.78,69.0,21.1,4.37,66.0,13.2,6.68,5.83,13.0,14.0,Normal,Normal,"BBp 0.122, Kp 0.132, xgap 0.00809","Kp 0.132, age 25, d_velo_last -0.6",4.78
+656288,Griffin Canning,San Diego Padres,31,RP,112.0,19.3,4.7,77.0,19.6,4.79,88.7,22.3,5.68,4.75,15.0,10.0,Normal,Normal,"BBp 0.105, d_velo_last 0.2, xgap 0.00345","Kp 0.223, xgap 0.00345, IP_prev 88.7",4.79
+693821,Bryce Elder,Atlanta Braves,28,SP,150.0,19.0,4.8,115.0,21.2,4.39,149.0,19.1,4.11,4.62,12.0,28.0,Normal,High,"GSshare 1, Kp 0.191, xgap 0.00221","d_velo_last -0.9, GSshare 1, IP_prev 149",4.8
+615698,Cal Quantrill,Texas Rangers,32,RP,127.0,16.6,4.73,92.0,16.9,4.8,110.0,18.3,2.86,4.01,11.0,18.0,Normal,Elevated,"d_velo_last 0.5, age 31, Kp 0.183","BBp 0.0564, era_fip -1.15, Kp 0.183",4.8
+543056,Danny Coulombe,Boston Red Sox,37,RP,75.0,18.3,4.71,40.0,18.6,4.8,22.0,10.4,4.5,4.96,7.0,8.0,Normal,Normal,"BBp 0.156, age 36, Kp 0.104","fastball_avg_speed 87.7, Kp 0.104, era_fip -0.463",4.8
+669060,Bryse Wilson,Milwaukee Brewers,29,RP,82.0,17.4,4.75,47.0,17.7,4.81,35.3,20.5,4.33,3.61,4.0,18.0,Normal,Elevated,"IP_prev 35.3, Kp 0.205, d_velo_last 0","BBp 0.0199, fastball_avg_speed 90.9, Kp 0.205",4.81
+688642,Zach Agnos,Colorado Rockies,26,RP,109.0,15.4,4.73,74.0,15.6,4.81,91.0,14.3,5.93,4.57,7.0,16.0,Normal,Elevated,"Kp 0.143, BBp 0.086, fastball_avg_speed 93.4","Kp 0.143, d_velo_last -0.8, age 25",4.81
+668678,Zac Gallen,Arizona Diamondbacks,31,SP,132.0,18.1,4.81,97.0,20.1,4.41,105.3,13.6,6.07,5.34,17.0,19.0,Elevated,Elevated,"GSshare 0.909, Kp 0.136, age 30","Kp 0.136, GSshare 0.909, BBp 0.0742",4.81
+683352,Mitch Bratt,Arizona Diamondbacks,23,SP,82.0,18.1,4.81,47.0,20.1,4.43,44.0,15.5,4.7,5.12,20.0,15.0,Elevated,Normal,"GSshare 1, BBp 0.139, xgap 0.029","age 22, GSshare 1, Kp 0.155",4.81
+453286,Max Scherzer,Toronto Blue Jays,42,SP,111.0,19.9,4.81,76.0,22.2,4.38,84.7,18.7,5.74,5.11,25.0,13.0,High,Normal,"GSshare 1, age 41, xgap 0.00935","d_velo_last -1, GSshare 1, Kp 0.187",4.81
+691769,Philip Abner,San Francisco Giants,25,RP,70.0,18.0,4.73,35.0,18.3,4.82,19.0,11.6,7.11,7.89,8.0,12.0,Normal,Normal,"BBp 0.128, Kp 0.116, IP_prev 19","Kp 0.116, age 24, fastball_avg_speed 90.6",4.82
+677944,Slade Cecconi,Cleveland Guardians,28,SP,134.0,19.0,4.82,99.0,21.2,4.41,121.0,18.8,4.91,4.55,8.0,27.0,Normal,High,"GSshare 0.75, Kp 0.188, xgap 8.76e-05","d_velo_last -2.1, Kp 0.188, GSshare 0.75",4.82
+592662,Robbie Ray,San Diego Padres,35,SP,161.0,20.3,4.82,126.0,22.6,4.39,165.7,19.9,3.59,4.69,22.0,17.0,Elevated,Elevated,"GSshare 0.968, age 34, BBp 0.12","IP_prev 166, GSshare 0.968, d_velo_last -0.6",4.82
+641755,Tyler Kinley,Detroit Tigers,36,RP,96.0,20.0,4.74,61.0,20.3,4.82,57.3,20.7,3.45,5.21,14.0,11.0,Normal,Normal,"age 35, fastball_avg_speed 94.9, BBp 0.112","era_fip -1.76, d_velo_last -0.7, whiff_percent 29.8",4.82
+702474,Mike Paredes,Minnesota Twins,26,SP,77.0,16.7,4.83,42.0,18.5,4.46,34.3,12.3,4.72,5.66,11.0,20.0,Normal,Elevated,"Kp 0.123, IP_prev 34.3, GSshare 0.556","Kp 0.123, age 25, fastball_avg_speed 91.4",4.83
+661563,Luis Gil,New York Yankees,29,RP,79.0,19.5,4.72,44.0,19.9,4.83,27.3,13.7,4.61,7.12,21.0,11.0,Elevated,Normal,"BBp 0.145, fastball_avg_speed 95.8, Kp 0.137","era_fip -2.51, Kp 0.137, age 28",4.83
+669212,Eli Morgan,Kansas City Royals,31,RP,70.0,18.5,4.75,35.0,18.8,4.83,19.3,17.6,5.12,6.51,9.0,14.0,Normal,Normal,"xgap 0.0202, IP_prev 19.3, BBp 0.0989","d_velo_last -0.7, era_fip -1.39, Kp 0.176",4.83
+675540,Xzavion Curry,New York Mets,28,RP,71.0,17.8,4.76,36.0,18.1,4.83,21.3,16.0,5.48,7.37,9.0,15.0,Normal,Normal,"xgap 0.0145, IP_prev 21.3, Kp 0.16","era_fip -1.88, Kp 0.16, fastball_avg_speed 91.1",4.83
+640455,Sean Manaea,New York Mets,35,SP,141.0,21.4,4.84,106.0,23.8,4.42,150.7,22.1,4.78,4.54,8.0,23.0,Normal,High,"age 34, GSshare 0.576, xgap 0.00628","d_velo_last -1.5, fastball_avg_speed 90.8, IP_prev 151",4.84
+605135,Chris Bassitt,Baltimore Orioles,38,SP,128.0,17.6,4.85,93.0,19.5,4.46,102.0,16.1,4.41,4.31,25.0,13.0,High,Normal,"GSshare 0.9, age 37, d_velo_last 0.8","Kp 0.161, GSshare 0.9, fastball_avg_speed 91.3",4.85
+696131,Mason Black,Kansas City Royals,27,RP,76.0,17.5,4.75,41.0,17.8,4.85,31.3,13.4,4.31,6.48,13.0,9.0,Normal,Normal,"BBp 0.141, d_velo_last 0.9, Kp 0.134","era_fip -2.17, Kp 0.134, age 26",4.85
+687931,Carson Whisenhunt,San Francisco Giants,26,SP,80.0,17.9,4.85,45.0,19.9,4.46,34.7,15.9,6.49,5.38,25.0,13.0,High,Normal,"GSshare 1, BBp 0.128, Kp 0.159","GSshare 1, Kp 0.159, age 25",4.85
+676571,PJ Poulin,Washington Nationals,30,RP,81.0,19.1,4.77,46.0,19.4,4.86,36.7,16.3,2.7,4.95,7.0,15.0,Normal,Normal,"BBp 0.137, Kp 0.163, IP_prev 36.7","era_fip -2.25, d_velo_last -1.1, fastball_avg_speed 90",4.86
+681293,Spencer Arrighetti,Toronto Blue Jays,27,SP,119.0,22.3,4.86,84.0,24.8,4.42,110.7,21.5,4.96,5.44,17.0,14.0,Normal,Normal,"GSshare 0.792, BBp 0.13, d_velo_last 0.2","GSshare 0.792, age 26, fastball_avg_speed 91.8",4.86
+656638,Alex Lange,Kansas City Royals,31,RP,90.0,20.7,4.76,55.0,21.1,4.87,60.0,21.8,6.75,5.87,12.0,10.0,Normal,Normal,"xgap 0.0281, BBp 0.12, fastball_avg_speed 94.9","d_velo_last -1.4, Kp 0.218, whiff_percent 28.1",4.87
+676760,Ron Marinaccio,Cincinnati Reds,31,RP,90.0,19.4,4.79,55.0,19.8,4.88,57.7,18.5,6.09,5.68,8.0,13.0,Normal,Normal,"xgap 0.0175, BBp 0.104, Kp 0.185","d_velo_last -0.9, Kp 0.185, fastball_avg_speed 91.7",4.88
+573124,Taylor Rogers,Minnesota Twins,36,RP,95.0,19.5,4.8,60.0,19.8,4.88,60.3,19.6,4.33,4.18,8.0,12.0,Normal,Normal,"age 35, xgap 0.0227, BBp 0.112","d_velo_last -1.7, Kp 0.196, fastball_avg_speed 91.8",4.88
+623474,Jimmy Herget,Colorado Rockies,33,RP,95.0,20.3,4.82,60.0,20.6,4.89,53.7,19.8,5.7,5.39,4.0,20.0,Normal,Elevated,"xgap 0.0234, BBp 0.11, age 32","d_velo_last -3.4, fastball_avg_speed 90.5, Kp 0.198",4.89
+642232,Ryan Yarbrough,New York Yankees,35,RP,98.0,17.4,4.82,63.0,17.7,4.9,63.3,18.3,3.69,3.45,5.0,14.0,Normal,Normal,"age 34, d_velo_last 0.4, Kp 0.183","fastball_avg_speed 85.8, Kp 0.183, xgap -0.0119",4.9
+519141,Drew Pomeranz,Chicago Cubs,38,RP,80.0,18.7,4.82,44.0,19.1,4.9,29.0,12.6,5.59,6.93,12.0,10.0,Normal,Normal,"age 37, BBp 0.119, Kp 0.126","Kp 0.126, era_fip -1.34, d_velo_last -0.6",4.9
+669947,Jesse Scholtens,Tampa Bay Rays,33,RP,85.0,19.1,4.85,50.0,19.4,4.91,47.7,17.7,4.34,5.95,6.0,24.0,Normal,High,"age 32, xgap 0.00965, Kp 0.177","d_velo_last -2.7, era_fip -1.61, Kp 0.177",4.91
+674370,Osvaldo Bido,Chicago White Sox,31,RP,77.0,18.2,4.81,42.0,18.5,4.91,18.7,13.6,6.27,6.26,19.0,7.0,Elevated,Normal,"d_velo_last 0.9, BBp 0.123, xgap 0.0123","Kp 0.136, xgap 0.0123, era_fip 0.00747",4.91
+807743,Sean Sullivan,Colorado Rockies,24,SP,71.0,18.2,4.92,36.0,20.3,4.53,22.3,14.0,8.87,6.46,21.0,19.0,Elevated,Elevated,"xgap 0.126, GSshare 1, Kp 0.14","fastball_avg_speed 86.4, age 23, Kp 0.14",4.92
+687223,Carson Palmquist,Washington Nationals,26,SP,72.0,18.8,4.93,37.0,20.9,4.53,16.3,19.2,7.71,4.08,14.0,10.0,Normal,Normal,"xgap 0.0476, d_velo_last 0.6, IP_prev 16.3","fastball_avg_speed 88.9, age 25, Kp 0.192",4.93
+669920,Jason Alexander,Houston Astros,34,SP,77.0,18.5,4.93,42.0,20.5,4.52,18.3,16.7,9.33,5.88,13.0,10.0,Normal,Normal,"xgap 0.0183, age 33, IP_prev 18.3","Kp 0.167, fastball_avg_speed 90.9, d_velo_last -0.5",4.93
+688297,Chris Roycroft,Athletics,30,RP,81.0,17.0,4.83,46.0,17.3,4.93,38.3,15.3,6.57,6.86,17.0,8.0,Elevated,Normal,"d_velo_last 0.8, xgap 0.0248, BBp 0.111","Kp 0.153, era_fip -0.282, xgap 0.0248",4.93
+676664,JP Sears,San Diego Padres,31,SP,90.0,18.1,4.94,55.0,20.2,4.52,32.7,17.5,4.68,5.15,20.0,15.0,Elevated,Normal,"GSshare 0.75, d_velo_last 0.6, xgap 0.012","Kp 0.175, GSshare 0.75, fastball_avg_speed 91.9",4.94
+691951,Sam Aldegheri,Los Angeles Angels,25,SP,78.0,17.6,4.94,43.0,19.5,4.56,33.7,14.6,5.08,5.33,12.0,16.0,Normal,Elevated,"GSshare 0.667, BBp 0.113, Kp 0.146","Kp 0.146, age 24, fastball_avg_speed 91.5",4.94
+696270,Ryan Johnson,Los Angeles Angels,24,SP,112.0,19.2,4.97,76.0,21.4,4.56,100.0,18.1,5.04,5.33,9.0,28.0,Normal,High,"GSshare 0.864, xgap 0.00868, BBp 0.0984","d_velo_last -1.6, age 23, fastball_avg_speed 90.7",4.97
+663992,Richard Lovelady,Washington Nationals,31,RP,79.0,18.5,4.87,44.0,18.8,4.97,35.0,18.0,4.11,5.59,13.0,11.0,Normal,Normal,"BBp 0.14, xgap 0.013, IP_prev 35","era_fip -1.47, Kp 0.18, fastball_avg_speed 91.5",4.97
+607625,Seth Lugo,Kansas City Royals,37,SP,161.0,17.2,4.98,126.0,19.1,4.58,172.3,17.8,5.17,4.38,18.0,17.0,Elevated,Elevated,"GSshare 1, age 36, Kp 0.178","IP_prev 172, GSshare 1, fastball_avg_speed 91.1",4.98
+663978,Chris Paddack,Texas Rangers,31,SP,104.0,16.4,4.98,69.0,18.3,4.59,57.0,15.0,6.79,4.85,11.0,17.0,Normal,Elevated,"GSshare 0.643, Kp 0.15, age 30","d_velo_last -0.9, Kp 0.15, BBp 0.0712",4.98
+650644,Aaron Civale,Chicago Cubs,32,RP,126.0,18.4,4.93,91.0,18.7,4.99,111.3,18.5,4.2,4.64,8.0,23.0,Normal,High,"xgap 0.0199, age 31, Kp 0.185","d_velo_last -1.1, fastball_avg_speed 90, Kp 0.185",4.99
+607536,Kyle Freeland,Colorado Rockies,34,SP,144.0,16.7,4.99,109.0,18.5,4.58,135.3,17.6,6.65,5.09,14.0,23.0,Normal,High,"GSshare 1, age 33, xgap 0.0159","BBp 0.0473, GSshare 1, fastball_avg_speed 90.1",4.99
+607067,Colin Rea,Chicago Cubs,36,SP,144.0,16.6,4.99,109.0,18.4,4.59,137.0,17.2,4.34,4.8,13.0,15.0,Normal,Normal,"age 35, Kp 0.172, GSshare 0.559","Kp 0.172, IP_prev 137, era_fip -0.465",4.99
+641778,Eric Lauer,Los Angeles Dodgers,32,SP,125.0,18.2,5.0,90.0,20.2,4.59,108.3,15.5,5.23,6.0,13.0,22.0,Normal,High,"GSshare 0.818, Kp 0.155, age 31","fastball_avg_speed 89.9, Kp 0.155, GSshare 0.818",5.0
+671106,Logan Allen,Cleveland Guardians,28,RP,84.0,18.1,4.92,49.0,18.4,5.0,16.7,19.8,5.94,4.96,5.0,18.0,Normal,Elevated,"xgap 0.0107, IP_prev 16.7, Kp 0.198","d_velo_last -1.2, fastball_avg_speed 89.5, Kp 0.198",5.0
+686799,Jack Kochanowicz,Los Angeles Angels,26,SP,103.0,15.3,5.01,68.0,17.0,4.65,64.0,15.9,6.19,4.97,28.0,11.0,High,Normal,"GSshare 1, fastball_avg_speed 95.7, BBp 0.122","GSshare 1, Kp 0.159, age 25",5.01
+607200,Erick Fedde,Chicago White Sox,34,RP,145.0,15.3,4.93,110.0,15.6,5.02,141.0,16.3,3.83,5.01,16.0,13.0,Normal,Normal,"d_velo_last 1.1, age 33, Kp 0.163","Kp 0.163, era_fip -1.18, IP_prev 141",5.02
+641927,Bailey Ober,Minnesota Twins,31,SP,140.0,18.7,5.02,105.0,20.8,4.6,131.0,17.1,4.47,4.61,8.0,35.0,Normal,High,"GSshare 0.96, Kp 0.171, xgap 0.0045","d_velo_last -2.2, fastball_avg_speed 89.6, GSshare 0.96",5.02
+667463,John King,Miami Marlins,32,RP,90.0,15.6,4.96,55.0,15.9,5.03,49.7,16.8,3.99,4.87,4.0,20.0,Normal,Elevated,"age 31, Kp 0.168, IP_prev 49.7","d_velo_last -2.5, Kp 0.168, era_fip -0.885",5.03
+663903,Brady Singer,Cincinnati Reds,30,SP,156.0,19.1,5.04,120.0,21.2,4.62,157.0,17.4,5.85,5.62,13.0,24.0,Normal,High,"GSshare 1, Kp 0.174, BBp 0.0855","GSshare 1, d_velo_last -0.7, IP_prev 157",5.04
+682052,Jacob Lopez,Athletics,29,SP,131.0,21.9,5.04,96.0,24.3,4.58,123.3,20.3,5.47,5.22,14.0,23.0,Normal,High,"GSshare 0.889, xgap 0.0413, BBp 0.105","d_velo_last -1.1, fastball_avg_speed 89.2, GSshare 0.889",5.04
+608337,Lucas Giolito,San Diego Padres,32,SP,89.0,17.8,5.05,54.0,19.7,4.66,29.7,13.0,5.16,6.07,12.0,14.0,Normal,Normal,"BBp 0.167, GSshare 0.714, Kp 0.13","d_velo_last -2.5, Kp 0.13, era_fip -0.909",5.05
+621111,Walker Buehler,San Diego Padres,32,SP,149.0,18.0,5.06,114.0,20.0,4.65,153.7,20.1,4.63,4.51,19.0,17.0,Elevated,Elevated,"GSshare 1, age 31, xgap 0.00737","GSshare 1, IP_prev 154, Kp 0.201",5.06
+621121,Lance McCullers Jr.,Milwaukee Brewers,33,SP,88.0,21.9,5.06,52.0,24.3,4.61,44.0,24.6,6.55,4.96,18.0,10.0,Elevated,Normal,"GSshare 0.8, BBp 0.138, xgap 0.0271","d_velo_last -1.1, fastball_avg_speed 90.6, GSshare 0.8",5.06
+518876,Merrill Kelly,Arizona Diamondbacks,38,SP,159.0,17.0,5.09,124.0,18.9,4.68,162.0,16.1,4.94,5.32,21.0,15.0,Elevated,Normal,"GSshare 1, age 37, d_velo_last 0.4","GSshare 1, IP_prev 162, Kp 0.161",5.09
+571578,Patrick Corbin,Toronto Blue Jays,37,SP,116.0,16.6,5.09,80.0,18.4,4.69,80.0,17.5,5.51,4.64,15.0,16.0,Normal,Normal,"GSshare 0.789, age 36, Kp 0.175","fastball_avg_speed 89.8, Kp 0.175, BBp 0.0694",5.09
+682227,Brandon Williamson,Cincinnati Reds,29,SP,86.0,17.6,5.1,51.0,19.6,4.71,52.7,15.6,5.3,5.89,15.0,14.0,Normal,Normal,"GSshare 0.75, BBp 0.13, Kp 0.156","Kp 0.156, fastball_avg_speed 91.1, GSshare 0.75",5.1
+527048,Martín Pérez,Atlanta Braves,36,SP,137.0,16.5,5.12,102.0,18.3,4.74,142.0,17.1,3.04,4.32,11.0,19.0,Normal,Elevated,"GSshare 0.867, age 35, BBp 0.104","fastball_avg_speed 88.2, era_fip -1.28, Kp 0.171",5.12
+663623,Jake Irvin,Washington Nationals,30,SP,131.0,18.8,5.15,96.0,20.9,4.71,106.7,23.4,5.48,5.08,18.0,13.0,Elevated,Normal,"GSshare 0.909, d_velo_last 0.5, BBp 0.102","GSshare 0.909, fastball_avg_speed 92.3, IP_prev 107",5.15
+471911,Carlos Carrasco,Atlanta Braves,40,RP,73.0,15.9,5.09,38.0,16.2,5.16,16.7,9.6,5.94,5.5,10.0,14.0,Normal,Normal,"age 39, Kp 0.0959, xgap 0.014","BBp 0.0411, Kp 0.0959, fastball_avg_speed 91.1",5.16
+641793,Zack Littell,Arizona Diamondbacks,31,SP,141.0,15.8,5.22,106.0,17.6,4.81,124.3,13.5,5.21,6.08,9.0,21.0,Normal,High,"Kp 0.135, age 30, GSshare 0.538","Kp 0.135, BBp 0.0722, era_fip -0.864",5.22
+547179,Michael Lorenzen,Toronto Blue Jays,35,SP,138.0,16.1,5.26,103.0,17.9,4.84,127.3,14.5,7.21,5.45,21.0,13.0,Elevated,Normal,"GSshare 0.781, age 34, xgap 0.0159","Kp 0.145, GSshare 0.781, IP_prev 127",5.26
+605488,Jeffrey Springs,Athletics,34,SP,148.0,17.8,5.27,113.0,19.7,4.82,142.7,17.8,6.18,6.02,24.0,16.0,High,Elevated,"GSshare 1, d_velo_last 0.8, age 33","GSshare 1, fastball_avg_speed 90.6, Kp 0.178",5.27
+657612,Tim Hill,New York Yankees,37,RP,96.0,12.2,5.21,61.0,12.4,5.28,58.7,10.4,4.6,5.93,6.0,17.0,Normal,Elevated,"age 36, Kp 0.104, IP_prev 58.7","Kp 0.104, fastball_avg_speed 88.5, BBp 0.0539",5.28
+592791,Jameson Taillon,Toronto Blue Jays,35,SP,116.0,17.9,5.31,81.0,19.9,4.86,86.0,20.5,5.65,6.6,15.0,20.0,Normal,Elevated,"GSshare 1, age 34, Kp 0.205","GSshare 1, fastball_avg_speed 90.3, d_velo_last -0.7",5.31
+608566,Germán Márquez,San Diego Padres,32,SP,99.0,15.1,5.33,64.0,16.8,4.92,53.0,15.7,5.26,6.61,26.0,14.0,High,Normal,"GSshare 0.769, xgap 0.0204, fastball_avg_speed 94.6","Kp 0.157, era_fip -1.34, GSshare 0.769",5.33
+605130,Scott Barlow,Athletics,34,RP,84.0,21.1,5.26,48.0,21.4,5.38,33.3,19.1,6.48,6.43,4.0,18.0,Normal,Elevated,"BBp 0.125, age 33, whiff_percent 32.1","d_velo_last -3.3, fastball_avg_speed 91, whiff_percent 32.1",5.38
+571945,Miles Mikolas,Washington Nationals,38,RP,134.0,12.8,5.42,99.0,13.0,5.47,116.0,11.6,5.82,5.77,14.0,15.0,Normal,Normal,"age 37, Kp 0.116, d_velo_last 0.3","BBp 0.0462, Kp 0.116, IP_prev 116",5.47
+608372,Tomoyuki Sugano,Colorado Rockies,37,SP,153.0,14.2,5.49,118.0,15.8,5.07,154.3,14.6,5.37,5.39,16.0,20.0,Normal,Elevated,"GSshare 1, age 36, Kp 0.146","BBp 0.0549, Kp 0.146, GSshare 1",5.49
+592836,Taijuan Walker,Philadelphia Phillies,34,SP,84.0,15.5,5.55,49.0,17.2,5.12,22.7,14.8,9.13,7.78,18.0,11.0,Elevated,Normal,"GSshare 0.8, age 33, xgap 0.016","fastball_avg_speed 89.8, Kp 0.148, GSshare 0.8",5.55
+500779,Jose Quintana,Colorado Rockies,38,SP,97.0,14.4,5.64,62.0,16.0,5.24,48.0,11.8,5.44,6.08,17.0,17.0,Normal,Elevated,"GSshare 1, age 37, Kp 0.118","Kp 0.118, GSshare 1, d_velo_last -0.8",5.64
