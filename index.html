@@ -6,8 +6,8 @@
 <title>SONAR Hub · 2027 MLB Projections</title>
 <script src="https://cdn.jsdelivr.net/npm/d3-dsv@3"></script>
 <style>
-:root { --bg:#fafaf7; --panel:#fff; --fg:#1d1d1b; --muted:#6b6b66; --line:#e3e2dc; --up:#1f7a3d; --down:#b3261e; --accent:#13274f; }
-@media (prefers-color-scheme: dark) { :root { --bg:#141413; --panel:#1f1f1d; --fg:#ececea; --muted:#9c9b95; --line:#34332f; --up:#5cc47f; --down:#f08070; --accent:#8fb0ff; } }
+:root { --bg:#fafaf7; --panel:#fff; --fg:#1d1d1b; --muted:#6b6b66; --line:#e3e2dc; --up:#1f7a3d; --down:#b3261e; --accent:#13274f; --warn:#9a6700; }
+@media (prefers-color-scheme: dark) { :root { --bg:#141413; --panel:#1f1f1d; --fg:#ececea; --muted:#9c9b95; --line:#34332f; --up:#5cc47f; --down:#f08070; --accent:#8fb0ff; --warn:#e3b341; } }
 * { box-sizing: border-box; }
 body { margin:0; background:var(--bg); color:var(--fg); font:15px/1.45 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
 .wrap { max-width: 1100px; margin: 0 auto; padding: 20px 16px 40px; }
@@ -19,6 +19,7 @@ button.tab, select, input { font: inherit; color: var(--fg); background: var(--p
 button.tab { cursor:pointer; } button.tab.on { background: var(--accent); color: #fff; border-color: var(--accent); }
 .card { background:var(--panel); border:1px solid var(--line); border-radius:10px; padding:16px; margin-bottom:16px; }
 h2 { font-size:18px; font-weight:600; margin:0 0 8px; }
+h3 { font-size:15px; font-weight:600; margin:18px 0 6px; }
 input.search { width:100%; max-width:420px; }
 .scroll { overflow-x:auto; }
 table { border-collapse:collapse; width:100%; font-variant-numeric:tabular-nums; }
@@ -36,6 +37,10 @@ tbody tr:hover { background: color-mix(in srgb, var(--accent) 8%, transparent); 
 .why { display:block; color:var(--muted); font-size:12px; }
 .grid { display:grid; grid-template-columns: repeat(auto-fit, minmax(260px,1fr)); gap:16px; }
 ul.list { list-style:none; padding:0; margin:0; } ul.list li { padding:6px 0; border-top:1px solid var(--line); cursor:pointer; }
+.gap { border-top:1px solid var(--line); padding:8px 0; }
+.gap .lab { font-weight:600; }
+.tag { display:inline-block; font-size:11px; font-weight:600; border-radius:6px; padding:1px 7px; margin-left:6px; border:1px solid currentColor; }
+.tag.F { color: var(--warn); } .tag.S { color: var(--accent); }
 footer { color:var(--muted); font-size:12px; margin-top:24px; }
 [hidden] { display:none !important; }
 </style>
@@ -43,13 +48,14 @@ footer { color:var(--muted); font-size:12px; margin-top:24px; }
 <body>
 <div class="wrap">
   <h1>SONAR Hub</h1>
-  <div class="sub">2027 MLB projections and breakout/bust chances from SONAR, the projection model built by Daniel Davis.</div>
+  <div class="sub">2027 MLB projections, 3-year paths, breakout/bust chances and flaw detection from SONAR, the model built by Daniel Davis.</div>
   <p id="take" class="note"></p>
   <div class="bar">
     <button class="tab on" data-tab="player">Player</button>
     <button class="tab" data-tab="hitters">Hitters</button>
     <button class="tab" data-tab="pitchers">Pitchers</button>
     <button class="tab" data-tab="breakouts">Breakout / bust</button>
+    <button class="tab" data-tab="gapscan">Gap Scan</button>
     <select id="team" aria-label="Team"><option value="">All teams</option></select>
     <select id="role" aria-label="Pitcher role"><option value="s">Pitchers as starters</option><option value="r">Pitchers as relievers</option></select>
   </div>
@@ -74,34 +80,62 @@ footer { color:var(--muted); font-size:12px; margin-top:24px; }
       <div class="card"><h2>Pitcher busts</h2><ul class="list" id="lpx"></ul></div>
     </div>
   </section>
+  <section id="gapscan" class="sec" hidden>
+    <p class="note">The Gap Scan compares a player's 2026 results with what his underlying process says should have happened, after correcting for weather and altitude. A gap is flagged when it is at least 1.5 times the normal noise for his sample. <b>Above process</b> = results ran ahead of the contact or skills behind them (regression risk). <b>Below process</b> = results lagged behind (upside). <span class="tag F">Flaw</span> mostly fades the next year. <span class="tag S">Possible skill</span> held in the same direction last year too, so part of it may be real.</p>
+    <div class="grid">
+      <div class="card"><h2>Hitters above process</h2><ul class="list" id="gho"></ul></div>
+      <div class="card"><h2>Hitters below process</h2><ul class="list" id="ghu"></ul></div>
+      <div class="card"><h2>Pitchers above process</h2><ul class="list" id="gpo"></ul></div>
+      <div class="card"><h2>Pitchers below process</h2><ul class="list" id="gpu"></ul></div>
+    </div>
+  </section>
 
   <details class="card"><summary>How SONAR works</summary>
-    <p>SONAR is Daniel Davis's projection model. It blends each player's last three MLB seasons (weighted 5/4/3 for hitters, 3/2/1 for pitchers), pulls small samples toward league average, adjusts for age, and adds a Statcast correction (xwOBA gap, contact quality, whiff rate, velocity). Projections assume a neutral park. Teams are each player's last 2026 team.</p>
+    <p>SONAR is Daniel Davis's projection model, named after ultrasonic inspection: finding flaws hidden under the surface. It blends each player's last three MLB seasons (weighted 5/4/3 for hitters, 3/2/1 for pitchers), pulls small samples toward league average, adjusts for age, and adds a Statcast correction (xwOBA gap, contact quality, whiff rate, velocity). Projections assume a neutral park. Teams are each player's last 2026 team.</p>
     <p>Tested on 2026, a season the model never saw: hitter wOBA missed by about 32 points on average; pitcher FIP by 0.76, against 1.09 for last year's FIP. The breakout/bust models find real breakouts about twice as often as chance. "Drivers" are the stats pushing each chance up most.</p>
+    <p><b>3-year path:</b> 2027 is SONAR's projection; 2028 and 2029 age the player forward and pull him toward league average by the amount history says holds up. The likely range covers about 2 in 3 outcomes. "Low confidence" means little MLB history.</p>
+    <p><b>Gap Scan:</b> six tests (hitters: wOBA vs xwOBA, BABIP vs expected from contact quality and speed, home runs vs expected from barrels; pitchers: ERA vs FIP, HR per fly ball vs league, strand rate vs expected from strikeouts). Every batted ball since 2015 is matched to that game's temperature, wind and altitude, so conditions aren't mistaken for a player flaw. In testing on 2016–2025, about 85% of a flagged hitter gap disappeared the next season; for "possible skill" gaps, about 60%. Pitcher gaps faded about 95% either way.</p>
     <p>MLB data only: rookies and players with little MLB history lean on league average.</p>
   </details>
-  <footer>SONAR v0.5 · © Daniel Davis · Data: MLB Stats API and Baseball Savant, 2015–2026.</footer>
+  <footer>SONAR v0.9 · © Daniel Davis · Data: MLB Stats API and Baseball Savant, 2015–2026.</footer>
 </div>
 <script>
-const S = { team: '', role: 's', H: [], P: [], hs: ['wOBA', -1], ps: ['FIP', 1] };
+const S = { team: '', role: 's', H: [], P: [], G: new Map(), X: new Map(), hs: ['wOBA', -1], ps: ['FIP', 1] };
 const $ = (id) => document.getElementById(id);
 const el = (t, c, x) => { const e = document.createElement(t); if (c) e.className = c; if (x != null) e.textContent = x; return e; };
-const f3 = (v) => v == null || isNaN(v) ? '—' : v.toFixed(3).replace(/^0/, '');
+const f3 = (v) => v == null || isNaN(v) ? '—' : (+v).toFixed(3).replace(/^(-?)0\./, '$1.');
 const fx = (d) => (v) => v == null || isNaN(v) ? '—' : (+v).toFixed(d);
 const team = (r) => !S.team || r.t === S.team;
-const num = (o) => { for (const k in o) if (!['n','t','pos','role','bw','xw'].includes(k)) o[k] = o[k] === '' ? null : +o[k]; return o; };
+const N = (v) => v === '' || v == null ? null : +v;
+const TXT = ['n', 't', 'pos', 'role', 'bw', 'xw'];
+// module-format CSV columns -> short keys used below
+const HMAP = { player_id: 'id', name: 'n', team: 't', pos: 'pos', age_2027: 'age', PA: 'PA', AVG: 'AVG', OBP: 'OBP', SLG: 'SLG', wOBA: 'wOBA', HR: 'HR', 'K%': 'K',
+  PA_2026: 'PA0', AVG_2026: 'AVG0', OBP_2026: 'OBP0', SLG_2026: 'SLG0', wOBA_2026: 'wOBA0', HR_2026: 'HR0', 'K%_2026': 'K0',
+  breakout_pct: 'b', bust_pct: 'x', breakout_why: 'bw', bust_why: 'xw' };
+const PMAP = { player_id: 'id', name: 'n', team: 't', age_2027: 'age', role_2026: 'role', IP_SP: 'IPs', 'K%_SP': 'Ks', FIP_SP: 'FIPs', IP_RP: 'IPr', 'K%_RP': 'Kr', FIP_RP: 'FIPr',
+  IP_2026: 'IP0', 'K%_2026': 'K0', ERA_2026: 'ERA0', FIP_2026: 'FIP0', breakout_pct: 'b', bust_pct: 'x', breakout_why: 'bw', bust_why: 'xw' };
+const mapper = (M) => (o) => { const r = {}; for (const k in o) { const s = M[k] || k; r[s] = TXT.includes(s) ? o[k] : N(o[k]); } return r; };
+const optional = (u) => fetch(u).then((r) => r.ok ? r.text() : '').catch(() => '');
 
-Promise.all(['hitters.csv', 'pitchers.csv'].map((u) => fetch(u).then((r) => { if (!r.ok) throw new Error(u); return r.text(); }))).then(([h, p]) => {
-  S.H = d3.csvParse(h, num); S.P = d3.csvParse(p, num);
+// Gap Scan definitions: label, sign (+1: positive z = results better than process), formatter for actual/expected
+const GAPS = {
+  h: [['wOBA vs xwOBA', 1, f3, 'wOBA', 'xwOBA'], ['BABIP vs expected', 1, f3, 'BABIP', 'expected'], ['Home runs vs expected', 1, (v) => v == null ? '—' : Number.isInteger(v) ? String(v) : v.toFixed(1), 'HR', 'expected']],
+  p: [['ERA vs FIP', -1, fx(2), 'ERA', 'FIP'], ['HR per fly ball vs league', -1, (v) => fx(1)(v) + '%', 'HR/FB', 'league'], ['Strand rate vs expected', 1, (v) => fx(1)(v) + '%', 'LOB%', 'expected']],
+};
+
+Promise.all([fetch('hitters.csv').then((r) => { if (!r.ok) throw 0; return r.text(); }), fetch('pitchers.csv').then((r) => { if (!r.ok) throw 0; return r.text(); }), optional('gaps.csv'), optional('path.csv')]).then(([h, p, g, x]) => {
+  S.H = d3.csvParse(h, mapper(HMAP)); S.P = d3.csvParse(p, mapper(PMAP));
+  if (g) d3.csvParse(g, (o) => { const r = { k: o.k }; for (const c in o) if (c !== 'k') r[c] = c[0] === 't' ? o[c] : N(o[c]); S.G.set(o.k + o.id, r); });
+  if (x) d3.csvParse(x, (o) => { const r = { k: o.k }; for (const c in o) if (c !== 'k') r[c] = N(o[c]); S.X.set(o.k + o.id, r); });
   const teams = [...new Set(S.H.map((r) => r.t))].filter(Boolean).sort();
   teams.forEach((t) => $('team').append(new Option(t, t)));
   [...new Set([...S.H, ...S.P].map((r) => r.n))].sort().forEach((n) => { const o = el('option'); o.value = n; $('names').append(o); });
-  const th = d3Max(S.H.filter((r) => r.PA >= 400), 'wOBA', 1), tp = d3Max(S.P.filter((r) => r.role === 'SP' && r.IPs >= 120), 'FIPs', -1);
-  $('take').textContent = `Top projected hitter: ${th.n} (${f3(th.wOBA)} wOBA). Top projected starter: ${tp.n} (${fx(2)(tp.FIPs)} FIP).`;
+  const th = best(S.H.filter((r) => r.PA >= 400), 'wOBA', 1), tp = best(S.P.filter((r) => r.role === 'SP' && r.IPs >= 120), 'FIPs', -1);
+  if (th && tp) $('take').textContent = `Top projected hitter: ${th.n} (${f3(th.wOBA)} wOBA). Top projected starter: ${tp.n} (${fx(2)(tp.FIPs)} FIP).`;
   if (location.hash) { const b = document.querySelector(`[data-tab="${location.hash.slice(1)}"]`); if (b) b.click(); }
   renderAll();
 }).catch(() => { $('take').textContent = 'Projection data files are missing. Upload hitters.csv and pitchers.csv to the repo.'; });
-function d3Max(rows, k, dir) { return rows.reduce((a, b) => (a == null || dir * b[k] > dir * a[k] ? b : a), null); }
+function best(rows, k, dir) { return rows.reduce((a, b) => (b[k] != null && (a == null || dir * b[k] > dir * a[k]) ? b : a), null); }
 
 document.querySelectorAll('.tab').forEach((b) => b.onclick = () => {
   document.querySelectorAll('.tab').forEach((x) => x.classList.toggle('on', x === b));
@@ -127,6 +161,12 @@ function change(v27, v26, low, d) {
   return td;
 }
 function tier(p, rows, k) { const s = rows.map((r) => r[k]).filter((v) => v != null).sort((a, b) => a - b); const q = (f) => s[Math.floor(f * (s.length - 1))]; return p >= q(.9) ? 'High' : p >= q(.7) ? 'Elevated' : 'Normal'; }
+function mini(head, rows) {
+  const t = el('table'), hr = el('tr'); head.forEach((h) => hr.append(el('th', null, h)));
+  const thd = el('thead'); thd.append(hr); t.append(thd); const tb = el('tbody');
+  rows.forEach((cells) => { const tr = el('tr'); tr.style.cursor = 'default'; cells.forEach((c) => tr.append(c instanceof Node ? c : el('td', null, c))); tb.append(tr); });
+  t.append(tb); const w = el('div', 'scroll'); w.append(t); return w;
+}
 
 function card(kind, r) {
   S.cur = [kind, r]; const c = $('card'); c.replaceChildren();
@@ -134,7 +174,7 @@ function card(kind, r) {
   c.append(el('p', 'note', `${r.t} · ${kind === 'h' ? r.pos : '2026 role: ' + r.role} · age ${r.age} in 2027`));
   const rows = kind === 'h' ? S.H : S.P, chips = el('div', 'chips');
   [['Breakout chance', 'b', 'bw', 'hiB'], ['Bust chance', 'x', 'xw', 'hiX']].forEach(([lab, k, w, cls]) => {
-    const t = tier(r[k], rows, k), ch = el('div', 'chip' + (t === 'High' ? ' ' + cls : ''));
+    const t = r[k] == null ? 'Normal' : tier(r[k], rows, k), ch = el('div', 'chip' + (t === 'High' ? ' ' + cls : ''));
     ch.append(el('span', 'note', lab), el('b', null, r[k] == null ? '—' : r[k] + '%'), el('span', 'why', t + (r[w] ? ' · drivers: ' + r[w] : '')));
     chips.append(ch);
   });
@@ -142,15 +182,44 @@ function card(kind, r) {
   const defs = kind === 'h'
     ? [['PA', 'PA0', 'PA', 0], ['AVG', 'AVG0', 'AVG', 3], ['OBP', 'OBP0', 'OBP', 3], ['SLG', 'SLG0', 'SLG', 3], ['wOBA', 'wOBA0', 'wOBA', 3], ['HR', 'HR0', 'HR', 0], ['K%', 'K0', 'K', 1, true]]
     : [['IP', 'IP0', 'IP' + S.role, 0], ['K%', 'K0', 'K' + S.role, 1], ['FIP', 'FIP0', 'FIP' + S.role, 2, true]];
-  const t = el('table'), hr = el('tr'); ['Stat', '2026', '2027 proj.' + (kind === 'p' ? (S.role === 's' ? ' (SP)' : ' (RP)') : ''), 'Change'].forEach((h) => hr.append(el('th', null, h)));
-  const thd = el('thead'); thd.append(hr); t.append(thd); const tb = el('tbody');
-  defs.forEach(([lab, a, b, d, low]) => {
+  c.append(mini(['Stat', '2026', '2027 proj.' + (kind === 'p' ? (S.role === 's' ? ' (SP)' : ' (RP)') : ''), 'Change'], defs.map(([lab, a, b, d, low]) => {
     const show = (v) => v == null ? '—' : d === 3 ? f3(v) : (+v).toFixed(d);
-    const tr = el('tr'); tr.style.cursor = 'default';
-    tr.append(el('td', null, lab), el('td', null, show(r[a])), el('td', null, show(r[b])), change(r[b], r[a], low, d)); tb.append(tr);
-  });
-  t.append(tb); const w = el('div', 'scroll'); w.append(t); c.append(w);
+    return [lab, show(r[a]), show(r[b]), change(r[b], r[a], low, d)];
+  })));
   if (kind === 'p') c.append(el('p', 'note', `2026 ERA ${fx(2)(r.ERA0)}. Use the role menu to see him as a ${S.role === 's' ? 'reliever' : 'starter'}.`));
+
+  // 3-year path
+  const x = S.X.get(kind + r.id);
+  c.append(el('h3', null, '3-year path' + (kind === 'h' ? ' · wOBA' : ' · FIP (' + (r.role === 'SP' ? 'as starter' : 'as reliever') + ')')));
+  if (!x) c.append(el('p', 'note', S.X.size ? 'No 3-year path for this player.' : '3-year path data not uploaded yet (path.csv).'));
+  else {
+    const f = kind === 'h' ? f3 : fx(2), now = kind === 'h' ? r.wOBA0 : r.FIP0, d = kind === 'h' ? 3 : 2;
+    const yr = (y, prev) => [String(2000 + y), f(x['v' + y]), `${f(x['lo' + y])} – ${f(x['hi' + y])}`, change(x['v' + y], prev, kind === 'p', d)];
+    c.append(mini(['Year', kind === 'h' ? 'wOBA' : 'FIP', 'Likely range', 'vs year before'],
+      [['2026 (actual)', f(now), '', el('td', 'flat', '')], yr(27, now), yr(28, x.v27), yr(29, x.v28)]));
+    if (x.lc) c.append(el('p', 'note', 'Low confidence: little MLB history, so the path leans on league average.'));
+  }
+
+  // Gap Scan
+  const g = S.G.get(kind + r.id);
+  c.append(el('h3', null, 'Gap Scan · 2026'));
+  if (!g) { c.append(el('p', 'note', S.G.size ? 'Not scanned: under 150 PA / 40 IP in 2026.' : 'Gap Scan data not uploaded yet (gaps.csv).')); return; }
+  GAPS[kind].forEach(([lab, sign, fmt, an, bn], i) => {
+    const j = i + 1, z = g['z' + j], t = g['t' + j], div = el('div', 'gap');
+    const head = el('div'); head.append(el('span', 'lab', lab));
+    if (t) head.append(el('span', 'tag ' + t, t === 'S' ? 'Possible skill' : 'Flaw'));
+    div.append(head);
+    div.append(el('span', 'why', `${an} ${fmt(g['a' + j])} vs ${bn} ${fmt(g['b' + j])} · ${z == null ? '' : 'gap size ' + (z > 0 ? '+' : '') + z.toFixed(1) + '× noise'}`));
+    let msg = 'Within normal noise.';
+    if (t) {
+      const over = z * sign > 0;
+      msg = over ? 'Results ran above his process: expect this to come back down.' : 'Results ran below his process: expect this to improve.';
+      if (t === 'S') msg += ' It held the same way last season, so part of it may be real.';
+      div.querySelector('.lab').className = 'lab ' + (over ? 'down' : 'up');
+    }
+    div.append(el('span', 'why', msg));
+    c.append(div);
+  });
 }
 
 function table(box, cols, rows, sortKey, kind) {
@@ -161,6 +230,23 @@ function table(box, cols, rows, sortKey, kind) {
   t.append(tb); box.append(t);
 }
 const sortRows = (rows, [k, dir]) => rows.slice().sort((a, b) => (a[k] == null) - (b[k] == null) || (typeof a[k] === 'string' ? dir * a[k].localeCompare(b[k]) : dir * (a[k] - b[k])));
+
+function gapList(id, rows, kind, wantOver) {
+  const ul = $(id); ul.replaceChildren();
+  const scored = rows.filter(team).map((r) => {
+    const g = S.G.get(kind + r.id); if (!g) return null;
+    const hits = GAPS[kind].map(([lab, sign], i) => ({ lab, z: g['z' + (i + 1)], t: g['t' + (i + 1)], sign })).filter((q) => q.t && (q.z * q.sign > 0) === wantOver);
+    return hits.length ? { r, hits, s: Math.max(...hits.map((q) => Math.abs(q.z))) } : null;
+  }).filter(Boolean).sort((a, b) => b.s - a.s).slice(0, 12);
+  if (!scored.length) { ul.append(el('li', 'note', S.G.size ? 'No flags.' : 'Gap Scan data not uploaded yet (gaps.csv).')); return; }
+  scored.forEach(({ r, hits }) => {
+    const li = el('li'); li.onclick = () => open(kind, r);
+    li.append(el('span', null, r.n));
+    hits.forEach((q) => li.append(el('span', 'tag ' + q.t, q.t === 'S' ? 'Possible skill' : 'Flaw')));
+    li.append(el('span', 'why', `${r.t} · ` + hits.map((q) => `${q.lab} ${q.z > 0 ? '+' : ''}${q.z.toFixed(1)}×`).join(' · ')));
+    ul.append(li);
+  });
+}
 
 function renderAll() {
   const lim = S.team ? 80 : 200;
@@ -174,6 +260,7 @@ function renderAll() {
       li.append(el('span', null, `${r.n} · `), el('b', null, r[k] + '%'), el('span', 'why', `${r.t} · drivers: ${r[w] || '—'}`)); ul.append(li);
     });
   });
+  gapList('gho', S.H, 'h', true); gapList('ghu', S.H, 'h', false); gapList('gpo', S.P, 'p', true); gapList('gpu', S.P, 'p', false);
 }
 </script>
 </body>
